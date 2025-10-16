@@ -1,0 +1,2400 @@
+   1. Sample_id
+   2. Price
+   3. item_name_tfidf_added
+   4. item_name_tfidf_almond
+   5. item_name_tfidf_almonds
+   6. item_name_tfidf_alternative
+   7. item_name_tfidf_apple
+   8. item_name_tfidf_arabica
+   9. item_name_tfidf_artificial
+  10. item_name_tfidf_assorted
+  11. item_name_tfidf_authentic
+  12. item_name_tfidf_baby
+  13. item_name_tfidf_bag
+  14. item_name_tfidf_bag pack
+  15. item_name_tfidf_bags
+  16. item_name_tfidf_bags pack
+  17. item_name_tfidf_bags zin
+  18. item_name_tfidf_baked
+  19. item_name_tfidf_bakery
+  20. item_name_tfidf_baking
+  21. item_name_tfidf_banana
+  22. item_name_tfidf_bar
+  23. item_name_tfidf_bars
+  24. item_name_tfidf_based
+  25. item_name_tfidf_bbq
+  26. item_name_tfidf_bean
+  27. item_name_tfidf_beans
+  28. item_name_tfidf_beef
+  29. item_name_tfidf_berry
+  30. item_name_tfidf_best
+  31. item_name_tfidf_beverage
+  32. item_name_tfidf_beverages
+  33. item_name_tfidf_big
+  34. item_name_tfidf_birthday
+  35. item_name_tfidf_bites
+  36. item_name_tfidf_black
+  37. item_name_tfidf_black tea
+  38. item_name_tfidf_blend
+  39. item_name_tfidf_blue
+  40. item_name_tfidf_blueberry
+  41. item_name_tfidf_bold
+  42. item_name_tfidf_bottle
+  43. item_name_tfidf_bottle pack
+  44. item_name_tfidf_bottles
+  45. item_name_tfidf_bottles pack
+  46. item_name_tfidf_box
+  47. item_name_tfidf_box pack
+  48. item_name_tfidf_boxes
+  49. item_name_tfidf_brand
+  50. item_name_tfidf_bread
+  51. item_name_tfidf_breakfast
+  52. item_name_tfidf_brew
+  53. item_name_tfidf_brewers
+  54. item_name_tfidf_brown
+  55. item_name_tfidf_bulk
+  56. item_name_tfidf_bulk bag
+  57. item_name_tfidf_butter
+  58. item_name_tfidf_cafe
+  59. item_name_tfidf_caffeinated
+  60. item_name_tfidf_caffeine
+  61. item_name_tfidf_caffeine free
+  62. item_name_tfidf_cake
+  63. item_name_tfidf_cakes
+  64. item_name_tfidf_california
+  65. item_name_tfidf_calorie
+  66. item_name_tfidf_calories
+  67. item_name_tfidf_candies
+  68. item_name_tfidf_candy
+  69. item_name_tfidf_canned
+  70. item_name_tfidf_cans
+  71. item_name_tfidf_cans pack
+  72. item_name_tfidf_caramel
+  73. item_name_tfidf_carb
+  74. item_name_tfidf_case
+  75. item_name_tfidf_cereal
+  76. item_name_tfidf_certified
+  77. item_name_tfidf_certified organic
+  78. item_name_tfidf_chai
+  79. item_name_tfidf_chamomile
+  80. item_name_tfidf_chamomile tea
+  81. item_name_tfidf_cheddar
+  82. item_name_tfidf_cheese
+  83. item_name_tfidf_cherry
+  84. item_name_tfidf_chewy
+  85. item_name_tfidf_chicken
+  86. item_name_tfidf_chili
+  87. item_name_tfidf_chip
+  88. item_name_tfidf_chips
+  89. item_name_tfidf_chocolate
+  90. item_name_tfidf_chocolate candy
+  91. item_name_tfidf_chocolate chip
+  92. item_name_tfidf_christmas
+  93. item_name_tfidf_cinnamon
+  94. item_name_tfidf_classic
+  95. item_name_tfidf_cocktail
+  96. item_name_tfidf_cocktails
+  97. item_name_tfidf_cocoa
+  98. item_name_tfidf_coconut
+  99. item_name_tfidf_coffee
+ 100. item_name_tfidf_coffee oz
+ 101. item_name_tfidf_coffee pods
+ 102. item_name_tfidf_cold
+ 103. item_name_tfidf_color
+ 104. item_name_tfidf_colors
+ 105. item_name_tfidf_company
+ 106. item_name_tfidf_compatible
+ 107. item_name_tfidf_cookie
+ 108. item_name_tfidf_cookies
+ 109. item_name_tfidf_cooking
+ 110. item_name_tfidf_corn
+ 111. item_name_tfidf_count
+ 112. item_name_tfidf_count pack
+ 113. item_name_tfidf_covered
+ 114. item_name_tfidf_crackers
+ 115. item_name_tfidf_cream
+ 116. item_name_tfidf_creamy
+ 117. item_name_tfidf_creek
+ 118. item_name_tfidf_creme
+ 119. item_name_tfidf_crisps
+ 120. item_name_tfidf_crispy
+ 121. item_name_tfidf_crunch
+ 122. item_name_tfidf_crunchy
+ 123. item_name_tfidf_ct
+ 124. item_name_tfidf_cup
+ 125. item_name_tfidf_cup pods
+ 126. item_name_tfidf_cups
+ 127. item_name_tfidf_curry
+ 128. item_name_tfidf_cut
+ 129. item_name_tfidf_dairy
+ 130. item_name_tfidf_dairy free
+ 131. item_name_tfidf_dark
+ 132. item_name_tfidf_dark chocolate
+ 133. item_name_tfidf_dark roast
+ 134. item_name_tfidf_day
+ 135. item_name_tfidf_decaf
+ 136. item_name_tfidf_delicious
+ 137. item_name_tfidf_delish
+ 138. item_name_tfidf_delish lbs
+ 139. item_name_tfidf_dessert
+ 140. item_name_tfidf_desserts
+ 141. item_name_tfidf_double
+ 142. item_name_tfidf_dressing
+ 143. item_name_tfidf_dried
+ 144. item_name_tfidf_drink
+ 145. item_name_tfidf_drink mix
+ 146. item_name_tfidf_drinks
+ 147. item_name_tfidf_dry
+ 148. item_name_tfidf_easter
+ 149. item_name_tfidf_easy
+ 150. item_name_tfidf_eat
+ 151. item_name_tfidf_edible
+ 152. item_name_tfidf_energy
+ 153. item_name_tfidf_energy drink
+ 154. item_name_tfidf_espresso
+ 155. item_name_tfidf_extra
+ 156. item_name_tfidf_extract
+ 157. item_name_tfidf_family
+ 158. item_name_tfidf_family size
+ 159. item_name_tfidf_farm
+ 160. item_name_tfidf_farms
+ 161. item_name_tfidf_fat
+ 162. item_name_tfidf_favors
+ 163. item_name_tfidf_fiber
+ 164. item_name_tfidf_fish
+ 165. item_name_tfidf_fl
+ 166. item_name_tfidf_fl oz
+ 167. item_name_tfidf_flavor
+ 168. item_name_tfidf_flavored
+ 169. item_name_tfidf_flavoring
+ 170. item_name_tfidf_flavors
+ 171. item_name_tfidf_flour
+ 172. item_name_tfidf_fluid
+ 173. item_name_tfidf_fluid ounce
+ 174. item_name_tfidf_food
+ 175. item_name_tfidf_food live
+ 176. item_name_tfidf_foods
+ 177. item_name_tfidf_free
+ 178. item_name_tfidf_free kosher
+ 179. item_name_tfidf_free non
+ 180. item_name_tfidf_free oz
+ 181. item_name_tfidf_free vegan
+ 182. item_name_tfidf_freeze
+ 183. item_name_tfidf_french
+ 184. item_name_tfidf_fresh
+ 185. item_name_tfidf_friendly
+ 186. item_name_tfidf_friendly non
+ 187. item_name_tfidf_frontier
+ 188. item_name_tfidf_fruit
+ 189. item_name_tfidf_garlic
+ 190. item_name_tfidf_gift
+ 191. item_name_tfidf_gifts
+ 192. item_name_tfidf_ginger
+ 193. item_name_tfidf_glass
+ 194. item_name_tfidf_gluten
+ 195. item_name_tfidf_gluten free
+ 196. item_name_tfidf_gluten friendly
+ 197. item_name_tfidf_gmo
+ 198. item_name_tfidf_gmo gluten
+ 199. item_name_tfidf_gmo kosher
+ 200. item_name_tfidf_gmo vegan
+ 201. item_name_tfidf_gold
+ 202. item_name_tfidf_golden
+ 203. item_name_tfidf_good
+ 204. item_name_tfidf_gourmet
+ 205. item_name_tfidf_goya
+ 206. item_name_tfidf_grade
+ 207. item_name_tfidf_grain
+ 208. item_name_tfidf_granola
+ 209. item_name_tfidf_grape
+ 210. item_name_tfidf_great
+ 211. item_name_tfidf_green
+ 212. item_name_tfidf_green tea
+ 213. item_name_tfidf_ground
+ 214. item_name_tfidf_ground coffee
+ 215. item_name_tfidf_gum
+ 216. item_name_tfidf_gummy
+ 217. item_name_tfidf_hard
+ 218. item_name_tfidf_hard candy
+ 219. item_name_tfidf_hazelnut
+ 220. item_name_tfidf_healthy
+ 221. item_name_tfidf_herb
+ 222. item_name_tfidf_herbal
+ 223. item_name_tfidf_herbal tea
+ 224. item_name_tfidf_high
+ 225. item_name_tfidf_high protein
+ 226. item_name_tfidf_holiday
+ 227. item_name_tfidf_honey
+ 228. item_name_tfidf_hot
+ 229. item_name_tfidf_hot sauce
+ 230. item_name_tfidf_house
+ 231. item_name_tfidf_ice
+ 232. item_name_tfidf_ice cream
+ 233. item_name_tfidf_iced
+ 234. item_name_tfidf_iced tea
+ 235. item_name_tfidf_ideal
+ 236. item_name_tfidf_indian
+ 237. item_name_tfidf_indian origin
+ 238. item_name_tfidf_individually
+ 239. item_name_tfidf_individually wrapped
+ 240. item_name_tfidf_ingredients
+ 241. item_name_tfidf_instant
+ 242. item_name_tfidf_italian
+ 243. item_name_tfidf_jalapeno
+ 244. item_name_tfidf_jar
+ 245. item_name_tfidf_jars
+ 246. item_name_tfidf_jelly
+ 247. item_name_tfidf_jerky
+ 248. item_name_tfidf_juice
+ 249. item_name_tfidf_keto
+ 250. item_name_tfidf_keto friendly
+ 251. item_name_tfidf_kettle
+ 252. item_name_tfidf_keurig
+ 253. item_name_tfidf_keurig cup
+ 254. item_name_tfidf_kids
+ 255. item_name_tfidf_kit
+ 256. item_name_tfidf_kitchen
+ 257. item_name_tfidf_kosher
+ 258. item_name_tfidf_kosher vegan
+ 259. item_name_tfidf_la
+ 260. item_name_tfidf_large
+ 261. item_name_tfidf_lb
+ 262. item_name_tfidf_lbs
+ 263. item_name_tfidf_leaf
+ 264. item_name_tfidf_leaves
+ 265. item_name_tfidf_lemon
+ 266. item_name_tfidf_lemonade
+ 267. item_name_tfidf_licorice
+ 268. item_name_tfidf_light
+ 269. item_name_tfidf_lime
+ 270. item_name_tfidf_liquid
+ 271. item_name_tfidf_live
+ 272. item_name_tfidf_live organic
+ 273. item_name_tfidf_loose
+ 274. item_name_tfidf_loose leaf
+ 275. item_name_tfidf_loose oz
+ 276. item_name_tfidf_low
+ 277. item_name_tfidf_low calorie
+ 278. item_name_tfidf_low carb
+ 279. item_name_tfidf_mango
+ 280. item_name_tfidf_maple
+ 281. item_name_tfidf_mate
+ 282. item_name_tfidf_mate tea
+ 283. item_name_tfidf_mccormick
+ 284. item_name_tfidf_meal
+ 285. item_name_tfidf_meat
+ 286. item_name_tfidf_medium
+ 287. item_name_tfidf_medium roast
+ 288. item_name_tfidf_mild
+ 289. item_name_tfidf_milk
+ 290. item_name_tfidf_milk chocolate
+ 291. item_name_tfidf_mini
+ 292. item_name_tfidf_mint
+ 293. item_name_tfidf_mix
+ 294. item_name_tfidf_mix ounce
+ 295. item_name_tfidf_mix oz
+ 296. item_name_tfidf_mixed
+ 297. item_name_tfidf_ml
+ 298. item_name_tfidf_mountain
+ 299. item_name_tfidf_multi
+ 300. item_name_tfidf_mustard
+ 301. item_name_tfidf_natural
+ 302. item_name_tfidf_naturally
+ 303. item_name_tfidf_nature
+ 304. item_name_tfidf_net
+ 305. item_name_tfidf_new
+ 306. item_name_tfidf_non
+ 307. item_name_tfidf_non gmo
+ 308. item_name_tfidf_noodle
+ 309. item_name_tfidf_noodles
+ 310. item_name_tfidf_nut
+ 311. item_name_tfidf_nuts
+ 312. item_name_tfidf_oatmeal
+ 313. item_name_tfidf_oats
+ 314. item_name_tfidf_oil
+ 315. item_name_tfidf_old
+ 316. item_name_tfidf_olive
+ 317. item_name_tfidf_olive oil
+ 318. item_name_tfidf_onion
+ 319. item_name_tfidf_orange
+ 320. item_name_tfidf_organic
+ 321. item_name_tfidf_organics
+ 322. item_name_tfidf_origin
+ 323. item_name_tfidf_original
+ 324. item_name_tfidf_ounce
+ 325. item_name_tfidf_ounce bag
+ 326. item_name_tfidf_ounce case
+ 327. item_name_tfidf_ounce pack
+ 328. item_name_tfidf_ounces
+ 329. item_name_tfidf_ounces pack
+ 330. item_name_tfidf_oz
+ 331. item_name_tfidf_oz bag
+ 332. item_name_tfidf_oz bags
+ 333. item_name_tfidf_oz bottle
+ 334. item_name_tfidf_oz bottles
+ 335. item_name_tfidf_oz box
+ 336. item_name_tfidf_oz cans
+ 337. item_name_tfidf_oz count
+ 338. item_name_tfidf_oz jar
+ 339. item_name_tfidf_oz pack
+ 340. item_name_tfidf_oz zin
+ 341. item_name_tfidf_pack
+ 342. item_name_tfidf_pack oz
+ 343. item_name_tfidf_package
+ 344. item_name_tfidf_packaging
+ 345. item_name_tfidf_packaging vary
+ 346. item_name_tfidf_packets
+ 347. item_name_tfidf_packs
+ 348. item_name_tfidf_paleo
+ 349. item_name_tfidf_party
+ 350. item_name_tfidf_pasta
+ 351. item_name_tfidf_paste
+ 352. item_name_tfidf_peach
+ 353. item_name_tfidf_peanut
+ 354. item_name_tfidf_peanut butter
+ 355. item_name_tfidf_peanuts
+ 356. item_name_tfidf_pecan
+ 357. item_name_tfidf_pepper
+ 358. item_name_tfidf_peppermint
+ 359. item_name_tfidf_perfect
+ 360. item_name_tfidf_pie
+ 361. item_name_tfidf_pieces
+ 362. item_name_tfidf_pineapple
+ 363. item_name_tfidf_pink
+ 364. item_name_tfidf_pk
+ 365. item_name_tfidf_plant
+ 366. item_name_tfidf_plant based
+ 367. item_name_tfidf_pods
+ 368. item_name_tfidf_pop
+ 369. item_name_tfidf_popcorn
+ 370. item_name_tfidf_pork
+ 371. item_name_tfidf_potato
+ 372. item_name_tfidf_potato chips
+ 373. item_name_tfidf_pouch
+ 374. item_name_tfidf_pouches
+ 375. item_name_tfidf_pound
+ 376. item_name_tfidf_pounds
+ 377. item_name_tfidf_powder
+ 378. item_name_tfidf_premium
+ 379. item_name_tfidf_preservatives
+ 380. item_name_tfidf_protein
+ 381. item_name_tfidf_pumpkin
+ 382. item_name_tfidf_punch
+ 383. item_name_tfidf_pure
+ 384. item_name_tfidf_ranch
+ 385. item_name_tfidf_rani
+ 386. item_name_tfidf_raspberry
+ 387. item_name_tfidf_raw
+ 388. item_name_tfidf_ready
+ 389. item_name_tfidf_real
+ 390. item_name_tfidf_red
+ 391. item_name_tfidf_resealable
+ 392. item_name_tfidf_resealable bag
+ 393. item_name_tfidf_rice
+ 394. item_name_tfidf_rich
+ 395. item_name_tfidf_roast
+ 396. item_name_tfidf_roast coffee
+ 397. item_name_tfidf_roast ground
+ 398. item_name_tfidf_roasted
+ 399. item_name_tfidf_rooibos
+ 400. item_name_tfidf_rooibos tea
+ 401. item_name_tfidf_root
+ 402. item_name_tfidf_rub
+ 403. item_name_tfidf_salad
+ 404. item_name_tfidf_salsa
+ 405. item_name_tfidf_salt
+ 406. item_name_tfidf_salted
+ 407. item_name_tfidf_sauce
+ 408. item_name_tfidf_sauce oz
+ 409. item_name_tfidf_savory
+ 410. item_name_tfidf_sea
+ 411. item_name_tfidf_sea salt
+ 412. item_name_tfidf_seasoning
+ 413. item_name_tfidf_seasoning mix
+ 414. item_name_tfidf_seasoning oz
+ 415. item_name_tfidf_seasonings
+ 416. item_name_tfidf_seed
+ 417. item_name_tfidf_seeds
+ 418. item_name_tfidf_serve
+ 419. item_name_tfidf_servings
+ 420. item_name_tfidf_sesame
+ 421. item_name_tfidf_set
+ 422. item_name_tfidf_shop
+ 423. item_name_tfidf_simply
+ 424. item_name_tfidf_single
+ 425. item_name_tfidf_single serve
+ 426. item_name_tfidf_size
+ 427. item_name_tfidf_small
+ 428. item_name_tfidf_smooth
+ 429. item_name_tfidf_snack
+ 430. item_name_tfidf_snacks
+ 431. item_name_tfidf_soda
+ 432. item_name_tfidf_sodium
+ 433. item_name_tfidf_soft
+ 434. item_name_tfidf_soup
+ 435. item_name_tfidf_sour
+ 436. item_name_tfidf_source
+ 437. item_name_tfidf_soy
+ 438. item_name_tfidf_sparkling
+ 439. item_name_tfidf_special
+ 440. item_name_tfidf_spice
+ 441. item_name_tfidf_spices
+ 442. item_name_tfidf_spicy
+ 443. item_name_tfidf_spread
+ 444. item_name_tfidf_sprinkles
+ 445. item_name_tfidf_steak
+ 446. item_name_tfidf_sticks
+ 447. item_name_tfidf_strawberry
+ 448. item_name_tfidf_style
+ 449. item_name_tfidf_sugar
+ 450. item_name_tfidf_sugar added
+ 451. item_name_tfidf_sugar free
+ 452. item_name_tfidf_super
+ 453. item_name_tfidf_sweet
+ 454. item_name_tfidf_sweetener
+ 455. item_name_tfidf_syrup
+ 456. item_name_tfidf_taffy
+ 457. item_name_tfidf_taste
+ 458. item_name_tfidf_tea
+ 459. item_name_tfidf_tea bags
+ 460. item_name_tfidf_tea loose
+ 461. item_name_tfidf_tea tea
+ 462. item_name_tfidf_thai
+ 463. item_name_tfidf_tin
+ 464. item_name_tfidf_tomato
+ 465. item_name_tfidf_topping
+ 466. item_name_tfidf_total
+ 467. item_name_tfidf_traditional
+ 468. item_name_tfidf_treats
+ 469. item_name_tfidf_tuna
+ 470. item_name_tfidf_unsalted
+ 471. item_name_tfidf_unsweetened
+ 472. item_name_tfidf_usa
+ 473. item_name_tfidf_usda
+ 474. item_name_tfidf_usda certified
+ 475. item_name_tfidf_use
+ 476. item_name_tfidf_value
+ 477. item_name_tfidf_vanilla
+ 478. item_name_tfidf_variety
+ 479. item_name_tfidf_variety pack
+ 480. item_name_tfidf_vary
+ 481. item_name_tfidf_vegan
+ 482. item_name_tfidf_vegan gluten
+ 483. item_name_tfidf_vegan kosher
+ 484. item_name_tfidf_vegan non
+ 485. item_name_tfidf_vegetable
+ 486. item_name_tfidf_vinegar
+ 487. item_name_tfidf_vitamin
+ 488. item_name_tfidf_vitamins
+ 489. item_name_tfidf_water
+ 490. item_name_tfidf_watermelon
+ 491. item_name_tfidf_wheat
+ 492. item_name_tfidf_white
+ 493. item_name_tfidf_white tea
+ 494. item_name_tfidf_wild
+ 495. item_name_tfidf_wrapped
+ 496. item_name_tfidf_yellow
+ 497. item_name_tfidf_yerba
+ 498. item_name_tfidf_yerba mate
+ 499. item_name_tfidf_zero
+ 500. item_name_tfidf_zero sugar
+ 501. item_name_tfidf_zin
+ 502. item_name_tfidf_zin pack
+ 503. bullet_points_tfidf_acid
+ 504. bullet_points_tfidf_add
+ 505. bullet_points_tfidf_added
+ 506. bullet_points_tfidf_added sugar
+ 507. bullet_points_tfidf_adding
+ 508. bullet_points_tfidf_addition
+ 509. bullet_points_tfidf_additional
+ 510. bullet_points_tfidf_additional details
+ 511. bullet_points_tfidf_additives
+ 512. bullet_points_tfidf_adds
+ 513. bullet_points_tfidf_adults
+ 514. bullet_points_tfidf_almond
+ 515. bullet_points_tfidf_almonds
+ 516. bullet_points_tfidf_alternative
+ 517. bullet_points_tfidf_amazing
+ 518. bullet_points_tfidf_amazon
+ 519. bullet_points_tfidf_america
+ 520. bullet_points_tfidf_american
+ 521. bullet_points_tfidf_antioxidants
+ 522. bullet_points_tfidf_anytime
+ 523. bullet_points_tfidf_apple
+ 524. bullet_points_tfidf_arabica
+ 525. bullet_points_tfidf_arabica coffee
+ 526. bullet_points_tfidf_aroma
+ 527. bullet_points_tfidf_aromatic
+ 528. bullet_points_tfidf_artificial
+ 529. bullet_points_tfidf_artificial colors
+ 530. bullet_points_tfidf_artificial flavors
+ 531. bullet_points_tfidf_assorted
+ 532. bullet_points_tfidf_assortment
+ 533. bullet_points_tfidf_authentic
+ 534. bullet_points_tfidf_available
+ 535. bullet_points_tfidf_baby
+ 536. bullet_points_tfidf_bag
+ 537. bullet_points_tfidf_bags
+ 538. bullet_points_tfidf_bags packed
+ 539. bullet_points_tfidf_baked
+ 540. bullet_points_tfidf_baked goods
+ 541. bullet_points_tfidf_baking
+ 542. bullet_points_tfidf_balance
+ 543. bullet_points_tfidf_balanced
+ 544. bullet_points_tfidf_banana
+ 545. bullet_points_tfidf_bar
+ 546. bullet_points_tfidf_bars
+ 547. bullet_points_tfidf_base
+ 548. bullet_points_tfidf_based
+ 549. bullet_points_tfidf_batch
+ 550. bullet_points_tfidf_batches
+ 551. bullet_points_tfidf_bbq
+ 552. bullet_points_tfidf_bean
+ 553. bullet_points_tfidf_beans
+ 554. bullet_points_tfidf_beef
+ 555. bullet_points_tfidf_benefits
+ 556. bullet_points_tfidf_berry
+ 557. bullet_points_tfidf_best
+ 558. bullet_points_tfidf_better
+ 559. bullet_points_tfidf_beverage
+ 560. bullet_points_tfidf_beverages
+ 561. bullet_points_tfidf_big
+ 562. bullet_points_tfidf_birthday
+ 563. bullet_points_tfidf_bite
+ 564. bullet_points_tfidf_black
+ 565. bullet_points_tfidf_black tea
+ 566. bullet_points_tfidf_blend
+ 567. bullet_points_tfidf_blended
+ 568. bullet_points_tfidf_blends
+ 569. bullet_points_tfidf_blue
+ 570. bullet_points_tfidf_blueberry
+ 571. bullet_points_tfidf_body
+ 572. bullet_points_tfidf_bold
+ 573. bullet_points_tfidf_boost
+ 574. bullet_points_tfidf_bottle
+ 575. bullet_points_tfidf_bottles
+ 576. bullet_points_tfidf_bowl
+ 577. bullet_points_tfidf_box
+ 578. bullet_points_tfidf_boxes
+ 579. bullet_points_tfidf_bpa
+ 580. bullet_points_tfidf_brand
+ 581. bullet_points_tfidf_bread
+ 582. bullet_points_tfidf_breakfast
+ 583. bullet_points_tfidf_brew
+ 584. bullet_points_tfidf_brewing
+ 585. bullet_points_tfidf_bright
+ 586. bullet_points_tfidf_bring
+ 587. bullet_points_tfidf_brings
+ 588. bullet_points_tfidf_brown
+ 589. bullet_points_tfidf_buds
+ 590. bullet_points_tfidf_bulk
+ 591. bullet_points_tfidf_burst
+ 592. bullet_points_tfidf_business
+ 593. bullet_points_tfidf_butter
+ 594. bullet_points_tfidf_buy
+ 595. bullet_points_tfidf_caffeine
+ 596. bullet_points_tfidf_caffeine free
+ 597. bullet_points_tfidf_cake
+ 598. bullet_points_tfidf_cakes
+ 599. bullet_points_tfidf_calcium
+ 600. bullet_points_tfidf_california
+ 601. bullet_points_tfidf_calorie
+ 602. bullet_points_tfidf_calories
+ 603. bullet_points_tfidf_candies
+ 604. bullet_points_tfidf_candy
+ 605. bullet_points_tfidf_cane
+ 606. bullet_points_tfidf_canned
+ 607. bullet_points_tfidf_cans
+ 608. bullet_points_tfidf_caramel
+ 609. bullet_points_tfidf_carb
+ 610. bullet_points_tfidf_carbs
+ 611. bullet_points_tfidf_care
+ 612. bullet_points_tfidf_carefully
+ 613. bullet_points_tfidf_cashews
+ 614. bullet_points_tfidf_cereal
+ 615. bullet_points_tfidf_certified
+ 616. bullet_points_tfidf_certified gluten
+ 617. bullet_points_tfidf_certified kosher
+ 618. bullet_points_tfidf_certified organic
+ 619. bullet_points_tfidf_chai
+ 620. bullet_points_tfidf_chamomile
+ 621. bullet_points_tfidf_chamomile tea
+ 622. bullet_points_tfidf_cheddar
+ 623. bullet_points_tfidf_cheese
+ 624. bullet_points_tfidf_cherry
+ 625. bullet_points_tfidf_chewy
+ 626. bullet_points_tfidf_chicken
+ 627. bullet_points_tfidf_chili
+ 628. bullet_points_tfidf_chip
+ 629. bullet_points_tfidf_chips
+ 630. bullet_points_tfidf_chocolate
+ 631. bullet_points_tfidf_choice
+ 632. bullet_points_tfidf_cholesterol
+ 633. bullet_points_tfidf_christmas
+ 634. bullet_points_tfidf_cinnamon
+ 635. bullet_points_tfidf_citrus
+ 636. bullet_points_tfidf_classic
+ 637. bullet_points_tfidf_clean
+ 638. bullet_points_tfidf_cm
+ 639. bullet_points_tfidf_cocktail
+ 640. bullet_points_tfidf_cocktails
+ 641. bullet_points_tfidf_cocoa
+ 642. bullet_points_tfidf_coconut
+ 643. bullet_points_tfidf_coffee
+ 644. bullet_points_tfidf_coffee beans
+ 645. bullet_points_tfidf_coffee pods
+ 646. bullet_points_tfidf_coffees
+ 647. bullet_points_tfidf_cold
+ 648. bullet_points_tfidf_color
+ 649. bullet_points_tfidf_colors
+ 650. bullet_points_tfidf_colors flavors
+ 651. bullet_points_tfidf_combination
+ 652. bullet_points_tfidf_come
+ 653. bullet_points_tfidf_comes
+ 654. bullet_points_tfidf_commitment
+ 655. bullet_points_tfidf_committed
+ 656. bullet_points_tfidf_company
+ 657. bullet_points_tfidf_compatible
+ 658. bullet_points_tfidf_contain
+ 659. bullet_points_tfidf_container
+ 660. bullet_points_tfidf_contains
+ 661. bullet_points_tfidf_contains ounce
+ 662. bullet_points_tfidf_contains oz
+ 663. bullet_points_tfidf_content
+ 664. bullet_points_tfidf_convenience
+ 665. bullet_points_tfidf_convenient
+ 666. bullet_points_tfidf_convenient upright
+ 667. bullet_points_tfidf_cook
+ 668. bullet_points_tfidf_cooked
+ 669. bullet_points_tfidf_cookie
+ 670. bullet_points_tfidf_cookies
+ 671. bullet_points_tfidf_cooking
+ 672. bullet_points_tfidf_cool
+ 673. bullet_points_tfidf_corn
+ 674. bullet_points_tfidf_corn syrup
+ 675. bullet_points_tfidf_count
+ 676. bullet_points_tfidf_country
+ 677. bullet_points_tfidf_covered
+ 678. bullet_points_tfidf_crackers
+ 679. bullet_points_tfidf_crafted
+ 680. bullet_points_tfidf_cravings
+ 681. bullet_points_tfidf_cream
+ 682. bullet_points_tfidf_creamy
+ 683. bullet_points_tfidf_create
+ 684. bullet_points_tfidf_creating
+ 685. bullet_points_tfidf_creations
+ 686. bullet_points_tfidf_crisp
+ 687. bullet_points_tfidf_crispy
+ 688. bullet_points_tfidf_crunch
+ 689. bullet_points_tfidf_crunchy
+ 690. bullet_points_tfidf_culinary
+ 691. bullet_points_tfidf_cup
+ 692. bullet_points_tfidf_cups
+ 693. bullet_points_tfidf_customers
+ 694. bullet_points_tfidf_cut
+ 695. bullet_points_tfidf_daily
+ 696. bullet_points_tfidf_dairy
+ 697. bullet_points_tfidf_dairy free
+ 698. bullet_points_tfidf_dark
+ 699. bullet_points_tfidf_dark chocolate
+ 700. bullet_points_tfidf_day
+ 701. bullet_points_tfidf_days
+ 702. bullet_points_tfidf_decaf
+ 703. bullet_points_tfidf_delicious
+ 704. bullet_points_tfidf_deliciously
+ 705. bullet_points_tfidf_delight
+ 706. bullet_points_tfidf_delightful
+ 707. bullet_points_tfidf_delish
+ 708. bullet_points_tfidf_deliver
+ 709. bullet_points_tfidf_delivers
+ 710. bullet_points_tfidf_designed
+ 711. bullet_points_tfidf_dessert
+ 712. bullet_points_tfidf_desserts
+ 713. bullet_points_tfidf_details
+ 714. bullet_points_tfidf_details available
+ 715. bullet_points_tfidf_diet
+ 716. bullet_points_tfidf_dietary
+ 717. bullet_points_tfidf_diets
+ 718. bullet_points_tfidf_different
+ 719. bullet_points_tfidf_dinner
+ 720. bullet_points_tfidf_dish
+ 721. bullet_points_tfidf_dishes
+ 722. bullet_points_tfidf_don
+ 723. bullet_points_tfidf_dressing
+ 724. bullet_points_tfidf_dried
+ 725. bullet_points_tfidf_drink
+ 726. bullet_points_tfidf_drinks
+ 727. bullet_points_tfidf_dry
+ 728. bullet_points_tfidf_earthy
+ 729. bullet_points_tfidf_easily
+ 730. bullet_points_tfidf_easter
+ 731. bullet_points_tfidf_easy
+ 732. bullet_points_tfidf_easy use
+ 733. bullet_points_tfidf_eat
+ 734. bullet_points_tfidf_edible
+ 735. bullet_points_tfidf_egg
+ 736. bullet_points_tfidf_eggs
+ 737. bullet_points_tfidf_elevate
+ 738. bullet_points_tfidf_energy
+ 739. bullet_points_tfidf_enhance
+ 740. bullet_points_tfidf_enjoy
+ 741. bullet_points_tfidf_ensure
+ 742. bullet_points_tfidf_ensures
+ 743. bullet_points_tfidf_ensuring
+ 744. bullet_points_tfidf_espresso
+ 745. bullet_points_tfidf_essence
+ 746. bullet_points_tfidf_essential
+ 747. bullet_points_tfidf_everyday
+ 748. bullet_points_tfidf_excellent
+ 749. bullet_points_tfidf_exceptional
+ 750. bullet_points_tfidf_experience
+ 751. bullet_points_tfidf_extra
+ 752. bullet_points_tfidf_extract
+ 753. bullet_points_tfidf_facility
+ 754. bullet_points_tfidf_fair
+ 755. bullet_points_tfidf_family
+ 756. bullet_points_tfidf_family owned
+ 757. bullet_points_tfidf_farmers
+ 758. bullet_points_tfidf_farms
+ 759. bullet_points_tfidf_fat
+ 760. bullet_points_tfidf_fat free
+ 761. bullet_points_tfidf_fats
+ 762. bullet_points_tfidf_favorite
+ 763. bullet_points_tfidf_favors
+ 764. bullet_points_tfidf_features
+ 765. bullet_points_tfidf_feel
+ 766. bullet_points_tfidf_fiber
+ 767. bullet_points_tfidf_filled
+ 768. bullet_points_tfidf_fillers
+ 769. bullet_points_tfidf_fillers manufacturer
+ 770. bullet_points_tfidf_filling
+ 771. bullet_points_tfidf_fine
+ 772. bullet_points_tfidf_finest
+ 773. bullet_points_tfidf_finish
+ 774. bullet_points_tfidf_fish
+ 775. bullet_points_tfidf_fl
+ 776. bullet_points_tfidf_fl oz
+ 777. bullet_points_tfidf_flavor
+ 778. bullet_points_tfidf_flavor fillers
+ 779. bullet_points_tfidf_flavored
+ 780. bullet_points_tfidf_flavorful
+ 781. bullet_points_tfidf_flavoring
+ 782. bullet_points_tfidf_flavors
+ 783. bullet_points_tfidf_flavors colors
+ 784. bullet_points_tfidf_flour
+ 785. bullet_points_tfidf_flower
+ 786. bullet_points_tfidf_flowers
+ 787. bullet_points_tfidf_food
+ 788. bullet_points_tfidf_food live
+ 789. bullet_points_tfidf_foods
+ 790. bullet_points_tfidf_formula
+ 791. bullet_points_tfidf_free
+ 792. bullet_points_tfidf_free dairy
+ 793. bullet_points_tfidf_free gluten
+ 794. bullet_points_tfidf_free kosher
+ 795. bullet_points_tfidf_free non
+ 796. bullet_points_tfidf_free vegan
+ 797. bullet_points_tfidf_freeze
+ 798. bullet_points_tfidf_french
+ 799. bullet_points_tfidf_fresh
+ 800. bullet_points_tfidf_freshest
+ 801. bullet_points_tfidf_freshness
+ 802. bullet_points_tfidf_friendly
+ 803. bullet_points_tfidf_friends
+ 804. bullet_points_tfidf_fructose
+ 805. bullet_points_tfidf_fructose corn
+ 806. bullet_points_tfidf_fruit
+ 807. bullet_points_tfidf_fruits
+ 808. bullet_points_tfidf_fruity
+ 809. bullet_points_tfidf_fun
+ 810. bullet_points_tfidf_garlic
+ 811. bullet_points_tfidf_gift
+ 812. bullet_points_tfidf_gifts
+ 813. bullet_points_tfidf_ginger
+ 814. bullet_points_tfidf_glass
+ 815. bullet_points_tfidf_gluten
+ 816. bullet_points_tfidf_gluten free
+ 817. bullet_points_tfidf_gmo
+ 818. bullet_points_tfidf_gmo project
+ 819. bullet_points_tfidf_golden
+ 820. bullet_points_tfidf_good
+ 821. bullet_points_tfidf_good source
+ 822. bullet_points_tfidf_goodness
+ 823. bullet_points_tfidf_goods
+ 824. bullet_points_tfidf_gourmet
+ 825. bullet_points_tfidf_goya
+ 826. bullet_points_tfidf_grade
+ 827. bullet_points_tfidf_grain
+ 828. bullet_points_tfidf_grains
+ 829. bullet_points_tfidf_grams
+ 830. bullet_points_tfidf_granola
+ 831. bullet_points_tfidf_great
+ 832. bullet_points_tfidf_great taste
+ 833. bullet_points_tfidf_green
+ 834. bullet_points_tfidf_green tea
+ 835. bullet_points_tfidf_ground
+ 836. bullet_points_tfidf_ground coffee
+ 837. bullet_points_tfidf_grown
+ 838. bullet_points_tfidf_guilt
+ 839. bullet_points_tfidf_guilt free
+ 840. bullet_points_tfidf_gum
+ 841. bullet_points_tfidf_gummy
+ 842. bullet_points_tfidf_hair
+ 843. bullet_points_tfidf_halloween
+ 844. bullet_points_tfidf_hand
+ 845. bullet_points_tfidf_happy
+ 846. bullet_points_tfidf_hard
+ 847. bullet_points_tfidf_health
+ 848. bullet_points_tfidf_healthier
+ 849. bullet_points_tfidf_healthy
+ 850. bullet_points_tfidf_heart
+ 851. bullet_points_tfidf_hearty
+ 852. bullet_points_tfidf_heat
+ 853. bullet_points_tfidf_help
+ 854. bullet_points_tfidf_helps
+ 855. bullet_points_tfidf_herbal
+ 856. bullet_points_tfidf_herbal tea
+ 857. bullet_points_tfidf_herbs
+ 858. bullet_points_tfidf_hibiscus
+ 859. bullet_points_tfidf_high
+ 860. bullet_points_tfidf_high fructose
+ 861. bullet_points_tfidf_high protein
+ 862. bullet_points_tfidf_high quality
+ 863. bullet_points_tfidf_highest
+ 864. bullet_points_tfidf_highest quality
+ 865. bullet_points_tfidf_highly
+ 866. bullet_points_tfidf_holiday
+ 867. bullet_points_tfidf_home
+ 868. bullet_points_tfidf_homemade
+ 869. bullet_points_tfidf_honey
+ 870. bullet_points_tfidf_hot
+ 871. bullet_points_tfidf_hydration
+ 872. bullet_points_tfidf_ice
+ 873. bullet_points_tfidf_ice cream
+ 874. bullet_points_tfidf_iced
+ 875. bullet_points_tfidf_ideal
+ 876. bullet_points_tfidf_include
+ 877. bullet_points_tfidf_includes
+ 878. bullet_points_tfidf_including
+ 879. bullet_points_tfidf_india
+ 880. bullet_points_tfidf_indian
+ 881. bullet_points_tfidf_individual
+ 882. bullet_points_tfidf_individually
+ 883. bullet_points_tfidf_individually wrapped
+ 884. bullet_points_tfidf_indulge
+ 885. bullet_points_tfidf_infused
+ 886. bullet_points_tfidf_ingredient
+ 887. bullet_points_tfidf_ingredients
+ 888. bullet_points_tfidf_inspired
+ 889. bullet_points_tfidf_instant
+ 890. bullet_points_tfidf_iron
+ 891. bullet_points_tfidf_irresistible
+ 892. bullet_points_tfidf_italian
+ 893. bullet_points_tfidf_italy
+ 894. bullet_points_tfidf_item
+ 895. bullet_points_tfidf_item package
+ 896. bullet_points_tfidf_jar
+ 897. bullet_points_tfidf_jelly
+ 898. bullet_points_tfidf_jerky
+ 899. bullet_points_tfidf_juice
+ 900. bullet_points_tfidf_just
+ 901. bullet_points_tfidf_keto
+ 902. bullet_points_tfidf_keto friendly
+ 903. bullet_points_tfidf_keurig
+ 904. bullet_points_tfidf_kick
+ 905. bullet_points_tfidf_kids
+ 906. bullet_points_tfidf_kitchen
+ 907. bullet_points_tfidf_know
+ 908. bullet_points_tfidf_known
+ 909. bullet_points_tfidf_kosher
+ 910. bullet_points_tfidf_kosher certified
+ 911. bullet_points_tfidf_large
+ 912. bullet_points_tfidf_lasting
+ 913. bullet_points_tfidf_lb
+ 914. bullet_points_tfidf_lbs
+ 915. bullet_points_tfidf_leaf
+ 916. bullet_points_tfidf_leaf tea
+ 917. bullet_points_tfidf_leaves
+ 918. bullet_points_tfidf_lemon
+ 919. bullet_points_tfidf_let
+ 920. bullet_points_tfidf_level
+ 921. bullet_points_tfidf_life
+ 922. bullet_points_tfidf_lifestyle
+ 923. bullet_points_tfidf_light
+ 924. bullet_points_tfidf_like
+ 925. bullet_points_tfidf_lime
+ 926. bullet_points_tfidf_liquid
+ 927. bullet_points_tfidf_little
+ 928. bullet_points_tfidf_live
+ 929. bullet_points_tfidf_ll
+ 930. bullet_points_tfidf_long
+ 931. bullet_points_tfidf_looking
+ 932. bullet_points_tfidf_loose
+ 933. bullet_points_tfidf_loose leaf
+ 934. bullet_points_tfidf_love
+ 935. bullet_points_tfidf_loved
+ 936. bullet_points_tfidf_lovers
+ 937. bullet_points_tfidf_low
+ 938. bullet_points_tfidf_low calorie
+ 939. bullet_points_tfidf_low carb
+ 940. bullet_points_tfidf_lunch
+ 941. bullet_points_tfidf_make
+ 942. bullet_points_tfidf_makes
+ 943. bullet_points_tfidf_making
+ 944. bullet_points_tfidf_mango
+ 945. bullet_points_tfidf_manufacturer
+ 946. bullet_points_tfidf_manufacturer terravita
+ 947. bullet_points_tfidf_mate
+ 948. bullet_points_tfidf_meal
+ 949. bullet_points_tfidf_meals
+ 950. bullet_points_tfidf_means
+ 951. bullet_points_tfidf_meat
+ 952. bullet_points_tfidf_meats
+ 953. bullet_points_tfidf_medium
+ 954. bullet_points_tfidf_medium roast
+ 955. bullet_points_tfidf_mexican
+ 956. bullet_points_tfidf_mg
+ 957. bullet_points_tfidf_microwave
+ 958. bullet_points_tfidf_mild
+ 959. bullet_points_tfidf_milk
+ 960. bullet_points_tfidf_milk chocolate
+ 961. bullet_points_tfidf_minerals
+ 962. bullet_points_tfidf_mini
+ 963. bullet_points_tfidf_mint
+ 964. bullet_points_tfidf_minutes
+ 965. bullet_points_tfidf_mix
+ 966. bullet_points_tfidf_mixed
+ 967. bullet_points_tfidf_mixes
+ 968. bullet_points_tfidf_morning
+ 969. bullet_points_tfidf_mouth
+ 970. bullet_points_tfidf_movie
+ 971. bullet_points_tfidf_msg
+ 972. bullet_points_tfidf_natural
+ 973. bullet_points_tfidf_natural flavors
+ 974. bullet_points_tfidf_natural ingredients
+ 975. bullet_points_tfidf_naturally
+ 976. bullet_points_tfidf_nature
+ 977. bullet_points_tfidf_need
+ 978. bullet_points_tfidf_needs
+ 979. bullet_points_tfidf_net
+ 980. bullet_points_tfidf_new
+ 981. bullet_points_tfidf_night
+ 982. bullet_points_tfidf_non
+ 983. bullet_points_tfidf_non gmo
+ 984. bullet_points_tfidf_noodles
+ 985. bullet_points_tfidf_notes
+ 986. bullet_points_tfidf_nut
+ 987. bullet_points_tfidf_nutrients
+ 988. bullet_points_tfidf_nutrition
+ 989. bullet_points_tfidf_nutritional
+ 990. bullet_points_tfidf_nutritious
+ 991. bullet_points_tfidf_nuts
+ 992. bullet_points_tfidf_nutty
+ 993. bullet_points_tfidf_oatmeal
+ 994. bullet_points_tfidf_oats
+ 995. bullet_points_tfidf_occasion
+ 996. bullet_points_tfidf_offer
+ 997. bullet_points_tfidf_offering
+ 998. bullet_points_tfidf_offers
+ 999. bullet_points_tfidf_office
+1000. bullet_points_tfidf_oil
+1001. bullet_points_tfidf_oils
+1002. bullet_points_tfidf_old
+1003. bullet_points_tfidf_olive
+1004. bullet_points_tfidf_olive oil
+1005. bullet_points_tfidf_onion
+1006. bullet_points_tfidf_open
+1007. bullet_points_tfidf_option
+1008. bullet_points_tfidf_options
+1009. bullet_points_tfidf_orange
+1010. bullet_points_tfidf_orange peel
+1011. bullet_points_tfidf_order
+1012. bullet_points_tfidf_organic
+1013. bullet_points_tfidf_organic non
+1014. bullet_points_tfidf_origin
+1015. bullet_points_tfidf_original
+1016. bullet_points_tfidf_ou
+1017. bullet_points_tfidf_ounce
+1018. bullet_points_tfidf_ounces
+1019. bullet_points_tfidf_owned
+1020. bullet_points_tfidf_oz
+1021. bullet_points_tfidf_oz loose
+1022. bullet_points_tfidf_pack
+1023. bullet_points_tfidf_package
+1024. bullet_points_tfidf_packaged
+1025. bullet_points_tfidf_packaging
+1026. bullet_points_tfidf_packed
+1027. bullet_points_tfidf_packed convenient
+1028. bullet_points_tfidf_packets
+1029. bullet_points_tfidf_packs
+1030. bullet_points_tfidf_paleo
+1031. bullet_points_tfidf_pantry
+1032. bullet_points_tfidf_parties
+1033. bullet_points_tfidf_party
+1034. bullet_points_tfidf_pasta
+1035. bullet_points_tfidf_peach
+1036. bullet_points_tfidf_peanut
+1037. bullet_points_tfidf_peanut butter
+1038. bullet_points_tfidf_peanuts
+1039. bullet_points_tfidf_peel
+1040. bullet_points_tfidf_people
+1041. bullet_points_tfidf_pepper
+1042. bullet_points_tfidf_peppermint
+1043. bullet_points_tfidf_peppers
+1044. bullet_points_tfidf_perfect
+1045. bullet_points_tfidf_perfection
+1046. bullet_points_tfidf_perfectly
+1047. bullet_points_tfidf_pieces
+1048. bullet_points_tfidf_pineapple
+1049. bullet_points_tfidf_pink
+1050. bullet_points_tfidf_place
+1051. bullet_points_tfidf_planet
+1052. bullet_points_tfidf_plant
+1053. bullet_points_tfidf_plant based
+1054. bullet_points_tfidf_plastic
+1055. bullet_points_tfidf_plus
+1056. bullet_points_tfidf_pods
+1057. bullet_points_tfidf_pop
+1058. bullet_points_tfidf_popcorn
+1059. bullet_points_tfidf_popular
+1060. bullet_points_tfidf_pork
+1061. bullet_points_tfidf_possible
+1062. bullet_points_tfidf_potato
+1063. bullet_points_tfidf_pouch
+1064. bullet_points_tfidf_pouches
+1065. bullet_points_tfidf_pound
+1066. bullet_points_tfidf_pour
+1067. bullet_points_tfidf_powder
+1068. bullet_points_tfidf_premium
+1069. bullet_points_tfidf_premium ingredients
+1070. bullet_points_tfidf_premium quality
+1071. bullet_points_tfidf_prepare
+1072. bullet_points_tfidf_preservatives
+1073. bullet_points_tfidf_process
+1074. bullet_points_tfidf_processed
+1075. bullet_points_tfidf_product
+1076. bullet_points_tfidf_products
+1077. bullet_points_tfidf_profile
+1078. bullet_points_tfidf_project
+1079. bullet_points_tfidf_project verified
+1080. bullet_points_tfidf_protein
+1081. bullet_points_tfidf_proudly
+1082. bullet_points_tfidf_provide
+1083. bullet_points_tfidf_provides
+1084. bullet_points_tfidf_providing
+1085. bullet_points_tfidf_pumpkin
+1086. bullet_points_tfidf_punch
+1087. bullet_points_tfidf_pure
+1088. bullet_points_tfidf_quality
+1089. bullet_points_tfidf_quality ingredients
+1090. bullet_points_tfidf_quick
+1091. bullet_points_tfidf_range
+1092. bullet_points_tfidf_raspberry
+1093. bullet_points_tfidf_raw
+1094. bullet_points_tfidf_ready
+1095. bullet_points_tfidf_ready eat
+1096. bullet_points_tfidf_real
+1097. bullet_points_tfidf_recipe
+1098. bullet_points_tfidf_recipes
+1099. bullet_points_tfidf_recyclable
+1100. bullet_points_tfidf_red
+1101. bullet_points_tfidf_refreshing
+1102. bullet_points_tfidf_regular
+1103. bullet_points_tfidf_resealable
+1104. bullet_points_tfidf_rice
+1105. bullet_points_tfidf_rich
+1106. bullet_points_tfidf_right
+1107. bullet_points_tfidf_roast
+1108. bullet_points_tfidf_roasted
+1109. bullet_points_tfidf_robust
+1110. bullet_points_tfidf_rooibos
+1111. bullet_points_tfidf_rooibos tea
+1112. bullet_points_tfidf_root
+1113. bullet_points_tfidf_rose
+1114. bullet_points_tfidf_round
+1115. bullet_points_tfidf_safe
+1116. bullet_points_tfidf_salad
+1117. bullet_points_tfidf_salads
+1118. bullet_points_tfidf_salt
+1119. bullet_points_tfidf_salted
+1120. bullet_points_tfidf_satisfaction
+1121. bullet_points_tfidf_satisfy
+1122. bullet_points_tfidf_satisfying
+1123. bullet_points_tfidf_sauce
+1124. bullet_points_tfidf_sauces
+1125. bullet_points_tfidf_savor
+1126. bullet_points_tfidf_savory
+1127. bullet_points_tfidf_school
+1128. bullet_points_tfidf_sea
+1129. bullet_points_tfidf_sea salt
+1130. bullet_points_tfidf_seafood
+1131. bullet_points_tfidf_sealed
+1132. bullet_points_tfidf_seasoned
+1133. bullet_points_tfidf_seasoning
+1134. bullet_points_tfidf_seasonings
+1135. bullet_points_tfidf_seed
+1136. bullet_points_tfidf_seeds
+1137. bullet_points_tfidf_selected
+1138. bullet_points_tfidf_serve
+1139. bullet_points_tfidf_serving
+1140. bullet_points_tfidf_servings
+1141. bullet_points_tfidf_sesame
+1142. bullet_points_tfidf_set
+1143. bullet_points_tfidf_share
+1144. bullet_points_tfidf_sharing
+1145. bullet_points_tfidf_shelf
+1146. bullet_points_tfidf_shelf life
+1147. bullet_points_tfidf_signature
+1148. bullet_points_tfidf_simple
+1149. bullet_points_tfidf_simply
+1150. bullet_points_tfidf_single
+1151. bullet_points_tfidf_single serve
+1152. bullet_points_tfidf_sip
+1153. bullet_points_tfidf_size
+1154. bullet_points_tfidf_size oz
+1155. bullet_points_tfidf_size tea
+1156. bullet_points_tfidf_sized
+1157. bullet_points_tfidf_skin
+1158. bullet_points_tfidf_small
+1159. bullet_points_tfidf_smooth
+1160. bullet_points_tfidf_smoothies
+1161. bullet_points_tfidf_snack
+1162. bullet_points_tfidf_snacking
+1163. bullet_points_tfidf_snacks
+1164. bullet_points_tfidf_soda
+1165. bullet_points_tfidf_sodium
+1166. bullet_points_tfidf_soft
+1167. bullet_points_tfidf_soup
+1168. bullet_points_tfidf_soups
+1169. bullet_points_tfidf_sour
+1170. bullet_points_tfidf_source
+1171. bullet_points_tfidf_sourced
+1172. bullet_points_tfidf_soy
+1173. bullet_points_tfidf_sparkling
+1174. bullet_points_tfidf_special
+1175. bullet_points_tfidf_spice
+1176. bullet_points_tfidf_spices
+1177. bullet_points_tfidf_spicy
+1178. bullet_points_tfidf_spread
+1179. bullet_points_tfidf_sprinkle
+1180. bullet_points_tfidf_stable
+1181. bullet_points_tfidf_standards
+1182. bullet_points_tfidf_staple
+1183. bullet_points_tfidf_start
+1184. bullet_points_tfidf_states
+1185. bullet_points_tfidf_stay
+1186. bullet_points_tfidf_stevia
+1187. bullet_points_tfidf_stews
+1188. bullet_points_tfidf_sticks
+1189. bullet_points_tfidf_stir
+1190. bullet_points_tfidf_stock
+1191. bullet_points_tfidf_storage
+1192. bullet_points_tfidf_store
+1193. bullet_points_tfidf_strawberry
+1194. bullet_points_tfidf_strong
+1195. bullet_points_tfidf_style
+1196. bullet_points_tfidf_substitute
+1197. bullet_points_tfidf_sugar
+1198. bullet_points_tfidf_sugar free
+1199. bullet_points_tfidf_suitable
+1200. bullet_points_tfidf_super
+1201. bullet_points_tfidf_superior
+1202. bullet_points_tfidf_support
+1203. bullet_points_tfidf_sure
+1204. bullet_points_tfidf_sustainable
+1205. bullet_points_tfidf_sustainably
+1206. bullet_points_tfidf_sweet
+1207. bullet_points_tfidf_sweetened
+1208. bullet_points_tfidf_sweetener
+1209. bullet_points_tfidf_sweeteners
+1210. bullet_points_tfidf_sweetness
+1211. bullet_points_tfidf_syrup
+1212. bullet_points_tfidf_table
+1213. bullet_points_tfidf_tangy
+1214. bullet_points_tfidf_taste
+1215. bullet_points_tfidf_taste buds
+1216. bullet_points_tfidf_tastes
+1217. bullet_points_tfidf_tasting
+1218. bullet_points_tfidf_tasty
+1219. bullet_points_tfidf_tea
+1220. bullet_points_tfidf_tea bags
+1221. bullet_points_tfidf_tea packed
+1222. bullet_points_tfidf_teas
+1223. bullet_points_tfidf_terravita
+1224. bullet_points_tfidf_terravita size
+1225. bullet_points_tfidf_texture
+1226. bullet_points_tfidf_time
+1227. bullet_points_tfidf_today
+1228. bullet_points_tfidf_tomato
+1229. bullet_points_tfidf_tomatoes
+1230. bullet_points_tfidf_topping
+1231. bullet_points_tfidf_total
+1232. bullet_points_tfidf_touch
+1233. bullet_points_tfidf_tradition
+1234. bullet_points_tfidf_traditional
+1235. bullet_points_tfidf_trans
+1236. bullet_points_tfidf_trans fat
+1237. bullet_points_tfidf_travel
+1238. bullet_points_tfidf_treat
+1239. bullet_points_tfidf_treats
+1240. bullet_points_tfidf_tree
+1241. bullet_points_tfidf_tropical
+1242. bullet_points_tfidf_true
+1243. bullet_points_tfidf_trusted
+1244. bullet_points_tfidf_try
+1245. bullet_points_tfidf_tuna
+1246. bullet_points_tfidf_twist
+1247. bullet_points_tfidf_unique
+1248. bullet_points_tfidf_united
+1249. bullet_points_tfidf_united states
+1250. bullet_points_tfidf_upright
+1251. bullet_points_tfidf_upright pouch
+1252. bullet_points_tfidf_usa
+1253. bullet_points_tfidf_usda
+1254. bullet_points_tfidf_usda certified
+1255. bullet_points_tfidf_usda organic
+1256. bullet_points_tfidf_use
+1257. bullet_points_tfidf_used
+1258. bullet_points_tfidf_uses
+1259. bullet_points_tfidf_using
+1260. bullet_points_tfidf_value
+1261. bullet_points_tfidf_vanilla
+1262. bullet_points_tfidf_variety
+1263. bullet_points_tfidf_variety pack
+1264. bullet_points_tfidf_vary
+1265. bullet_points_tfidf_ve
+1266. bullet_points_tfidf_vegan
+1267. bullet_points_tfidf_vegan gluten
+1268. bullet_points_tfidf_vegetable
+1269. bullet_points_tfidf_vegetables
+1270. bullet_points_tfidf_vegetarian
+1271. bullet_points_tfidf_veggies
+1272. bullet_points_tfidf_verified
+1273. bullet_points_tfidf_versatile
+1274. bullet_points_tfidf_vibrant
+1275. bullet_points_tfidf_vinegar
+1276. bullet_points_tfidf_vitamin
+1277. bullet_points_tfidf_vitamins
+1278. bullet_points_tfidf_vitamins minerals
+1279. bullet_points_tfidf_want
+1280. bullet_points_tfidf_warm
+1281. bullet_points_tfidf_water
+1282. bullet_points_tfidf_way
+1283. bullet_points_tfidf_weight
+1284. bullet_points_tfidf_wellness
+1285. bullet_points_tfidf_wheat
+1286. bullet_points_tfidf_white
+1287. bullet_points_tfidf_white tea
+1288. bullet_points_tfidf_wholesome
+1289. bullet_points_tfidf_wide
+1290. bullet_points_tfidf_wild
+1291. bullet_points_tfidf_won
+1292. bullet_points_tfidf_wonderful
+1293. bullet_points_tfidf_work
+1294. bullet_points_tfidf_world
+1295. bullet_points_tfidf_wrapped
+1296. bullet_points_tfidf_year
+1297. bullet_points_tfidf_years
+1298. bullet_points_tfidf_yerba
+1299. bullet_points_tfidf_yerba mate
+1300. bullet_points_tfidf_yogurt
+1301. bullet_points_tfidf_zero
+1302. bullet_points_tfidf_zero sugar
+1303. description_tfidf_acid
+1304. description_tfidf_acidity
+1305. description_tfidf_add
+1306. description_tfidf_add ice
+1307. description_tfidf_add ice cold
+1308. description_tfidf_add milk
+1309. description_tfidf_add milk natural
+1310. description_tfidf_added
+1311. description_tfidf_adding
+1312. description_tfidf_addition
+1313. description_tfidf_additives
+1314. description_tfidf_adds
+1315. description_tfidf_affordability
+1316. description_tfidf_affordability look
+1317. description_tfidf_affordable
+1318. description_tfidf_affordable reliable
+1319. description_tfidf_affordable reliable constantly
+1320. description_tfidf_almond
+1321. description_tfidf_almonds
+1322. description_tfidf_alternative
+1323. description_tfidf_american
+1324. description_tfidf_antioxidants
+1325. description_tfidf_anytime
+1326. description_tfidf_apple
+1327. description_tfidf_apples
+1328. description_tfidf_aroma
+1329. description_tfidf_aromatic
+1330. description_tfidf_artificial
+1331. description_tfidf_authentic
+1332. description_tfidf_available
+1333. description_tfidf_baby
+1334. description_tfidf_backed
+1335. description_tfidf_backed personal
+1336. description_tfidf_backed personal guarantee
+1337. description_tfidf_bag
+1338. description_tfidf_bags
+1339. description_tfidf_bags sealed
+1340. description_tfidf_bags sealed freshness
+1341. description_tfidf_baked
+1342. description_tfidf_baked goods
+1343. description_tfidf_baking
+1344. description_tfidf_balance
+1345. description_tfidf_balanced
+1346. description_tfidf_banana
+1347. description_tfidf_bar
+1348. description_tfidf_bars
+1349. description_tfidf_based
+1350. description_tfidf_bbq
+1351. description_tfidf_bean
+1352. description_tfidf_beans
+1353. description_tfidf_beef
+1354. description_tfidf_benefits
+1355. description_tfidf_berries
+1356. description_tfidf_berry
+1357. description_tfidf_best
+1358. description_tfidf_better
+1359. description_tfidf_beverage
+1360. description_tfidf_beverages
+1361. description_tfidf_birthday
+1362. description_tfidf_bite
+1363. description_tfidf_black
+1364. description_tfidf_black tea
+1365. description_tfidf_blend
+1366. description_tfidf_blended
+1367. description_tfidf_blends
+1368. description_tfidf_blue
+1369. description_tfidf_blueberry
+1370. description_tfidf_body
+1371. description_tfidf_boil
+1372. description_tfidf_boil place
+1373. description_tfidf_boil place teabag
+1374. description_tfidf_boil place teaspoon
+1375. description_tfidf_boiled
+1376. description_tfidf_boiled water
+1377. description_tfidf_boiled water tea
+1378. description_tfidf_boiled water teabags
+1379. description_tfidf_boiling
+1380. description_tfidf_boiling water
+1381. description_tfidf_boiling water pot
+1382. description_tfidf_bold
+1383. description_tfidf_boost
+1384. description_tfidf_bottle
+1385. description_tfidf_bottles
+1386. description_tfidf_bottles bags
+1387. description_tfidf_bottles bags sealed
+1388. description_tfidf_box
+1389. description_tfidf_br
+1390. description_tfidf_br br
+1391. description_tfidf_br ingredients
+1392. description_tfidf_brand
+1393. description_tfidf_bread
+1394. description_tfidf_breakfast
+1395. description_tfidf_brew
+1396. description_tfidf_brewing
+1397. description_tfidf_brewing method
+1398. description_tfidf_brewing method bring
+1399. description_tfidf_brewing method make
+1400. description_tfidf_bring
+1401. description_tfidf_bring freshly
+1402. description_tfidf_bring freshly drawn
+1403. description_tfidf_brings
+1404. description_tfidf_brown
+1405. description_tfidf_buds
+1406. description_tfidf_bulk
+1407. description_tfidf_burst
+1408. description_tfidf_butter
+1409. description_tfidf_caffeine
+1410. description_tfidf_cake
+1411. description_tfidf_cakes
+1412. description_tfidf_california
+1413. description_tfidf_calorie
+1414. description_tfidf_calories
+1415. description_tfidf_candies
+1416. description_tfidf_candy
+1417. description_tfidf_caramel
+1418. description_tfidf_caramels
+1419. description_tfidf_carb
+1420. description_tfidf_care
+1421. description_tfidf_carefully
+1422. description_tfidf_case
+1423. description_tfidf_cereal
+1424. description_tfidf_certified
+1425. description_tfidf_certified independent
+1426. description_tfidf_certified independent laboratories
+1427. description_tfidf_certified organic
+1428. description_tfidf_chamomile
+1429. description_tfidf_chamomile tea
+1430. description_tfidf_cheese
+1431. description_tfidf_chemicals
+1432. description_tfidf_chemicals health
+1433. description_tfidf_chemicals health products
+1434. description_tfidf_cherry
+1435. description_tfidf_chewy
+1436. description_tfidf_chicken
+1437. description_tfidf_chili
+1438. description_tfidf_chips
+1439. description_tfidf_chocolate
+1440. description_tfidf_chocolates
+1441. description_tfidf_choice
+1442. description_tfidf_choose
+1443. description_tfidf_christmas
+1444. description_tfidf_cinnamon
+1445. description_tfidf_classic
+1446. description_tfidf_clean
+1447. description_tfidf_cocoa
+1448. description_tfidf_coconut
+1449. description_tfidf_coffee
+1450. description_tfidf_coffee beans
+1451. description_tfidf_cold
+1452. description_tfidf_cold water
+1453. description_tfidf_cold water garnish
+1454. description_tfidf_cold water pour
+1455. description_tfidf_cold water rolling
+1456. description_tfidf_cold water strain
+1457. description_tfidf_cold water sweeten
+1458. description_tfidf_color
+1459. description_tfidf_colors
+1460. description_tfidf_com
+1461. description_tfidf_combination
+1462. description_tfidf_come
+1463. description_tfidf_comes
+1464. description_tfidf_company
+1465. description_tfidf_constantly
+1466. description_tfidf_constantly searching
+1467. description_tfidf_constantly searching market
+1468. description_tfidf_contain
+1469. description_tfidf_container
+1470. description_tfidf_contains
+1471. description_tfidf_content
+1472. description_tfidf_control
+1473. description_tfidf_control raw
+1474. description_tfidf_control raw materials
+1475. description_tfidf_convenience
+1476. description_tfidf_convenient
+1477. description_tfidf_cook
+1478. description_tfidf_cooked
+1479. description_tfidf_cookie
+1480. description_tfidf_cookies
+1481. description_tfidf_cooking
+1482. description_tfidf_cool
+1483. description_tfidf_corn
+1484. description_tfidf_cover
+1485. description_tfidf_cover let
+1486. description_tfidf_cover let steep
+1487. description_tfidf_covered
+1488. description_tfidf_crafted
+1489. description_tfidf_cravings
+1490. description_tfidf_cream
+1491. description_tfidf_creamy
+1492. description_tfidf_create
+1493. description_tfidf_created
+1494. description_tfidf_creating
+1495. description_tfidf_creations
+1496. description_tfidf_crispy
+1497. description_tfidf_crunch
+1498. description_tfidf_crunchy
+1499. description_tfidf_culinary
+1500. description_tfidf_cup
+1501. description_tfidf_cup add
+1502. description_tfidf_cup add milk
+1503. description_tfidf_cup teapot
+1504. description_tfidf_cup teapot pour
+1505. description_tfidf_cups
+1506. description_tfidf_cups freshly
+1507. description_tfidf_cups freshly boiled
+1508. description_tfidf_customers
+1509. description_tfidf_cut
+1510. description_tfidf_daily
+1511. description_tfidf_dairy
+1512. description_tfidf_dandelion
+1513. description_tfidf_dark
+1514. description_tfidf_dark chocolate
+1515. description_tfidf_day
+1516. description_tfidf_decaf
+1517. description_tfidf_delicious
+1518. description_tfidf_delicious ingredients
+1519. description_tfidf_delight
+1520. description_tfidf_delightful
+1521. description_tfidf_delish
+1522. description_tfidf_deliver
+1523. description_tfidf_delivers
+1524. description_tfidf_description
+1525. description_tfidf_description available
+1526. description_tfidf_designed
+1527. description_tfidf_desired
+1528. description_tfidf_desired cup
+1529. description_tfidf_desired cup teapot
+1530. description_tfidf_dessert
+1531. description_tfidf_desserts
+1532. description_tfidf_detailed
+1533. description_tfidf_detailed description
+1534. description_tfidf_detailed description available
+1535. description_tfidf_diced
+1536. description_tfidf_diet
+1537. description_tfidf_dietary
+1538. description_tfidf_different
+1539. description_tfidf_direct
+1540. description_tfidf_discover
+1541. description_tfidf_dish
+1542. description_tfidf_dishes
+1543. description_tfidf_distributor
+1544. description_tfidf_don
+1545. description_tfidf_drawn
+1546. description_tfidf_drawn cold
+1547. description_tfidf_drawn cold water
+1548. description_tfidf_dried
+1549. description_tfidf_drink
+1550. description_tfidf_drinks
+1551. description_tfidf_dry
+1552. description_tfidf_earthy
+1553. description_tfidf_easy
+1554. description_tfidf_eat
+1555. description_tfidf_edible
+1556. description_tfidf_effects
+1557. description_tfidf_effects chemicals
+1558. description_tfidf_effects chemicals health
+1559. description_tfidf_eggs
+1560. description_tfidf_elements
+1561. description_tfidf_elements quality
+1562. description_tfidf_elements quality control
+1563. description_tfidf_elevate
+1564. description_tfidf_energy
+1565. description_tfidf_enhance
+1566. description_tfidf_enjoy
+1567. description_tfidf_ensure
+1568. description_tfidf_ensure family
+1569. description_tfidf_ensure family health
+1570. description_tfidf_ensures
+1571. description_tfidf_ensuring
+1572. description_tfidf_entire
+1573. description_tfidf_entire manufacturing
+1574. description_tfidf_entire manufacturing process
+1575. description_tfidf_essential
+1576. description_tfidf_established
+1577. description_tfidf_excellent
+1578. description_tfidf_exclusive
+1579. description_tfidf_exclusive line
+1580. description_tfidf_exclusive line premium
+1581. description_tfidf_exists
+1582. description_tfidf_exists meet
+1583. description_tfidf_exists meet ensure
+1584. description_tfidf_experience
+1585. description_tfidf_extra
+1586. description_tfidf_extract
+1587. description_tfidf_facility
+1588. description_tfidf_factory
+1589. description_tfidf_family
+1590. description_tfidf_family health
+1591. description_tfidf_family health wellness
+1592. description_tfidf_farms
+1593. description_tfidf_fat
+1594. description_tfidf_favorite
+1595. description_tfidf_favors
+1596. description_tfidf_features
+1597. description_tfidf_feel
+1598. description_tfidf_fiber
+1599. description_tfidf_filled
+1600. description_tfidf_fillers
+1601. description_tfidf_fine
+1602. description_tfidf_finest
+1603. description_tfidf_finest purest
+1604. description_tfidf_finest purest potent
+1605. description_tfidf_fish
+1606. description_tfidf_flavor
+1607. description_tfidf_flavor hot
+1608. description_tfidf_flavor hot tea
+1609. description_tfidf_flavored
+1610. description_tfidf_flavorful
+1611. description_tfidf_flavoring
+1612. description_tfidf_flavors
+1613. description_tfidf_flour
+1614. description_tfidf_flower
+1615. description_tfidf_flowers
+1616. description_tfidf_food
+1617. description_tfidf_food products
+1618. description_tfidf_foods
+1619. description_tfidf_foundation
+1620. description_tfidf_free
+1621. description_tfidf_french
+1622. description_tfidf_fresh
+1623. description_tfidf_freshly
+1624. description_tfidf_freshly boiled
+1625. description_tfidf_freshly boiled water
+1626. description_tfidf_freshly drawn
+1627. description_tfidf_freshly drawn cold
+1628. description_tfidf_freshness
+1629. description_tfidf_freshness products
+1630. description_tfidf_freshness products prepared
+1631. description_tfidf_freshness shipped
+1632. description_tfidf_freshness shipped highest
+1633. description_tfidf_friendly
+1634. description_tfidf_friends
+1635. description_tfidf_fruit
+1636. description_tfidf_fruits
+1637. description_tfidf_fruity
+1638. description_tfidf_fun
+1639. description_tfidf_garlic
+1640. description_tfidf_garnish
+1641. description_tfidf_garnish sweeten
+1642. description_tfidf_garnish sweeten taste
+1643. description_tfidf_garnish taste
+1644. description_tfidf_garnish taste terravita
+1645. description_tfidf_gift
+1646. description_tfidf_ginger
+1647. description_tfidf_glass
+1648. description_tfidf_gluten
+1649. description_tfidf_gluten free
+1650. description_tfidf_gmo
+1651. description_tfidf_golden
+1652. description_tfidf_good
+1653. description_tfidf_goodness
+1654. description_tfidf_goods
+1655. description_tfidf_gourmet
+1656. description_tfidf_gourmet food
+1657. description_tfidf_grade
+1658. description_tfidf_grain
+1659. description_tfidf_grams
+1660. description_tfidf_granola
+1661. description_tfidf_great
+1662. description_tfidf_green
+1663. description_tfidf_green tea
+1664. description_tfidf_ground
+1665. description_tfidf_grown
+1666. description_tfidf_guarantee
+1667. description_tfidf_guarantee terravita
+1668. description_tfidf_guarantee terravita exists
+1669. description_tfidf_guilt
+1670. description_tfidf_guilt free
+1671. description_tfidf_gum
+1672. description_tfidf_gummy
+1673. description_tfidf_hallmarked
+1674. description_tfidf_hallmarked highest
+1675. description_tfidf_hallmarked highest possible
+1676. description_tfidf_hand
+1677. description_tfidf_hard
+1678. description_tfidf_harmful
+1679. description_tfidf_harmful effects
+1680. description_tfidf_harmful effects chemicals
+1681. description_tfidf_health
+1682. description_tfidf_health products
+1683. description_tfidf_health products strive
+1684. description_tfidf_health wellness
+1685. description_tfidf_health wellness harmful
+1686. description_tfidf_healthy
+1687. description_tfidf_heart
+1688. description_tfidf_heat
+1689. description_tfidf_heat resistant
+1690. description_tfidf_heat resistant pitcher
+1691. description_tfidf_help
+1692. description_tfidf_herbal
+1693. description_tfidf_herbal tea
+1694. description_tfidf_herbs
+1695. description_tfidf_hibiscus
+1696. description_tfidf_high
+1697. description_tfidf_high quality
+1698. description_tfidf_highest
+1699. description_tfidf_highest elements
+1700. description_tfidf_highest elements quality
+1701. description_tfidf_highest possible
+1702. description_tfidf_highest possible standards
+1703. description_tfidf_highest quality
+1704. description_tfidf_holiday
+1705. description_tfidf_hollywood
+1706. description_tfidf_hollywood california
+1707. description_tfidf_home
+1708. description_tfidf_homemade
+1709. description_tfidf_honey
+1710. description_tfidf_hot
+1711. description_tfidf_hot tea
+1712. description_tfidf_hot tea brewing
+1713. description_tfidf_ice
+1714. description_tfidf_ice cold
+1715. description_tfidf_ice cold water
+1716. description_tfidf_ice cream
+1717. description_tfidf_iced
+1718. description_tfidf_iced tea
+1719. description_tfidf_iced tea brewing
+1720. description_tfidf_ideal
+1721. description_tfidf_includes
+1722. description_tfidf_including
+1723. description_tfidf_including moment
+1724. description_tfidf_including moment bottles
+1725. description_tfidf_independent
+1726. description_tfidf_independent laboratories
+1727. description_tfidf_independent laboratories backed
+1728. description_tfidf_india
+1729. description_tfidf_indian
+1730. description_tfidf_individually
+1731. description_tfidf_individually wrapped
+1732. description_tfidf_indulge
+1733. description_tfidf_ingredient
+1734. description_tfidf_ingredients
+1735. description_tfidf_ingredients world
+1736. description_tfidf_ingredients world terravita
+1737. description_tfidf_innovation
+1738. description_tfidf_instant
+1739. description_tfidf_iron
+1740. description_tfidf_irresistible
+1741. description_tfidf_italian
+1742. description_tfidf_jar
+1743. description_tfidf_jelly
+1744. description_tfidf_jerky
+1745. description_tfidf_jordan
+1746. description_tfidf_jordan almonds
+1747. description_tfidf_juice
+1748. description_tfidf_just
+1749. description_tfidf_keto
+1750. description_tfidf_kids
+1751. description_tfidf_kitchen
+1752. description_tfidf_know
+1753. description_tfidf_known
+1754. description_tfidf_kosher
+1755. description_tfidf_laboratories
+1756. description_tfidf_laboratories backed
+1757. description_tfidf_laboratories backed personal
+1758. description_tfidf_large
+1759. description_tfidf_lb
+1760. description_tfidf_leaf
+1761. description_tfidf_leaves
+1762. description_tfidf_lemon
+1763. description_tfidf_lemon peel
+1764. description_tfidf_lemongrass
+1765. description_tfidf_let
+1766. description_tfidf_let steep
+1767. description_tfidf_let steep minutes
+1768. description_tfidf_level
+1769. description_tfidf_li
+1770. description_tfidf_li li
+1771. description_tfidf_licorice
+1772. description_tfidf_life
+1773. description_tfidf_light
+1774. description_tfidf_like
+1775. description_tfidf_lime
+1776. description_tfidf_line
+1777. description_tfidf_line premium
+1778. description_tfidf_line premium quality
+1779. description_tfidf_liquid
+1780. description_tfidf_liter
+1781. description_tfidf_liter quart
+1782. description_tfidf_liter quart place
+1783. description_tfidf_little
+1784. description_tfidf_live
+1785. description_tfidf_ll
+1786. description_tfidf_located
+1787. description_tfidf_long
+1788. description_tfidf_look
+1789. description_tfidf_looking
+1790. description_tfidf_loose
+1791. description_tfidf_loose leaf
+1792. description_tfidf_love
+1793. description_tfidf_loved
+1794. description_tfidf_lovers
+1795. description_tfidf_low
+1796. description_tfidf_maintain
+1797. description_tfidf_maintain affordability
+1798. description_tfidf_maintain affordability look
+1799. description_tfidf_make
+1800. description_tfidf_make liter
+1801. description_tfidf_make liter quart
+1802. description_tfidf_make products
+1803. description_tfidf_make products affordable
+1804. description_tfidf_makes
+1805. description_tfidf_making
+1806. description_tfidf_mango
+1807. description_tfidf_manufacturer
+1808. description_tfidf_manufacturing
+1809. description_tfidf_manufacturing process
+1810. description_tfidf_manufacturing process including
+1811. description_tfidf_market
+1812. description_tfidf_market maintain
+1813. description_tfidf_market maintain affordability
+1814. description_tfidf_mate
+1815. description_tfidf_materials
+1816. description_tfidf_materials entire
+1817. description_tfidf_materials entire manufacturing
+1818. description_tfidf_meal
+1819. description_tfidf_meals
+1820. description_tfidf_meat
+1821. description_tfidf_meats
+1822. description_tfidf_medium
+1823. description_tfidf_meet
+1824. description_tfidf_meet ensure
+1825. description_tfidf_meet ensure family
+1826. description_tfidf_method
+1827. description_tfidf_method bring
+1828. description_tfidf_method bring freshly
+1829. description_tfidf_method make
+1830. description_tfidf_method make liter
+1831. description_tfidf_mg
+1832. description_tfidf_mild
+1833. description_tfidf_milk
+1834. description_tfidf_milk chocolate
+1835. description_tfidf_milk natural
+1836. description_tfidf_milk natural sweeteners
+1837. description_tfidf_minerals
+1838. description_tfidf_mini
+1839. description_tfidf_mint
+1840. description_tfidf_minutes
+1841. description_tfidf_minutes pour
+1842. description_tfidf_minutes pour cup
+1843. description_tfidf_minutes quarter
+1844. description_tfidf_minutes quarter serving
+1845. description_tfidf_minutes serving
+1846. description_tfidf_minutes serving pitcher
+1847. description_tfidf_minutes strain
+1848. description_tfidf_minutes strain pour
+1849. description_tfidf_mix
+1850. description_tfidf_mixed
+1851. description_tfidf_mixes
+1852. description_tfidf_moment
+1853. description_tfidf_moment bottles
+1854. description_tfidf_moment bottles bags
+1855. description_tfidf_morning
+1856. description_tfidf_mouth
+1857. description_tfidf_natural
+1858. description_tfidf_natural source
+1859. description_tfidf_natural source products
+1860. description_tfidf_natural sweeteners
+1861. description_tfidf_natural sweeteners taste
+1862. description_tfidf_naturally
+1863. description_tfidf_nature
+1864. description_tfidf_nbsp
+1865. description_tfidf_need
+1866. description_tfidf_needs
+1867. description_tfidf_new
+1868. description_tfidf_non
+1869. description_tfidf_non gmo
+1870. description_tfidf_north
+1871. description_tfidf_north hollywood
+1872. description_tfidf_north hollywood california
+1873. description_tfidf_note
+1874. description_tfidf_notes
+1875. description_tfidf_nut
+1876. description_tfidf_nutrients
+1877. description_tfidf_nutrition
+1878. description_tfidf_nutritional
+1879. description_tfidf_nutritious
+1880. description_tfidf_nuts
+1881. description_tfidf_nutty
+1882. description_tfidf_occasion
+1883. description_tfidf_offer
+1884. description_tfidf_offering
+1885. description_tfidf_offers
+1886. description_tfidf_oil
+1887. description_tfidf_old
+1888. description_tfidf_olive
+1889. description_tfidf_ones
+1890. description_tfidf_onion
+1891. description_tfidf_option
+1892. description_tfidf_orange
+1893. description_tfidf_orange peel
+1894. description_tfidf_order
+1895. description_tfidf_organic
+1896. description_tfidf_organics
+1897. description_tfidf_original
+1898. description_tfidf_ounce
+1899. description_tfidf_oz
+1900. description_tfidf_pack
+1901. description_tfidf_package
+1902. description_tfidf_packaged
+1903. description_tfidf_packaging
+1904. description_tfidf_packed
+1905. description_tfidf_packs
+1906. description_tfidf_pantry
+1907. description_tfidf_parties
+1908. description_tfidf_party
+1909. description_tfidf_pasta
+1910. description_tfidf_peach
+1911. description_tfidf_peanut
+1912. description_tfidf_peanut butter
+1913. description_tfidf_peanuts
+1914. description_tfidf_peel
+1915. description_tfidf_people
+1916. description_tfidf_pepper
+1917. description_tfidf_peppermint
+1918. description_tfidf_peppers
+1919. description_tfidf_perfect
+1920. description_tfidf_perfection
+1921. description_tfidf_perfectly
+1922. description_tfidf_personal
+1923. description_tfidf_personal guarantee
+1924. description_tfidf_personal guarantee terravita
+1925. description_tfidf_pieces
+1926. description_tfidf_pineapple
+1927. description_tfidf_pink
+1928. description_tfidf_pitcher
+1929. description_tfidf_pitcher add
+1930. description_tfidf_pitcher add ice
+1931. description_tfidf_pitcher cold
+1932. description_tfidf_pitcher cold water
+1933. description_tfidf_pitcher pour
+1934. description_tfidf_pitcher pour cups
+1935. description_tfidf_place
+1936. description_tfidf_place teabag
+1937. description_tfidf_place teabag desired
+1938. description_tfidf_place teabags
+1939. description_tfidf_place teabags teapot
+1940. description_tfidf_place teaspoon
+1941. description_tfidf_place teaspoon tea
+1942. description_tfidf_place teaspoons
+1943. description_tfidf_place teaspoons tea
+1944. description_tfidf_plant
+1945. description_tfidf_plant based
+1946. description_tfidf_plus
+1947. description_tfidf_pods
+1948. description_tfidf_popcorn
+1949. description_tfidf_popular
+1950. description_tfidf_pork
+1951. description_tfidf_possible
+1952. description_tfidf_possible standards
+1953. description_tfidf_possible standards certified
+1954. description_tfidf_possible standards purity
+1955. description_tfidf_pot
+1956. description_tfidf_pot cover
+1957. description_tfidf_pot cover let
+1958. description_tfidf_potato
+1959. description_tfidf_potency
+1960. description_tfidf_potency stability
+1961. description_tfidf_potency stability freshness
+1962. description_tfidf_potent
+1963. description_tfidf_potent ingredients
+1964. description_tfidf_potent ingredients world
+1965. description_tfidf_pouch
+1966. description_tfidf_pound
+1967. description_tfidf_pour
+1968. description_tfidf_pour boiling
+1969. description_tfidf_pour boiling water
+1970. description_tfidf_pour cup
+1971. description_tfidf_pour cup add
+1972. description_tfidf_pour cups
+1973. description_tfidf_pour cups freshly
+1974. description_tfidf_pour tea
+1975. description_tfidf_pour tea serving
+1976. description_tfidf_powder
+1977. description_tfidf_premium
+1978. description_tfidf_premium quality
+1979. description_tfidf_premium quality natural
+1980. description_tfidf_prepared
+1981. description_tfidf_prepared highest
+1982. description_tfidf_prepared highest elements
+1983. description_tfidf_preservatives
+1984. description_tfidf_prides
+1985. description_tfidf_process
+1986. description_tfidf_process including
+1987. description_tfidf_process including moment
+1988. description_tfidf_produces
+1989. description_tfidf_product
+1990. description_tfidf_products
+1991. description_tfidf_products affordable
+1992. description_tfidf_products affordable reliable
+1993. description_tfidf_products prepared
+1994. description_tfidf_products prepared highest
+1995. description_tfidf_products strive
+1996. description_tfidf_products strive make
+1997. description_tfidf_products use
+1998. description_tfidf_products use finest
+1999. description_tfidf_profile
+2000. description_tfidf_protein
+2001. description_tfidf_provide
+2002. description_tfidf_provides
+2003. description_tfidf_providing
+2004. description_tfidf_pumpkin
+2005. description_tfidf_pure
+2006. description_tfidf_purest
+2007. description_tfidf_purest potent
+2008. description_tfidf_purest potent ingredients
+2009. description_tfidf_purity
+2010. description_tfidf_purity potency
+2011. description_tfidf_purity potency stability
+2012. description_tfidf_quality
+2013. description_tfidf_quality control
+2014. description_tfidf_quality control raw
+2015. description_tfidf_quality ingredients
+2016. description_tfidf_quality natural
+2017. description_tfidf_quality natural source
+2018. description_tfidf_quality value
+2019. description_tfidf_quart
+2020. description_tfidf_quart place
+2021. description_tfidf_quart place teabags
+2022. description_tfidf_quart place teaspoons
+2023. description_tfidf_quarter
+2024. description_tfidf_quarter serving
+2025. description_tfidf_quarter serving pitcher
+2026. description_tfidf_quick
+2027. description_tfidf_range
+2028. description_tfidf_raspberry
+2029. description_tfidf_raw
+2030. description_tfidf_raw materials
+2031. description_tfidf_raw materials entire
+2032. description_tfidf_ready
+2033. description_tfidf_real
+2034. description_tfidf_really
+2035. description_tfidf_recipe
+2036. description_tfidf_recipes
+2037. description_tfidf_red
+2038. description_tfidf_refreshing
+2039. description_tfidf_reliable
+2040. description_tfidf_reliable constantly
+2041. description_tfidf_reliable constantly searching
+2042. description_tfidf_resealable
+2043. description_tfidf_resistant
+2044. description_tfidf_resistant pitcher
+2045. description_tfidf_resistant pitcher pour
+2046. description_tfidf_rice
+2047. description_tfidf_rich
+2048. description_tfidf_right
+2049. description_tfidf_roast
+2050. description_tfidf_roasted
+2051. description_tfidf_rolling
+2052. description_tfidf_rolling boil
+2053. description_tfidf_rolling boil place
+2054. description_tfidf_rooibos
+2055. description_tfidf_rooibos tea
+2056. description_tfidf_root
+2057. description_tfidf_rose
+2058. description_tfidf_round
+2059. description_tfidf_salad
+2060. description_tfidf_salads
+2061. description_tfidf_salt
+2062. description_tfidf_satisfy
+2063. description_tfidf_satisfying
+2064. description_tfidf_sauce
+2065. description_tfidf_sauces
+2066. description_tfidf_savor
+2067. description_tfidf_savory
+2068. description_tfidf_sea
+2069. description_tfidf_sea salt
+2070. description_tfidf_seafood
+2071. description_tfidf_sealed
+2072. description_tfidf_sealed freshness
+2073. description_tfidf_sealed freshness shipped
+2074. description_tfidf_searching
+2075. description_tfidf_searching market
+2076. description_tfidf_searching market maintain
+2077. description_tfidf_seasoning
+2078. description_tfidf_seed
+2079. description_tfidf_seeds
+2080. description_tfidf_serve
+2081. description_tfidf_service
+2082. description_tfidf_serving
+2083. description_tfidf_serving pitcher
+2084. description_tfidf_serving pitcher add
+2085. description_tfidf_serving pitcher cold
+2086. description_tfidf_set
+2087. description_tfidf_share
+2088. description_tfidf_shelf
+2089. description_tfidf_shipped
+2090. description_tfidf_shipped highest
+2091. description_tfidf_shipped highest possible
+2092. description_tfidf_simple
+2093. description_tfidf_simply
+2094. description_tfidf_single
+2095. description_tfidf_sip
+2096. description_tfidf_size
+2097. description_tfidf_slices
+2098. description_tfidf_small
+2099. description_tfidf_smooth
+2100. description_tfidf_snack
+2101. description_tfidf_snacking
+2102. description_tfidf_snacks
+2103. description_tfidf_soda
+2104. description_tfidf_sodium
+2105. description_tfidf_soft
+2106. description_tfidf_soup
+2107. description_tfidf_soups
+2108. description_tfidf_sour
+2109. description_tfidf_source
+2110. description_tfidf_source products
+2111. description_tfidf_source products use
+2112. description_tfidf_sourced
+2113. description_tfidf_soy
+2114. description_tfidf_special
+2115. description_tfidf_spice
+2116. description_tfidf_spice blends
+2117. description_tfidf_spices
+2118. description_tfidf_spicy
+2119. description_tfidf_sprinkle
+2120. description_tfidf_sprinkles
+2121. description_tfidf_stability
+2122. description_tfidf_stability freshness
+2123. description_tfidf_stability freshness products
+2124. description_tfidf_standards
+2125. description_tfidf_standards certified
+2126. description_tfidf_standards certified independent
+2127. description_tfidf_standards purity
+2128. description_tfidf_standards purity potency
+2129. description_tfidf_start
+2130. description_tfidf_states
+2131. description_tfidf_steep
+2132. description_tfidf_steep minutes
+2133. description_tfidf_steep minutes pour
+2134. description_tfidf_steep minutes quarter
+2135. description_tfidf_steep minutes serving
+2136. description_tfidf_steep minutes strain
+2137. description_tfidf_sticks
+2138. description_tfidf_stir
+2139. description_tfidf_stock
+2140. description_tfidf_store
+2141. description_tfidf_strain
+2142. description_tfidf_strain pour
+2143. description_tfidf_strain pour cup
+2144. description_tfidf_strain pour tea
+2145. description_tfidf_strawberry
+2146. description_tfidf_strive
+2147. description_tfidf_strive make
+2148. description_tfidf_strive make products
+2149. description_tfidf_strong
+2150. description_tfidf_style
+2151. description_tfidf_substitute
+2152. description_tfidf_sugar
+2153. description_tfidf_sugar free
+2154. description_tfidf_support
+2155. description_tfidf_sure
+2156. description_tfidf_sweet
+2157. description_tfidf_sweeten
+2158. description_tfidf_sweeten garnish
+2159. description_tfidf_sweeten garnish taste
+2160. description_tfidf_sweeten taste
+2161. description_tfidf_sweeten taste terravita
+2162. description_tfidf_sweeteners
+2163. description_tfidf_sweeteners taste
+2164. description_tfidf_sweeteners taste iced
+2165. description_tfidf_sweetness
+2166. description_tfidf_syrup
+2167. description_tfidf_table
+2168. description_tfidf_taffy
+2169. description_tfidf_tangy
+2170. description_tfidf_taste
+2171. description_tfidf_taste buds
+2172. description_tfidf_taste delicious
+2173. description_tfidf_taste delicious ingredients
+2174. description_tfidf_taste iced
+2175. description_tfidf_taste iced tea
+2176. description_tfidf_taste terravita
+2177. description_tfidf_taste terravita exclusive
+2178. description_tfidf_tastes
+2179. description_tfidf_tasting
+2180. description_tfidf_tasty
+2181. description_tfidf_tea
+2182. description_tfidf_tea brewing
+2183. description_tfidf_tea brewing method
+2184. description_tfidf_tea desired
+2185. description_tfidf_tea desired cup
+2186. description_tfidf_tea serving
+2187. description_tfidf_tea serving pitcher
+2188. description_tfidf_tea steep
+2189. description_tfidf_tea steep minutes
+2190. description_tfidf_tea teapot
+2191. description_tfidf_tea teapot heat
+2192. description_tfidf_teabag
+2193. description_tfidf_teabag desired
+2194. description_tfidf_teabag desired cup
+2195. description_tfidf_teabags
+2196. description_tfidf_teabags steep
+2197. description_tfidf_teabags steep minutes
+2198. description_tfidf_teabags teapot
+2199. description_tfidf_teabags teapot heat
+2200. description_tfidf_teapot
+2201. description_tfidf_teapot heat
+2202. description_tfidf_teapot heat resistant
+2203. description_tfidf_teapot pour
+2204. description_tfidf_teapot pour boiling
+2205. description_tfidf_teas
+2206. description_tfidf_teaspoon
+2207. description_tfidf_teaspoon tea
+2208. description_tfidf_teaspoon tea desired
+2209. description_tfidf_teaspoons
+2210. description_tfidf_teaspoons tea
+2211. description_tfidf_teaspoons tea teapot
+2212. description_tfidf_terravita
+2213. description_tfidf_terravita exclusive
+2214. description_tfidf_terravita exclusive line
+2215. description_tfidf_terravita exists
+2216. description_tfidf_terravita exists meet
+2217. description_tfidf_terravita hallmarked
+2218. description_tfidf_terravita hallmarked highest
+2219. description_tfidf_texture
+2220. description_tfidf_time
+2221. description_tfidf_today
+2222. description_tfidf_topping
+2223. description_tfidf_touch
+2224. description_tfidf_tradition
+2225. description_tfidf_traditional
+2226. description_tfidf_trail
+2227. description_tfidf_trail mixes
+2228. description_tfidf_treat
+2229. description_tfidf_treats
+2230. description_tfidf_tree
+2231. description_tfidf_tropical
+2232. description_tfidf_true
+2233. description_tfidf_try
+2234. description_tfidf_twist
+2235. description_tfidf_ul
+2236. description_tfidf_ultimate
+2237. description_tfidf_unique
+2238. description_tfidf_united
+2239. description_tfidf_united states
+2240. description_tfidf_usa
+2241. description_tfidf_use
+2242. description_tfidf_use finest
+2243. description_tfidf_use finest purest
+2244. description_tfidf_used
+2245. description_tfidf_uses
+2246. description_tfidf_using
+2247. description_tfidf_value
+2248. description_tfidf_vanilla
+2249. description_tfidf_variety
+2250. description_tfidf_variety pack
+2251. description_tfidf_ve
+2252. description_tfidf_vegan
+2253. description_tfidf_vegetable
+2254. description_tfidf_vegetables
+2255. description_tfidf_versatile
+2256. description_tfidf_vibrant
+2257. description_tfidf_vinegar
+2258. description_tfidf_vitamin
+2259. description_tfidf_vitamins
+2260. description_tfidf_want
+2261. description_tfidf_warm
+2262. description_tfidf_water
+2263. description_tfidf_water garnish
+2264. description_tfidf_water garnish sweeten
+2265. description_tfidf_water pot
+2266. description_tfidf_water pot cover
+2267. description_tfidf_water pour
+2268. description_tfidf_water pour tea
+2269. description_tfidf_water rolling
+2270. description_tfidf_water rolling boil
+2271. description_tfidf_water strain
+2272. description_tfidf_water strain pour
+2273. description_tfidf_water sweeten
+2274. description_tfidf_water sweeten garnish
+2275. description_tfidf_water tea
+2276. description_tfidf_water tea steep
+2277. description_tfidf_water teabags
+2278. description_tfidf_water teabags steep
+2279. description_tfidf_way
+2280. description_tfidf_ways
+2281. description_tfidf_weight
+2282. description_tfidf_wellness
+2283. description_tfidf_wellness harmful
+2284. description_tfidf_wellness harmful effects
+2285. description_tfidf_wheat
+2286. description_tfidf_white
+2287. description_tfidf_white tea
+2288. description_tfidf_wholesome
+2289. description_tfidf_wide
+2290. description_tfidf_wild
+2291. description_tfidf_wonderful
+2292. description_tfidf_work
+2293. description_tfidf_world
+2294. description_tfidf_world terravita
+2295. description_tfidf_world terravita hallmarked
+2296. description_tfidf_wrapped
+2297. description_tfidf_year
+2298. description_tfidf_years
+2299. description_tfidf_yellow
+2300. description_tfidf_yerba
+2301. description_tfidf_yerba mate
+2302. description_tfidf_zero
+2303. unit_1 PK
+2304. unit_2
+2305. unit_20 oz
+2306. unit_24
+2307. unit_7
+2308. unit_8
+2309. unit_BOX
+2310. unit_Bag
+2311. unit_Bottle
+2312. unit_Box
+2313. unit_Bucket
+2314. unit_CASE
+Bullet Point 2
+2315. unit_COUNT
+2316. unit_CT
+2317. unit_Can
+2318. unit_Carton
+2319. unit_Comes as a single 0
+2320. unit_Count
+2321. unit_Each
+2322. unit_FL OZ
+2323. unit_FL Oz
+2324. unit_Fl
+2325. unit_Fl Ounce
+2326. unit_Fl Oz
+2327. unit_Fl oz
+2328. unit_Fluid Ounce
+2329. unit_Fluid Ounces
+2330. unit_Fluid ounce
+2331. unit_Foot
+2332. unit_Gram
+2333. unit_Grams
+2334. unit_Jar
+2335. unit_K
+2336. unit_LB
+2337. unit_Liters
+2338. unit_OZ
+2339. unit_Ounce
+2340. unit_Ounces
+2341. unit_Oz
+2342. unit_PACK
+2343. unit_Pack
+2344. unit_Packs
+2345. unit_Paper Cupcake Liners
+2346. unit_Per Package
+2347. unit_Piece
+2348. unit_Pouch
+2349. unit_Pound
+2350. unit_Pounds
+2351. unit_Sq Ft
+2352. unit_Tea Bags
+2353. unit_Tea bags
+2354. unit_Ziplock bags
+2355. unit_bag
+2356. unit_bottle
+2357. unit_bottles
+2358. unit_box
+2359. unit_can
+2360. unit_capsule
+2361. unit_cm
+2362. unit_count
+2363. unit_ct
+2364. unit_each
+2365. unit_fl
+2366. unit_fl oz
+2367. unit_fluid ounce
+2368. unit_fluid ounces
+2369. unit_gallon
+2370. unit_gr
+2371. unit_gram
+2372. unit_gramm
+2373. unit_grams
+2374. unit_in
+2375. unit_kg
+2376. unit_lb
+2377. unit_ltr
+2378. unit_mililitro
+2379. unit_milliliter
+2380. unit_millilitre
+2381. unit_ml
+2382. unit_ounce
+2383. unit_ounces
+2384. unit_oz
+2385. unit_pack
+2386. unit_packs
+2387. unit_per Box
+2388. unit_per Carton
+2389. unit_pound
+2390. unit_pounds
+2391. unit_product_weight
+2392. unit_sq ft
+2393. unit_units
+2394. unit_unità
+2395. value_original
+2396. value_standard
+2397. value_robust
+2398. value_minmax
+2399. value_log_standard

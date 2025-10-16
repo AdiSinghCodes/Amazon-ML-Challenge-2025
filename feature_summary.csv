@@ -1,0 +1,2440 @@
+feature_name,feature_type,data_type,missing_count,unique_values
+img_width,image,int64,0,2469
+img_height,image,int64,0,2411
+img_aspect_ratio,image,float64,0,13707
+img_total_pixels,image,int64,0,13885
+img_diagonal,image,float64,0,14700
+img_is_hd,image,int64,0,2
+img_is_fhd,image,int64,0,2
+img_is_square,image,int64,0,2
+img_is_portrait,image,int64,0,2
+img_is_landscape,image,int64,0,2
+img_file_size_kb,image,float64,0,67168
+img_compression_ratio,image,float64,0,71323
+img_channels,image,int64,0,2
+img_available,image,int64,0,2
+img_size_tiny,image,int64,0,2
+img_size_small,image,int64,0,2
+img_size_medium,image,int64,0,2
+img_size_large,image,int64,0,2
+img_size_xlarge,image,int64,0,2
+img_quality_score,image,float64,0,71423
+img_very_wide,image,int64,0,2
+img_very_tall,image,int64,0,2
+img_nearly_square,image,int64,0,2
+img_est_color_complexity,image,float64,0,71323
+img_est_detail_level,image,float64,0,71337
+img_pixels_per_kb,image,float64,0,71323
+img_dimension_ratio,image,float64,0,13707
+img_size_efficiency,image,float64,0,71323
+img_format_jpeg,image,int64,0,1
+img_format_png,image,int64,0,1
+img_mode_rgb,image,int64,0,2
+img_hd_square,image,int64,0,2
+img_large_portrait,image,int64,0,2
+img_quality_available,image,float64,0,71423
+img_total_pixels_log,image,float64,0,13885
+img_file_size_log,image,float64,0,67168
+img_diagonal_log,image,float64,0,14700
+img_width_std,image,float64,0,2469
+img_height_std,image,float64,0,2411
+img_total_pixels_std,image,float64,0,13885
+img_file_size_kb_std,image,float64,0,67168
+img_compression_ratio_std,image,float64,0,71323
+item_name_tfidf_added,nlp,float64,0,1011
+item_name_tfidf_almond,nlp,float64,0,788
+item_name_tfidf_almonds,nlp,float64,0,519
+item_name_tfidf_alternative,nlp,float64,0,303
+item_name_tfidf_apple,nlp,float64,0,997
+item_name_tfidf_arabica,nlp,float64,0,493
+item_name_tfidf_artificial,nlp,float64,0,751
+item_name_tfidf_assorted,nlp,float64,0,732
+item_name_tfidf_authentic,nlp,float64,0,447
+item_name_tfidf_baby,nlp,float64,0,591
+item_name_tfidf_bag,nlp,float64,0,3991
+item_name_tfidf_bag pack,nlp,float64,0,601
+item_name_tfidf_bags,nlp,float64,0,3374
+item_name_tfidf_bags pack,nlp,float64,0,695
+item_name_tfidf_bags zin,nlp,float64,0,747
+item_name_tfidf_baked,nlp,float64,0,564
+item_name_tfidf_bakery,nlp,float64,0,318
+item_name_tfidf_baking,nlp,float64,0,1253
+item_name_tfidf_banana,nlp,float64,0,472
+item_name_tfidf_bar,nlp,float64,0,1221
+item_name_tfidf_bars,nlp,float64,0,1186
+item_name_tfidf_based,nlp,float64,0,878
+item_name_tfidf_bbq,nlp,float64,0,639
+item_name_tfidf_bean,nlp,float64,0,1010
+item_name_tfidf_beans,nlp,float64,0,1260
+item_name_tfidf_beef,nlp,float64,0,798
+item_name_tfidf_berry,nlp,float64,0,596
+item_name_tfidf_best,nlp,float64,0,481
+item_name_tfidf_beverage,nlp,float64,0,418
+item_name_tfidf_beverages,nlp,float64,0,292
+item_name_tfidf_big,nlp,float64,0,303
+item_name_tfidf_birthday,nlp,float64,0,437
+item_name_tfidf_bites,nlp,float64,0,312
+item_name_tfidf_black,nlp,float64,0,2183
+item_name_tfidf_black tea,nlp,float64,0,897
+item_name_tfidf_blend,nlp,float64,0,1888
+item_name_tfidf_blue,nlp,float64,0,858
+item_name_tfidf_blueberry,nlp,float64,0,573
+item_name_tfidf_bold,nlp,float64,0,300
+item_name_tfidf_bottle,nlp,float64,0,1798
+item_name_tfidf_bottle pack,nlp,float64,0,382
+item_name_tfidf_bottles,nlp,float64,0,853
+item_name_tfidf_bottles pack,nlp,float64,0,324
+item_name_tfidf_box,nlp,float64,0,2307
+item_name_tfidf_box pack,nlp,float64,0,436
+item_name_tfidf_boxes,nlp,float64,0,840
+item_name_tfidf_brand,nlp,float64,0,360
+item_name_tfidf_bread,nlp,float64,0,439
+item_name_tfidf_breakfast,nlp,float64,0,940
+item_name_tfidf_brew,nlp,float64,0,356
+item_name_tfidf_brewers,nlp,float64,0,431
+item_name_tfidf_brown,nlp,float64,0,651
+item_name_tfidf_bulk,nlp,float64,0,2840
+item_name_tfidf_bulk bag,nlp,float64,0,422
+item_name_tfidf_butter,nlp,float64,0,1767
+item_name_tfidf_cafe,nlp,float64,0,336
+item_name_tfidf_caffeinated,nlp,float64,0,310
+item_name_tfidf_caffeine,nlp,float64,0,947
+item_name_tfidf_caffeine free,nlp,float64,0,555
+item_name_tfidf_cake,nlp,float64,0,759
+item_name_tfidf_cakes,nlp,float64,0,308
+item_name_tfidf_california,nlp,float64,0,287
+item_name_tfidf_calorie,nlp,float64,0,797
+item_name_tfidf_calories,nlp,float64,0,432
+item_name_tfidf_candies,nlp,float64,0,330
+item_name_tfidf_candy,nlp,float64,0,3923
+item_name_tfidf_canned,nlp,float64,0,348
+item_name_tfidf_cans,nlp,float64,0,868
+item_name_tfidf_cans pack,nlp,float64,0,404
+item_name_tfidf_caramel,nlp,float64,0,1000
+item_name_tfidf_carb,nlp,float64,0,684
+item_name_tfidf_case,nlp,float64,0,1810
+item_name_tfidf_cereal,nlp,float64,0,909
+item_name_tfidf_certified,nlp,float64,0,1377
+item_name_tfidf_certified organic,nlp,float64,0,467
+item_name_tfidf_chai,nlp,float64,0,316
+item_name_tfidf_chamomile,nlp,float64,0,321
+item_name_tfidf_chamomile tea,nlp,float64,0,191
+item_name_tfidf_cheddar,nlp,float64,0,572
+item_name_tfidf_cheese,nlp,float64,0,948
+item_name_tfidf_cherry,nlp,float64,0,862
+item_name_tfidf_chewy,nlp,float64,0,650
+item_name_tfidf_chicken,nlp,float64,0,1309
+item_name_tfidf_chili,nlp,float64,0,789
+item_name_tfidf_chip,nlp,float64,0,519
+item_name_tfidf_chips,nlp,float64,0,1242
+item_name_tfidf_chocolate,nlp,float64,0,4573
+item_name_tfidf_chocolate candy,nlp,float64,0,366
+item_name_tfidf_chocolate chip,nlp,float64,0,381
+item_name_tfidf_christmas,nlp,float64,0,305
+item_name_tfidf_cinnamon,nlp,float64,0,1008
+item_name_tfidf_classic,nlp,float64,0,939
+item_name_tfidf_cocktail,nlp,float64,0,340
+item_name_tfidf_cocktails,nlp,float64,0,300
+item_name_tfidf_cocoa,nlp,float64,0,554
+item_name_tfidf_coconut,nlp,float64,0,1066
+item_name_tfidf_coffee,nlp,float64,0,4256
+item_name_tfidf_coffee oz,nlp,float64,0,324
+item_name_tfidf_coffee pods,nlp,float64,0,513
+item_name_tfidf_cold,nlp,float64,0,471
+item_name_tfidf_color,nlp,float64,0,355
+item_name_tfidf_colors,nlp,float64,0,431
+item_name_tfidf_company,nlp,float64,0,429
+item_name_tfidf_compatible,nlp,float64,0,430
+item_name_tfidf_cookie,nlp,float64,0,583
+item_name_tfidf_cookies,nlp,float64,0,1173
+item_name_tfidf_cooking,nlp,float64,0,905
+item_name_tfidf_corn,nlp,float64,0,820
+item_name_tfidf_count,nlp,float64,0,4684
+item_name_tfidf_count pack,nlp,float64,0,848
+item_name_tfidf_covered,nlp,float64,0,345
+item_name_tfidf_crackers,nlp,float64,0,691
+item_name_tfidf_cream,nlp,float64,0,1262
+item_name_tfidf_creamy,nlp,float64,0,685
+item_name_tfidf_creek,nlp,float64,0,353
+item_name_tfidf_creme,nlp,float64,0,390
+item_name_tfidf_crisps,nlp,float64,0,308
+item_name_tfidf_crispy,nlp,float64,0,352
+item_name_tfidf_crunch,nlp,float64,0,374
+item_name_tfidf_crunchy,nlp,float64,0,641
+item_name_tfidf_ct,nlp,float64,0,1583
+item_name_tfidf_cup,nlp,float64,0,1322
+item_name_tfidf_cup pods,nlp,float64,0,360
+item_name_tfidf_cups,nlp,float64,0,979
+item_name_tfidf_curry,nlp,float64,0,293
+item_name_tfidf_cut,nlp,float64,0,392
+item_name_tfidf_dairy,nlp,float64,0,866
+item_name_tfidf_dairy free,nlp,float64,0,573
+item_name_tfidf_dark,nlp,float64,0,1937
+item_name_tfidf_dark chocolate,nlp,float64,0,910
+item_name_tfidf_dark roast,nlp,float64,0,662
+item_name_tfidf_day,nlp,float64,0,400
+item_name_tfidf_decaf,nlp,float64,0,710
+item_name_tfidf_delicious,nlp,float64,0,580
+item_name_tfidf_delish,nlp,float64,0,604
+item_name_tfidf_delish lbs,nlp,float64,0,287
+item_name_tfidf_dessert,nlp,float64,0,331
+item_name_tfidf_desserts,nlp,float64,0,328
+item_name_tfidf_double,nlp,float64,0,316
+item_name_tfidf_dressing,nlp,float64,0,580
+item_name_tfidf_dried,nlp,float64,0,1370
+item_name_tfidf_drink,nlp,float64,0,1693
+item_name_tfidf_drink mix,nlp,float64,0,597
+item_name_tfidf_drinks,nlp,float64,0,502
+item_name_tfidf_dry,nlp,float64,0,663
+item_name_tfidf_easter,nlp,float64,0,292
+item_name_tfidf_easy,nlp,float64,0,484
+item_name_tfidf_eat,nlp,float64,0,313
+item_name_tfidf_edible,nlp,float64,0,318
+item_name_tfidf_energy,nlp,float64,0,844
+item_name_tfidf_energy drink,nlp,float64,0,318
+item_name_tfidf_espresso,nlp,float64,0,380
+item_name_tfidf_extra,nlp,float64,0,723
+item_name_tfidf_extract,nlp,float64,0,473
+item_name_tfidf_family,nlp,float64,0,648
+item_name_tfidf_family size,nlp,float64,0,330
+item_name_tfidf_farm,nlp,float64,0,319
+item_name_tfidf_farms,nlp,float64,0,507
+item_name_tfidf_fat,nlp,float64,0,635
+item_name_tfidf_favors,nlp,float64,0,281
+item_name_tfidf_fiber,nlp,float64,0,849
+item_name_tfidf_fish,nlp,float64,0,329
+item_name_tfidf_fl,nlp,float64,0,3292
+item_name_tfidf_fl oz,nlp,float64,0,3261
+item_name_tfidf_flavor,nlp,float64,0,2569
+item_name_tfidf_flavored,nlp,float64,0,2147
+item_name_tfidf_flavoring,nlp,float64,0,320
+item_name_tfidf_flavors,nlp,float64,0,1142
+item_name_tfidf_flour,nlp,float64,0,619
+item_name_tfidf_fluid,nlp,float64,0,474
+item_name_tfidf_fluid ounce,nlp,float64,0,355
+item_name_tfidf_food,nlp,float64,0,2186
+item_name_tfidf_food live,nlp,float64,0,711
+item_name_tfidf_foods,nlp,float64,0,1300
+item_name_tfidf_free,nlp,float64,0,8804
+item_name_tfidf_free kosher,nlp,float64,0,386
+item_name_tfidf_free non,nlp,float64,0,803
+item_name_tfidf_free oz,nlp,float64,0,382
+item_name_tfidf_free vegan,nlp,float64,0,772
+item_name_tfidf_freeze,nlp,float64,0,313
+item_name_tfidf_french,nlp,float64,0,631
+item_name_tfidf_fresh,nlp,float64,0,1318
+item_name_tfidf_friendly,nlp,float64,0,1682
+item_name_tfidf_friendly non,nlp,float64,0,306
+item_name_tfidf_frontier,nlp,float64,0,352
+item_name_tfidf_fruit,nlp,float64,0,2256
+item_name_tfidf_garlic,nlp,float64,0,953
+item_name_tfidf_gift,nlp,float64,0,1070
+item_name_tfidf_gifts,nlp,float64,0,283
+item_name_tfidf_ginger,nlp,float64,0,815
+item_name_tfidf_glass,nlp,float64,0,464
+item_name_tfidf_gluten,nlp,float64,0,6123
+item_name_tfidf_gluten free,nlp,float64,0,5646
+item_name_tfidf_gluten friendly,nlp,float64,0,312
+item_name_tfidf_gmo,nlp,float64,0,4482
+item_name_tfidf_gmo gluten,nlp,float64,0,553
+item_name_tfidf_gmo kosher,nlp,float64,0,482
+item_name_tfidf_gmo vegan,nlp,float64,0,323
+item_name_tfidf_gold,nlp,float64,0,437
+item_name_tfidf_golden,nlp,float64,0,378
+item_name_tfidf_good,nlp,float64,0,515
+item_name_tfidf_gourmet,nlp,float64,0,1841
+item_name_tfidf_goya,nlp,float64,0,349
+item_name_tfidf_grade,nlp,float64,0,334
+item_name_tfidf_grain,nlp,float64,0,1066
+item_name_tfidf_granola,nlp,float64,0,463
+item_name_tfidf_grape,nlp,float64,0,344
+item_name_tfidf_great,nlp,float64,0,1190
+item_name_tfidf_green,nlp,float64,0,1760
+item_name_tfidf_green tea,nlp,float64,0,645
+item_name_tfidf_ground,nlp,float64,0,1779
+item_name_tfidf_ground coffee,nlp,float64,0,801
+item_name_tfidf_gum,nlp,float64,0,518
+item_name_tfidf_gummy,nlp,float64,0,423
+item_name_tfidf_hard,nlp,float64,0,540
+item_name_tfidf_hard candy,nlp,float64,0,419
+item_name_tfidf_hazelnut,nlp,float64,0,390
+item_name_tfidf_healthy,nlp,float64,0,1236
+item_name_tfidf_herb,nlp,float64,0,407
+item_name_tfidf_herbal,nlp,float64,0,953
+item_name_tfidf_herbal tea,nlp,float64,0,681
+item_name_tfidf_high,nlp,float64,0,1047
+item_name_tfidf_high protein,nlp,float64,0,500
+item_name_tfidf_holiday,nlp,float64,0,367
+item_name_tfidf_honey,nlp,float64,0,1063
+item_name_tfidf_hot,nlp,float64,0,1876
+item_name_tfidf_hot sauce,nlp,float64,0,310
+item_name_tfidf_house,nlp,float64,0,343
+item_name_tfidf_ice,nlp,float64,0,643
+item_name_tfidf_ice cream,nlp,float64,0,325
+item_name_tfidf_iced,nlp,float64,0,648
+item_name_tfidf_iced tea,nlp,float64,0,293
+item_name_tfidf_ideal,nlp,float64,0,380
+item_name_tfidf_indian,nlp,float64,0,579
+item_name_tfidf_indian origin,nlp,float64,0,316
+item_name_tfidf_individually,nlp,float64,0,1017
+item_name_tfidf_individually wrapped,nlp,float64,0,969
+item_name_tfidf_ingredients,nlp,float64,0,530
+item_name_tfidf_instant,nlp,float64,0,937
+item_name_tfidf_italian,nlp,float64,0,683
+item_name_tfidf_jalapeno,nlp,float64,0,356
+item_name_tfidf_jar,nlp,float64,0,1308
+item_name_tfidf_jars,nlp,float64,0,295
+item_name_tfidf_jelly,nlp,float64,0,451
+item_name_tfidf_jerky,nlp,float64,0,313
+item_name_tfidf_juice,nlp,float64,0,919
+item_name_tfidf_keto,nlp,float64,0,1776
+item_name_tfidf_keto friendly,nlp,float64,0,722
+item_name_tfidf_kettle,nlp,float64,0,300
+item_name_tfidf_keurig,nlp,float64,0,902
+item_name_tfidf_keurig cup,nlp,float64,0,396
+item_name_tfidf_kids,nlp,float64,0,760
+item_name_tfidf_kit,nlp,float64,0,405
+item_name_tfidf_kitchen,nlp,float64,0,400
+item_name_tfidf_kosher,nlp,float64,0,3549
+item_name_tfidf_kosher vegan,nlp,float64,0,325
+item_name_tfidf_la,nlp,float64,0,398
+item_name_tfidf_large,nlp,float64,0,459
+item_name_tfidf_lb,nlp,float64,0,2364
+item_name_tfidf_lbs,nlp,float64,0,1372
+item_name_tfidf_leaf,nlp,float64,0,970
+item_name_tfidf_leaves,nlp,float64,0,298
+item_name_tfidf_lemon,nlp,float64,0,1093
+item_name_tfidf_lemonade,nlp,float64,0,353
+item_name_tfidf_licorice,nlp,float64,0,299
+item_name_tfidf_light,nlp,float64,0,821
+item_name_tfidf_lime,nlp,float64,0,670
+item_name_tfidf_liquid,nlp,float64,0,572
+item_name_tfidf_live,nlp,float64,0,746
+item_name_tfidf_live organic,nlp,float64,0,404
+item_name_tfidf_loose,nlp,float64,0,1326
+item_name_tfidf_loose leaf,nlp,float64,0,523
+item_name_tfidf_loose oz,nlp,float64,0,691
+item_name_tfidf_low,nlp,float64,0,1653
+item_name_tfidf_low calorie,nlp,float64,0,339
+item_name_tfidf_low carb,nlp,float64,0,559
+item_name_tfidf_mango,nlp,float64,0,697
+item_name_tfidf_maple,nlp,float64,0,335
+item_name_tfidf_mate,nlp,float64,0,373
+item_name_tfidf_mate tea,nlp,float64,0,191
+item_name_tfidf_mccormick,nlp,float64,0,471
+item_name_tfidf_meal,nlp,float64,0,403
+item_name_tfidf_meat,nlp,float64,0,503
+item_name_tfidf_medium,nlp,float64,0,1649
+item_name_tfidf_medium roast,nlp,float64,0,1055
+item_name_tfidf_mild,nlp,float64,0,405
+item_name_tfidf_milk,nlp,float64,0,1559
+item_name_tfidf_milk chocolate,nlp,float64,0,842
+item_name_tfidf_mini,nlp,float64,0,730
+item_name_tfidf_mint,nlp,float64,0,522
+item_name_tfidf_mix,nlp,float64,0,4140
+item_name_tfidf_mix ounce,nlp,float64,0,343
+item_name_tfidf_mix oz,nlp,float64,0,831
+item_name_tfidf_mixed,nlp,float64,0,391
+item_name_tfidf_ml,nlp,float64,0,690
+item_name_tfidf_mountain,nlp,float64,0,324
+item_name_tfidf_multi,nlp,float64,0,376
+item_name_tfidf_mustard,nlp,float64,0,359
+item_name_tfidf_natural,nlp,float64,0,3419
+item_name_tfidf_naturally,nlp,float64,0,475
+item_name_tfidf_nature,nlp,float64,0,467
+item_name_tfidf_net,nlp,float64,0,331
+item_name_tfidf_new,nlp,float64,0,437
+item_name_tfidf_non,nlp,float64,0,4840
+item_name_tfidf_non gmo,nlp,float64,0,4331
+item_name_tfidf_noodle,nlp,float64,0,349
+item_name_tfidf_noodles,nlp,float64,0,420
+item_name_tfidf_nut,nlp,float64,0,1026
+item_name_tfidf_nuts,nlp,float64,0,822
+item_name_tfidf_oatmeal,nlp,float64,0,395
+item_name_tfidf_oats,nlp,float64,0,334
+item_name_tfidf_oil,nlp,float64,0,1404
+item_name_tfidf_old,nlp,float64,0,520
+item_name_tfidf_olive,nlp,float64,0,538
+item_name_tfidf_olive oil,nlp,float64,0,412
+item_name_tfidf_onion,nlp,float64,0,415
+item_name_tfidf_orange,nlp,float64,0,950
+item_name_tfidf_organic,nlp,float64,0,6764
+item_name_tfidf_organics,nlp,float64,0,376
+item_name_tfidf_origin,nlp,float64,0,480
+item_name_tfidf_original,nlp,float64,0,2323
+item_name_tfidf_ounce,nlp,float64,0,10876
+item_name_tfidf_ounce bag,nlp,float64,0,505
+item_name_tfidf_ounce case,nlp,float64,0,656
+item_name_tfidf_ounce pack,nlp,float64,0,3376
+item_name_tfidf_ounces,nlp,float64,0,1642
+item_name_tfidf_ounces pack,nlp,float64,0,646
+item_name_tfidf_oz,nlp,float64,0,26570
+item_name_tfidf_oz bag,nlp,float64,0,1049
+item_name_tfidf_oz bags,nlp,float64,0,390
+item_name_tfidf_oz bottle,nlp,float64,0,619
+item_name_tfidf_oz bottles,nlp,float64,0,349
+item_name_tfidf_oz box,nlp,float64,0,602
+item_name_tfidf_oz cans,nlp,float64,0,481
+item_name_tfidf_oz count,nlp,float64,0,471
+item_name_tfidf_oz jar,nlp,float64,0,348
+item_name_tfidf_oz pack,nlp,float64,0,5788
+item_name_tfidf_oz zin,nlp,float64,0,720
+item_name_tfidf_pack,nlp,float64,0,23268
+item_name_tfidf_pack oz,nlp,float64,0,796
+item_name_tfidf_package,nlp,float64,0,311
+item_name_tfidf_packaging,nlp,float64,0,538
+item_name_tfidf_packaging vary,nlp,float64,0,472
+item_name_tfidf_packets,nlp,float64,0,701
+item_name_tfidf_packs,nlp,float64,0,980
+item_name_tfidf_paleo,nlp,float64,0,547
+item_name_tfidf_party,nlp,float64,0,784
+item_name_tfidf_pasta,nlp,float64,0,880
+item_name_tfidf_paste,nlp,float64,0,370
+item_name_tfidf_peach,nlp,float64,0,580
+item_name_tfidf_peanut,nlp,float64,0,1237
+item_name_tfidf_peanut butter,nlp,float64,0,884
+item_name_tfidf_peanuts,nlp,float64,0,332
+item_name_tfidf_pecan,nlp,float64,0,285
+item_name_tfidf_pepper,nlp,float64,0,984
+item_name_tfidf_peppermint,nlp,float64,0,470
+item_name_tfidf_perfect,nlp,float64,0,1276
+item_name_tfidf_pie,nlp,float64,0,330
+item_name_tfidf_pieces,nlp,float64,0,655
+item_name_tfidf_pineapple,nlp,float64,0,405
+item_name_tfidf_pink,nlp,float64,0,598
+item_name_tfidf_pk,nlp,float64,0,583
+item_name_tfidf_plant,nlp,float64,0,922
+item_name_tfidf_plant based,nlp,float64,0,789
+item_name_tfidf_pods,nlp,float64,0,1195
+item_name_tfidf_pop,nlp,float64,0,359
+item_name_tfidf_popcorn,nlp,float64,0,625
+item_name_tfidf_pork,nlp,float64,0,365
+item_name_tfidf_potato,nlp,float64,0,671
+item_name_tfidf_potato chips,nlp,float64,0,354
+item_name_tfidf_pouch,nlp,float64,0,646
+item_name_tfidf_pouches,nlp,float64,0,422
+item_name_tfidf_pound,nlp,float64,0,1781
+item_name_tfidf_pounds,nlp,float64,0,932
+item_name_tfidf_powder,nlp,float64,0,1804
+item_name_tfidf_premium,nlp,float64,0,1918
+item_name_tfidf_preservatives,nlp,float64,0,541
+item_name_tfidf_protein,nlp,float64,0,2177
+item_name_tfidf_pumpkin,nlp,float64,0,430
+item_name_tfidf_punch,nlp,float64,0,316
+item_name_tfidf_pure,nlp,float64,0,1256
+item_name_tfidf_ranch,nlp,float64,0,346
+item_name_tfidf_rani,nlp,float64,0,381
+item_name_tfidf_raspberry,nlp,float64,0,839
+item_name_tfidf_raw,nlp,float64,0,1061
+item_name_tfidf_ready,nlp,float64,0,689
+item_name_tfidf_real,nlp,float64,0,748
+item_name_tfidf_red,nlp,float64,0,1684
+item_name_tfidf_resealable,nlp,float64,0,793
+item_name_tfidf_resealable bag,nlp,float64,0,393
+item_name_tfidf_rice,nlp,float64,0,1426
+item_name_tfidf_rich,nlp,float64,0,925
+item_name_tfidf_roast,nlp,float64,0,2249
+item_name_tfidf_roast coffee,nlp,float64,0,409
+item_name_tfidf_roast ground,nlp,float64,0,363
+item_name_tfidf_roasted,nlp,float64,0,1416
+item_name_tfidf_rooibos,nlp,float64,0,284
+item_name_tfidf_rooibos tea,nlp,float64,0,223
+item_name_tfidf_root,nlp,float64,0,457
+item_name_tfidf_rub,nlp,float64,0,334
+item_name_tfidf_salad,nlp,float64,0,456
+item_name_tfidf_salsa,nlp,float64,0,298
+item_name_tfidf_salt,nlp,float64,0,1888
+item_name_tfidf_salted,nlp,float64,0,561
+item_name_tfidf_sauce,nlp,float64,0,2401
+item_name_tfidf_sauce oz,nlp,float64,0,555
+item_name_tfidf_savory,nlp,float64,0,363
+item_name_tfidf_sea,nlp,float64,0,855
+item_name_tfidf_sea salt,nlp,float64,0,708
+item_name_tfidf_seasoning,nlp,float64,0,2067
+item_name_tfidf_seasoning mix,nlp,float64,0,295
+item_name_tfidf_seasoning oz,nlp,float64,0,321
+item_name_tfidf_seasonings,nlp,float64,0,299
+item_name_tfidf_seed,nlp,float64,0,477
+item_name_tfidf_seeds,nlp,float64,0,733
+item_name_tfidf_serve,nlp,float64,0,1037
+item_name_tfidf_servings,nlp,float64,0,502
+item_name_tfidf_sesame,nlp,float64,0,341
+item_name_tfidf_set,nlp,float64,0,530
+item_name_tfidf_shop,nlp,float64,0,322
+item_name_tfidf_simply,nlp,float64,0,355
+item_name_tfidf_single,nlp,float64,0,1326
+item_name_tfidf_single serve,nlp,float64,0,914
+item_name_tfidf_size,nlp,float64,0,1244
+item_name_tfidf_small,nlp,float64,0,336
+item_name_tfidf_smooth,nlp,float64,0,353
+item_name_tfidf_snack,nlp,float64,0,2463
+item_name_tfidf_snacks,nlp,float64,0,2018
+item_name_tfidf_soda,nlp,float64,0,662
+item_name_tfidf_sodium,nlp,float64,0,487
+item_name_tfidf_soft,nlp,float64,0,787
+item_name_tfidf_soup,nlp,float64,0,984
+item_name_tfidf_sour,nlp,float64,0,681
+item_name_tfidf_source,nlp,float64,0,470
+item_name_tfidf_soy,nlp,float64,0,487
+item_name_tfidf_sparkling,nlp,float64,0,488
+item_name_tfidf_special,nlp,float64,0,331
+item_name_tfidf_spice,nlp,float64,0,1615
+item_name_tfidf_spices,nlp,float64,0,710
+item_name_tfidf_spicy,nlp,float64,0,999
+item_name_tfidf_spread,nlp,float64,0,375
+item_name_tfidf_sprinkles,nlp,float64,0,347
+item_name_tfidf_steak,nlp,float64,0,297
+item_name_tfidf_sticks,nlp,float64,0,611
+item_name_tfidf_strawberry,nlp,float64,0,1239
+item_name_tfidf_style,nlp,float64,0,807
+item_name_tfidf_sugar,nlp,float64,0,4187
+item_name_tfidf_sugar added,nlp,float64,0,341
+item_name_tfidf_sugar free,nlp,float64,0,1433
+item_name_tfidf_super,nlp,float64,0,363
+item_name_tfidf_sweet,nlp,float64,0,2091
+item_name_tfidf_sweetener,nlp,float64,0,374
+item_name_tfidf_syrup,nlp,float64,0,1073
+item_name_tfidf_taffy,nlp,float64,0,227
+item_name_tfidf_taste,nlp,float64,0,368
+item_name_tfidf_tea,nlp,float64,0,5631
+item_name_tfidf_tea bags,nlp,float64,0,1914
+item_name_tfidf_tea loose,nlp,float64,0,872
+item_name_tfidf_tea tea,nlp,float64,0,951
+item_name_tfidf_thai,nlp,float64,0,270
+item_name_tfidf_tin,nlp,float64,0,360
+item_name_tfidf_tomato,nlp,float64,0,476
+item_name_tfidf_topping,nlp,float64,0,348
+item_name_tfidf_total,nlp,float64,0,715
+item_name_tfidf_traditional,nlp,float64,0,490
+item_name_tfidf_treats,nlp,float64,0,328
+item_name_tfidf_tuna,nlp,float64,0,243
+item_name_tfidf_unsalted,nlp,float64,0,330
+item_name_tfidf_unsweetened,nlp,float64,0,445
+item_name_tfidf_usa,nlp,float64,0,764
+item_name_tfidf_usda,nlp,float64,0,631
+item_name_tfidf_usda certified,nlp,float64,0,308
+item_name_tfidf_use,nlp,float64,0,395
+item_name_tfidf_value,nlp,float64,0,433
+item_name_tfidf_vanilla,nlp,float64,0,1407
+item_name_tfidf_variety,nlp,float64,0,1539
+item_name_tfidf_variety pack,nlp,float64,0,1201
+item_name_tfidf_vary,nlp,float64,0,560
+item_name_tfidf_vegan,nlp,float64,0,4216
+item_name_tfidf_vegan gluten,nlp,float64,0,700
+item_name_tfidf_vegan kosher,nlp,float64,0,662
+item_name_tfidf_vegan non,nlp,float64,0,333
+item_name_tfidf_vegetable,nlp,float64,0,442
+item_name_tfidf_vinegar,nlp,float64,0,373
+item_name_tfidf_vitamin,nlp,float64,0,352
+item_name_tfidf_vitamins,nlp,float64,0,361
+item_name_tfidf_water,nlp,float64,0,1567
+item_name_tfidf_watermelon,nlp,float64,0,355
+item_name_tfidf_wheat,nlp,float64,0,546
+item_name_tfidf_white,nlp,float64,0,1827
+item_name_tfidf_white tea,nlp,float64,0,237
+item_name_tfidf_wild,nlp,float64,0,711
+item_name_tfidf_wrapped,nlp,float64,0,1085
+item_name_tfidf_yellow,nlp,float64,0,433
+item_name_tfidf_yerba,nlp,float64,0,272
+item_name_tfidf_yerba mate,nlp,float64,0,264
+item_name_tfidf_zero,nlp,float64,0,989
+item_name_tfidf_zero sugar,nlp,float64,0,455
+item_name_tfidf_zin,nlp,float64,0,1466
+item_name_tfidf_zin pack,nlp,float64,0,981
+bullet_points_tfidf_acid,nlp,float64,0,634
+bullet_points_tfidf_add,nlp,float64,0,5916
+bullet_points_tfidf_added,nlp,float64,0,3797
+bullet_points_tfidf_added sugar,nlp,float64,0,880
+bullet_points_tfidf_adding,nlp,float64,0,1662
+bullet_points_tfidf_addition,nlp,float64,0,1946
+bullet_points_tfidf_additional,nlp,float64,0,246
+bullet_points_tfidf_additional details,nlp,float64,0,3
+bullet_points_tfidf_additives,nlp,float64,0,1499
+bullet_points_tfidf_adds,nlp,float64,0,1492
+bullet_points_tfidf_adults,nlp,float64,0,1025
+bullet_points_tfidf_almond,nlp,float64,0,791
+bullet_points_tfidf_almonds,nlp,float64,0,1000
+bullet_points_tfidf_alternative,nlp,float64,0,1543
+bullet_points_tfidf_amazing,nlp,float64,0,844
+bullet_points_tfidf_amazon,nlp,float64,0,489
+bullet_points_tfidf_america,nlp,float64,0,977
+bullet_points_tfidf_american,nlp,float64,0,909
+bullet_points_tfidf_antioxidants,nlp,float64,0,1137
+bullet_points_tfidf_anytime,nlp,float64,0,1806
+bullet_points_tfidf_apple,nlp,float64,0,1225
+bullet_points_tfidf_arabica,nlp,float64,0,1450
+bullet_points_tfidf_arabica coffee,nlp,float64,0,821
+bullet_points_tfidf_aroma,nlp,float64,0,3014
+bullet_points_tfidf_aromatic,nlp,float64,0,1284
+bullet_points_tfidf_artificial,nlp,float64,0,5984
+bullet_points_tfidf_artificial colors,nlp,float64,0,1262
+bullet_points_tfidf_artificial flavors,nlp,float64,0,2428
+bullet_points_tfidf_assorted,nlp,float64,0,749
+bullet_points_tfidf_assortment,nlp,float64,0,840
+bullet_points_tfidf_authentic,nlp,float64,0,2972
+bullet_points_tfidf_available,nlp,float64,0,1500
+bullet_points_tfidf_baby,nlp,float64,0,824
+bullet_points_tfidf_bag,nlp,float64,0,5701
+bullet_points_tfidf_bags,nlp,float64,0,4668
+bullet_points_tfidf_bags packed,nlp,float64,0,1076
+bullet_points_tfidf_baked,nlp,float64,0,2633
+bullet_points_tfidf_baked goods,nlp,float64,0,974
+bullet_points_tfidf_baking,nlp,float64,0,2393
+bullet_points_tfidf_balance,nlp,float64,0,1262
+bullet_points_tfidf_balanced,nlp,float64,0,1922
+bullet_points_tfidf_banana,nlp,float64,0,507
+bullet_points_tfidf_bar,nlp,float64,0,1512
+bullet_points_tfidf_bars,nlp,float64,0,1564
+bullet_points_tfidf_base,nlp,float64,0,730
+bullet_points_tfidf_based,nlp,float64,0,2719
+bullet_points_tfidf_batch,nlp,float64,0,962
+bullet_points_tfidf_batches,nlp,float64,0,818
+bullet_points_tfidf_bbq,nlp,float64,0,669
+bullet_points_tfidf_bean,nlp,float64,0,1142
+bullet_points_tfidf_beans,nlp,float64,0,2834
+bullet_points_tfidf_beef,nlp,float64,0,1111
+bullet_points_tfidf_benefits,nlp,float64,0,1347
+bullet_points_tfidf_berry,nlp,float64,0,596
+bullet_points_tfidf_best,nlp,float64,0,4270
+bullet_points_tfidf_better,nlp,float64,0,1841
+bullet_points_tfidf_beverage,nlp,float64,0,1212
+bullet_points_tfidf_beverages,nlp,float64,0,1096
+bullet_points_tfidf_big,nlp,float64,0,816
+bullet_points_tfidf_birthday,nlp,float64,0,1124
+bullet_points_tfidf_bite,nlp,float64,0,2612
+bullet_points_tfidf_black,nlp,float64,0,2809
+bullet_points_tfidf_black tea,nlp,float64,0,1160
+bullet_points_tfidf_blend,nlp,float64,0,5944
+bullet_points_tfidf_blended,nlp,float64,0,1225
+bullet_points_tfidf_blends,nlp,float64,0,1333
+bullet_points_tfidf_blue,nlp,float64,0,903
+bullet_points_tfidf_blueberry,nlp,float64,0,602
+bullet_points_tfidf_body,nlp,float64,0,1633
+bullet_points_tfidf_bold,nlp,float64,0,2658
+bullet_points_tfidf_boost,nlp,float64,0,1394
+bullet_points_tfidf_bottle,nlp,float64,0,2622
+bullet_points_tfidf_bottles,nlp,float64,0,1260
+bullet_points_tfidf_bowl,nlp,float64,0,726
+bullet_points_tfidf_box,nlp,float64,0,3729
+bullet_points_tfidf_boxes,nlp,float64,0,1478
+bullet_points_tfidf_bpa,nlp,float64,0,854
+bullet_points_tfidf_brand,nlp,float64,0,2789
+bullet_points_tfidf_bread,nlp,float64,0,764
+bullet_points_tfidf_breakfast,nlp,float64,0,1788
+bullet_points_tfidf_brew,nlp,float64,0,1540
+bullet_points_tfidf_brewing,nlp,float64,0,1066
+bullet_points_tfidf_bright,nlp,float64,0,755
+bullet_points_tfidf_bring,nlp,float64,0,2127
+bullet_points_tfidf_brings,nlp,float64,0,895
+bullet_points_tfidf_brown,nlp,float64,0,948
+bullet_points_tfidf_buds,nlp,float64,0,1252
+bullet_points_tfidf_bulk,nlp,float64,0,2202
+bullet_points_tfidf_burst,nlp,float64,0,861
+bullet_points_tfidf_business,nlp,float64,0,674
+bullet_points_tfidf_butter,nlp,float64,0,2220
+bullet_points_tfidf_buy,nlp,float64,0,884
+bullet_points_tfidf_caffeine,nlp,float64,0,2329
+bullet_points_tfidf_caffeine free,nlp,float64,0,1092
+bullet_points_tfidf_cake,nlp,float64,0,881
+bullet_points_tfidf_cakes,nlp,float64,0,1170
+bullet_points_tfidf_calcium,nlp,float64,0,825
+bullet_points_tfidf_california,nlp,float64,0,724
+bullet_points_tfidf_calorie,nlp,float64,0,1412
+bullet_points_tfidf_calories,nlp,float64,0,3573
+bullet_points_tfidf_candies,nlp,float64,0,1255
+bullet_points_tfidf_candy,nlp,float64,0,3840
+bullet_points_tfidf_cane,nlp,float64,0,791
+bullet_points_tfidf_canned,nlp,float64,0,626
+bullet_points_tfidf_cans,nlp,float64,0,1007
+bullet_points_tfidf_caramel,nlp,float64,0,1360
+bullet_points_tfidf_carb,nlp,float64,0,940
+bullet_points_tfidf_carbs,nlp,float64,0,1129
+bullet_points_tfidf_care,nlp,float64,0,1674
+bullet_points_tfidf_carefully,nlp,float64,0,1863
+bullet_points_tfidf_cashews,nlp,float64,0,387
+bullet_points_tfidf_cereal,nlp,float64,0,929
+bullet_points_tfidf_certified,nlp,float64,0,7643
+bullet_points_tfidf_certified gluten,nlp,float64,0,856
+bullet_points_tfidf_certified kosher,nlp,float64,0,1686
+bullet_points_tfidf_certified organic,nlp,float64,0,1957
+bullet_points_tfidf_chai,nlp,float64,0,346
+bullet_points_tfidf_chamomile,nlp,float64,0,469
+bullet_points_tfidf_chamomile tea,nlp,float64,0,266
+bullet_points_tfidf_cheddar,nlp,float64,0,540
+bullet_points_tfidf_cheese,nlp,float64,0,1650
+bullet_points_tfidf_cherry,nlp,float64,0,1079
+bullet_points_tfidf_chewy,nlp,float64,0,1334
+bullet_points_tfidf_chicken,nlp,float64,0,2152
+bullet_points_tfidf_chili,nlp,float64,0,1041
+bullet_points_tfidf_chip,nlp,float64,0,716
+bullet_points_tfidf_chips,nlp,float64,0,1704
+bullet_points_tfidf_chocolate,nlp,float64,0,4923
+bullet_points_tfidf_choice,nlp,float64,0,2448
+bullet_points_tfidf_cholesterol,nlp,float64,0,1427
+bullet_points_tfidf_christmas,nlp,float64,0,797
+bullet_points_tfidf_cinnamon,nlp,float64,0,1547
+bullet_points_tfidf_citrus,nlp,float64,0,728
+bullet_points_tfidf_classic,nlp,float64,0,3494
+bullet_points_tfidf_clean,nlp,float64,0,2005
+bullet_points_tfidf_cm,nlp,float64,0,260
+bullet_points_tfidf_cocktail,nlp,float64,0,585
+bullet_points_tfidf_cocktails,nlp,float64,0,746
+bullet_points_tfidf_cocoa,nlp,float64,0,1116
+bullet_points_tfidf_coconut,nlp,float64,0,1476
+bullet_points_tfidf_coffee,nlp,float64,0,5207
+bullet_points_tfidf_coffee beans,nlp,float64,0,951
+bullet_points_tfidf_coffee pods,nlp,float64,0,508
+bullet_points_tfidf_coffees,nlp,float64,0,640
+bullet_points_tfidf_cold,nlp,float64,0,1783
+bullet_points_tfidf_color,nlp,float64,0,1771
+bullet_points_tfidf_colors,nlp,float64,0,3320
+bullet_points_tfidf_colors flavors,nlp,float64,0,848
+bullet_points_tfidf_combination,nlp,float64,0,1184
+bullet_points_tfidf_come,nlp,float64,0,1251
+bullet_points_tfidf_comes,nlp,float64,0,2338
+bullet_points_tfidf_commitment,nlp,float64,0,839
+bullet_points_tfidf_committed,nlp,float64,0,1159
+bullet_points_tfidf_company,nlp,float64,0,1603
+bullet_points_tfidf_compatible,nlp,float64,0,760
+bullet_points_tfidf_contain,nlp,float64,0,1746
+bullet_points_tfidf_container,nlp,float64,0,861
+bullet_points_tfidf_contains,nlp,float64,0,8399
+bullet_points_tfidf_contains ounce,nlp,float64,0,929
+bullet_points_tfidf_contains oz,nlp,float64,0,909
+bullet_points_tfidf_content,nlp,float64,0,871
+bullet_points_tfidf_convenience,nlp,float64,0,1473
+bullet_points_tfidf_convenient,nlp,float64,0,6413
+bullet_points_tfidf_convenient upright,nlp,float64,0,1962
+bullet_points_tfidf_cook,nlp,float64,0,763
+bullet_points_tfidf_cooked,nlp,float64,0,1001
+bullet_points_tfidf_cookie,nlp,float64,0,839
+bullet_points_tfidf_cookies,nlp,float64,0,2126
+bullet_points_tfidf_cooking,nlp,float64,0,2348
+bullet_points_tfidf_cool,nlp,float64,0,1035
+bullet_points_tfidf_corn,nlp,float64,0,2439
+bullet_points_tfidf_corn syrup,nlp,float64,0,1324
+bullet_points_tfidf_count,nlp,float64,0,1240
+bullet_points_tfidf_country,nlp,float64,0,815
+bullet_points_tfidf_covered,nlp,float64,0,760
+bullet_points_tfidf_crackers,nlp,float64,0,810
+bullet_points_tfidf_crafted,nlp,float64,0,3589
+bullet_points_tfidf_cravings,nlp,float64,0,929
+bullet_points_tfidf_cream,nlp,float64,0,2156
+bullet_points_tfidf_creamy,nlp,float64,0,2677
+bullet_points_tfidf_create,nlp,float64,0,2385
+bullet_points_tfidf_creating,nlp,float64,0,1135
+bullet_points_tfidf_creations,nlp,float64,0,789
+bullet_points_tfidf_crisp,nlp,float64,0,1060
+bullet_points_tfidf_crispy,nlp,float64,0,1188
+bullet_points_tfidf_crunch,nlp,float64,0,1595
+bullet_points_tfidf_crunchy,nlp,float64,0,2245
+bullet_points_tfidf_culinary,nlp,float64,0,1478
+bullet_points_tfidf_cup,nlp,float64,0,3993
+bullet_points_tfidf_cups,nlp,float64,0,1298
+bullet_points_tfidf_customers,nlp,float64,0,737
+bullet_points_tfidf_cut,nlp,float64,0,632
+bullet_points_tfidf_daily,nlp,float64,0,1602
+bullet_points_tfidf_dairy,nlp,float64,0,2760
+bullet_points_tfidf_dairy free,nlp,float64,0,1422
+bullet_points_tfidf_dark,nlp,float64,0,2198
+bullet_points_tfidf_dark chocolate,nlp,float64,0,1029
+bullet_points_tfidf_day,nlp,float64,0,4055
+bullet_points_tfidf_days,nlp,float64,0,836
+bullet_points_tfidf_decaf,nlp,float64,0,639
+bullet_points_tfidf_delicious,nlp,float64,0,12451
+bullet_points_tfidf_deliciously,nlp,float64,0,1060
+bullet_points_tfidf_delight,nlp,float64,0,1742
+bullet_points_tfidf_delightful,nlp,float64,0,2101
+bullet_points_tfidf_delish,nlp,float64,0,442
+bullet_points_tfidf_deliver,nlp,float64,0,1335
+bullet_points_tfidf_delivers,nlp,float64,0,1474
+bullet_points_tfidf_designed,nlp,float64,0,1654
+bullet_points_tfidf_dessert,nlp,float64,0,1243
+bullet_points_tfidf_desserts,nlp,float64,0,1520
+bullet_points_tfidf_details,nlp,float64,0,122
+bullet_points_tfidf_details available,nlp,float64,0,2
+bullet_points_tfidf_diet,nlp,float64,0,1602
+bullet_points_tfidf_dietary,nlp,float64,0,1303
+bullet_points_tfidf_diets,nlp,float64,0,747
+bullet_points_tfidf_different,nlp,float64,0,816
+bullet_points_tfidf_dinner,nlp,float64,0,858
+bullet_points_tfidf_dish,nlp,float64,0,1649
+bullet_points_tfidf_dishes,nlp,float64,0,3025
+bullet_points_tfidf_don,nlp,float64,0,1277
+bullet_points_tfidf_dressing,nlp,float64,0,501
+bullet_points_tfidf_dried,nlp,float64,0,2304
+bullet_points_tfidf_drink,nlp,float64,0,2498
+bullet_points_tfidf_drinks,nlp,float64,0,1483
+bullet_points_tfidf_dry,nlp,float64,0,1468
+bullet_points_tfidf_earthy,nlp,float64,0,790
+bullet_points_tfidf_easily,nlp,float64,0,999
+bullet_points_tfidf_easter,nlp,float64,0,600
+bullet_points_tfidf_easy,nlp,float64,0,6933
+bullet_points_tfidf_easy use,nlp,float64,0,891
+bullet_points_tfidf_eat,nlp,float64,0,1955
+bullet_points_tfidf_edible,nlp,float64,0,402
+bullet_points_tfidf_egg,nlp,float64,0,795
+bullet_points_tfidf_eggs,nlp,float64,0,939
+bullet_points_tfidf_elevate,nlp,float64,0,1316
+bullet_points_tfidf_energy,nlp,float64,0,1829
+bullet_points_tfidf_enhance,nlp,float64,0,1300
+bullet_points_tfidf_enjoy,nlp,float64,0,10768
+bullet_points_tfidf_ensure,nlp,float64,0,1787
+bullet_points_tfidf_ensures,nlp,float64,0,975
+bullet_points_tfidf_ensuring,nlp,float64,0,1805
+bullet_points_tfidf_espresso,nlp,float64,0,488
+bullet_points_tfidf_essence,nlp,float64,0,730
+bullet_points_tfidf_essential,nlp,float64,0,1900
+bullet_points_tfidf_everyday,nlp,float64,0,1044
+bullet_points_tfidf_excellent,nlp,float64,0,1756
+bullet_points_tfidf_exceptional,nlp,float64,0,866
+bullet_points_tfidf_experience,nlp,float64,0,4505
+bullet_points_tfidf_extra,nlp,float64,0,1817
+bullet_points_tfidf_extract,nlp,float64,0,809
+bullet_points_tfidf_facility,nlp,float64,0,1146
+bullet_points_tfidf_fair,nlp,float64,0,678
+bullet_points_tfidf_family,nlp,float64,0,5391
+bullet_points_tfidf_family owned,nlp,float64,0,878
+bullet_points_tfidf_farmers,nlp,float64,0,999
+bullet_points_tfidf_farms,nlp,float64,0,778
+bullet_points_tfidf_fat,nlp,float64,0,3620
+bullet_points_tfidf_fat free,nlp,float64,0,1148
+bullet_points_tfidf_fats,nlp,float64,0,736
+bullet_points_tfidf_favorite,nlp,float64,0,5615
+bullet_points_tfidf_favors,nlp,float64,0,699
+bullet_points_tfidf_features,nlp,float64,0,1190
+bullet_points_tfidf_feel,nlp,float64,0,1722
+bullet_points_tfidf_fiber,nlp,float64,0,2853
+bullet_points_tfidf_filled,nlp,float64,0,1020
+bullet_points_tfidf_fillers,nlp,float64,0,2764
+bullet_points_tfidf_fillers manufacturer,nlp,float64,0,1963
+bullet_points_tfidf_filling,nlp,float64,0,906
+bullet_points_tfidf_fine,nlp,float64,0,1017
+bullet_points_tfidf_finest,nlp,float64,0,2102
+bullet_points_tfidf_finish,nlp,float64,0,822
+bullet_points_tfidf_fish,nlp,float64,0,1152
+bullet_points_tfidf_fl,nlp,float64,0,1200
+bullet_points_tfidf_fl oz,nlp,float64,0,1175
+bullet_points_tfidf_flavor,nlp,float64,0,18943
+bullet_points_tfidf_flavor fillers,nlp,float64,0,1792
+bullet_points_tfidf_flavored,nlp,float64,0,5379
+bullet_points_tfidf_flavorful,nlp,float64,0,2779
+bullet_points_tfidf_flavoring,nlp,float64,0,680
+bullet_points_tfidf_flavors,nlp,float64,0,10065
+bullet_points_tfidf_flavors colors,nlp,float64,0,854
+bullet_points_tfidf_flour,nlp,float64,0,988
+bullet_points_tfidf_flower,nlp,float64,0,480
+bullet_points_tfidf_flowers,nlp,float64,0,421
+bullet_points_tfidf_food,nlp,float64,0,5079
+bullet_points_tfidf_food live,nlp,float64,0,345
+bullet_points_tfidf_foods,nlp,float64,0,2156
+bullet_points_tfidf_formula,nlp,float64,0,740
+bullet_points_tfidf_free,nlp,float64,0,17009
+bullet_points_tfidf_free dairy,nlp,float64,0,818
+bullet_points_tfidf_free gluten,nlp,float64,0,1301
+bullet_points_tfidf_free kosher,nlp,float64,0,1272
+bullet_points_tfidf_free non,nlp,float64,0,1372
+bullet_points_tfidf_free vegan,nlp,float64,0,1208
+bullet_points_tfidf_freeze,nlp,float64,0,455
+bullet_points_tfidf_french,nlp,float64,0,933
+bullet_points_tfidf_fresh,nlp,float64,0,6174
+bullet_points_tfidf_freshest,nlp,float64,0,651
+bullet_points_tfidf_freshness,nlp,float64,0,3573
+bullet_points_tfidf_friendly,nlp,float64,0,3607
+bullet_points_tfidf_friends,nlp,float64,0,1740
+bullet_points_tfidf_fructose,nlp,float64,0,1129
+bullet_points_tfidf_fructose corn,nlp,float64,0,1083
+bullet_points_tfidf_fruit,nlp,float64,0,3749
+bullet_points_tfidf_fruits,nlp,float64,0,966
+bullet_points_tfidf_fruity,nlp,float64,0,1255
+bullet_points_tfidf_fun,nlp,float64,0,2108
+bullet_points_tfidf_garlic,nlp,float64,0,1638
+bullet_points_tfidf_gift,nlp,float64,0,2560
+bullet_points_tfidf_gifts,nlp,float64,0,767
+bullet_points_tfidf_ginger,nlp,float64,0,1035
+bullet_points_tfidf_glass,nlp,float64,0,938
+bullet_points_tfidf_gluten,nlp,float64,0,10907
+bullet_points_tfidf_gluten free,nlp,float64,0,9888
+bullet_points_tfidf_gmo,nlp,float64,0,7908
+bullet_points_tfidf_gmo project,nlp,float64,0,1519
+bullet_points_tfidf_golden,nlp,float64,0,669
+bullet_points_tfidf_good,nlp,float64,0,4406
+bullet_points_tfidf_good source,nlp,float64,0,1222
+bullet_points_tfidf_goodness,nlp,float64,0,1934
+bullet_points_tfidf_goods,nlp,float64,0,1132
+bullet_points_tfidf_gourmet,nlp,float64,0,2693
+bullet_points_tfidf_goya,nlp,float64,0,260
+bullet_points_tfidf_grade,nlp,float64,0,999
+bullet_points_tfidf_grain,nlp,float64,0,1890
+bullet_points_tfidf_grains,nlp,float64,0,917
+bullet_points_tfidf_grams,nlp,float64,0,1635
+bullet_points_tfidf_granola,nlp,float64,0,549
+bullet_points_tfidf_great,nlp,float64,0,9900
+bullet_points_tfidf_great taste,nlp,float64,0,1175
+bullet_points_tfidf_green,nlp,float64,0,2492
+bullet_points_tfidf_green tea,nlp,float64,0,785
+bullet_points_tfidf_ground,nlp,float64,0,1906
+bullet_points_tfidf_ground coffee,nlp,float64,0,698
+bullet_points_tfidf_grown,nlp,float64,0,1960
+bullet_points_tfidf_guilt,nlp,float64,0,1420
+bullet_points_tfidf_guilt free,nlp,float64,0,1086
+bullet_points_tfidf_gum,nlp,float64,0,596
+bullet_points_tfidf_gummy,nlp,float64,0,492
+bullet_points_tfidf_hair,nlp,float64,0,355
+bullet_points_tfidf_halloween,nlp,float64,0,637
+bullet_points_tfidf_hand,nlp,float64,0,2114
+bullet_points_tfidf_happy,nlp,float64,0,668
+bullet_points_tfidf_hard,nlp,float64,0,970
+bullet_points_tfidf_health,nlp,float64,0,2734
+bullet_points_tfidf_healthier,nlp,float64,0,843
+bullet_points_tfidf_healthy,nlp,float64,0,4472
+bullet_points_tfidf_heart,nlp,float64,0,997
+bullet_points_tfidf_hearty,nlp,float64,0,878
+bullet_points_tfidf_heat,nlp,float64,0,2000
+bullet_points_tfidf_help,nlp,float64,0,2624
+bullet_points_tfidf_helps,nlp,float64,0,1146
+bullet_points_tfidf_herbal,nlp,float64,0,1333
+bullet_points_tfidf_herbal tea,nlp,float64,0,632
+bullet_points_tfidf_herbs,nlp,float64,0,1337
+bullet_points_tfidf_hibiscus,nlp,float64,0,423
+bullet_points_tfidf_high,nlp,float64,0,6486
+bullet_points_tfidf_high fructose,nlp,float64,0,1092
+bullet_points_tfidf_high protein,nlp,float64,0,763
+bullet_points_tfidf_high quality,nlp,float64,0,3059
+bullet_points_tfidf_highest,nlp,float64,0,2228
+bullet_points_tfidf_highest quality,nlp,float64,0,1686
+bullet_points_tfidf_highly,nlp,float64,0,583
+bullet_points_tfidf_holiday,nlp,float64,0,986
+bullet_points_tfidf_home,nlp,float64,0,3862
+bullet_points_tfidf_homemade,nlp,float64,0,1130
+bullet_points_tfidf_honey,nlp,float64,0,1256
+bullet_points_tfidf_hot,nlp,float64,0,3422
+bullet_points_tfidf_hydration,nlp,float64,0,493
+bullet_points_tfidf_ice,nlp,float64,0,1696
+bullet_points_tfidf_ice cream,nlp,float64,0,926
+bullet_points_tfidf_iced,nlp,float64,0,1227
+bullet_points_tfidf_ideal,nlp,float64,0,4045
+bullet_points_tfidf_include,nlp,float64,0,725
+bullet_points_tfidf_includes,nlp,float64,0,3700
+bullet_points_tfidf_including,nlp,float64,0,2423
+bullet_points_tfidf_india,nlp,float64,0,762
+bullet_points_tfidf_indian,nlp,float64,0,798
+bullet_points_tfidf_individual,nlp,float64,0,902
+bullet_points_tfidf_individually,nlp,float64,0,2776
+bullet_points_tfidf_individually wrapped,nlp,float64,0,2301
+bullet_points_tfidf_indulge,nlp,float64,0,1306
+bullet_points_tfidf_infused,nlp,float64,0,801
+bullet_points_tfidf_ingredient,nlp,float64,0,2080
+bullet_points_tfidf_ingredients,nlp,float64,0,12683
+bullet_points_tfidf_inspired,nlp,float64,0,878
+bullet_points_tfidf_instant,nlp,float64,0,976
+bullet_points_tfidf_iron,nlp,float64,0,990
+bullet_points_tfidf_irresistible,nlp,float64,0,888
+bullet_points_tfidf_italian,nlp,float64,0,1089
+bullet_points_tfidf_italy,nlp,float64,0,621
+bullet_points_tfidf_item,nlp,float64,0,1084
+bullet_points_tfidf_item package,nlp,float64,0,409
+bullet_points_tfidf_jar,nlp,float64,0,1453
+bullet_points_tfidf_jelly,nlp,float64,0,374
+bullet_points_tfidf_jerky,nlp,float64,0,272
+bullet_points_tfidf_juice,nlp,float64,0,1464
+bullet_points_tfidf_just,nlp,float64,0,5913
+bullet_points_tfidf_keto,nlp,float64,0,1935
+bullet_points_tfidf_keto friendly,nlp,float64,0,995
+bullet_points_tfidf_keurig,nlp,float64,0,899
+bullet_points_tfidf_kick,nlp,float64,0,899
+bullet_points_tfidf_kids,nlp,float64,0,1993
+bullet_points_tfidf_kitchen,nlp,float64,0,1505
+bullet_points_tfidf_know,nlp,float64,0,1127
+bullet_points_tfidf_known,nlp,float64,0,1236
+bullet_points_tfidf_kosher,nlp,float64,0,8809
+bullet_points_tfidf_kosher certified,nlp,float64,0,1650
+bullet_points_tfidf_large,nlp,float64,0,980
+bullet_points_tfidf_lasting,nlp,float64,0,970
+bullet_points_tfidf_lb,nlp,float64,0,1079
+bullet_points_tfidf_lbs,nlp,float64,0,797
+bullet_points_tfidf_leaf,nlp,float64,0,1976
+bullet_points_tfidf_leaf tea,nlp,float64,0,344
+bullet_points_tfidf_leaves,nlp,float64,0,1240
+bullet_points_tfidf_lemon,nlp,float64,0,1753
+bullet_points_tfidf_let,nlp,float64,0,1029
+bullet_points_tfidf_level,nlp,float64,0,889
+bullet_points_tfidf_life,nlp,float64,0,2084
+bullet_points_tfidf_lifestyle,nlp,float64,0,1122
+bullet_points_tfidf_light,nlp,float64,0,1910
+bullet_points_tfidf_like,nlp,float64,0,4868
+bullet_points_tfidf_lime,nlp,float64,0,913
+bullet_points_tfidf_liquid,nlp,float64,0,648
+bullet_points_tfidf_little,nlp,float64,0,1489
+bullet_points_tfidf_live,nlp,float64,0,651
+bullet_points_tfidf_ll,nlp,float64,0,2233
+bullet_points_tfidf_long,nlp,float64,0,2118
+bullet_points_tfidf_looking,nlp,float64,0,1112
+bullet_points_tfidf_loose,nlp,float64,0,1527
+bullet_points_tfidf_loose leaf,nlp,float64,0,1354
+bullet_points_tfidf_love,nlp,float64,0,3771
+bullet_points_tfidf_loved,nlp,float64,0,1003
+bullet_points_tfidf_lovers,nlp,float64,0,962
+bullet_points_tfidf_low,nlp,float64,0,3814
+bullet_points_tfidf_low calorie,nlp,float64,0,825
+bullet_points_tfidf_low carb,nlp,float64,0,768
+bullet_points_tfidf_lunch,nlp,float64,0,1353
+bullet_points_tfidf_make,nlp,float64,0,6070
+bullet_points_tfidf_makes,nlp,float64,0,3538
+bullet_points_tfidf_making,nlp,float64,0,4149
+bullet_points_tfidf_mango,nlp,float64,0,743
+bullet_points_tfidf_manufacturer,nlp,float64,0,2076
+bullet_points_tfidf_manufacturer terravita,nlp,float64,0,1963
+bullet_points_tfidf_mate,nlp,float64,0,392
+bullet_points_tfidf_meal,nlp,float64,0,2255
+bullet_points_tfidf_meals,nlp,float64,0,1983
+bullet_points_tfidf_means,nlp,float64,0,640
+bullet_points_tfidf_meat,nlp,float64,0,1553
+bullet_points_tfidf_meats,nlp,float64,0,944
+bullet_points_tfidf_medium,nlp,float64,0,1739
+bullet_points_tfidf_medium roast,nlp,float64,0,845
+bullet_points_tfidf_mexican,nlp,float64,0,615
+bullet_points_tfidf_mg,nlp,float64,0,857
+bullet_points_tfidf_microwave,nlp,float64,0,740
+bullet_points_tfidf_mild,nlp,float64,0,1010
+bullet_points_tfidf_milk,nlp,float64,0,3595
+bullet_points_tfidf_milk chocolate,nlp,float64,0,1073
+bullet_points_tfidf_minerals,nlp,float64,0,1463
+bullet_points_tfidf_mini,nlp,float64,0,852
+bullet_points_tfidf_mint,nlp,float64,0,689
+bullet_points_tfidf_minutes,nlp,float64,0,2043
+bullet_points_tfidf_mix,nlp,float64,0,4464
+bullet_points_tfidf_mixed,nlp,float64,0,971
+bullet_points_tfidf_mixes,nlp,float64,0,828
+bullet_points_tfidf_morning,nlp,float64,0,1133
+bullet_points_tfidf_mouth,nlp,float64,0,1347
+bullet_points_tfidf_movie,nlp,float64,0,703
+bullet_points_tfidf_msg,nlp,float64,0,1427
+bullet_points_tfidf_natural,nlp,float64,0,10755
+bullet_points_tfidf_natural flavors,nlp,float64,0,835
+bullet_points_tfidf_natural ingredients,nlp,float64,0,1344
+bullet_points_tfidf_naturally,nlp,float64,0,2921
+bullet_points_tfidf_nature,nlp,float64,0,935
+bullet_points_tfidf_need,nlp,float64,0,2133
+bullet_points_tfidf_needs,nlp,float64,0,1136
+bullet_points_tfidf_net,nlp,float64,0,1311
+bullet_points_tfidf_new,nlp,float64,0,2458
+bullet_points_tfidf_night,nlp,float64,0,924
+bullet_points_tfidf_non,nlp,float64,0,8625
+bullet_points_tfidf_non gmo,nlp,float64,0,7382
+bullet_points_tfidf_noodles,nlp,float64,0,558
+bullet_points_tfidf_notes,nlp,float64,0,1692
+bullet_points_tfidf_nut,nlp,float64,0,1631
+bullet_points_tfidf_nutrients,nlp,float64,0,1352
+bullet_points_tfidf_nutrition,nlp,float64,0,1344
+bullet_points_tfidf_nutritional,nlp,float64,0,699
+bullet_points_tfidf_nutritious,nlp,float64,0,1651
+bullet_points_tfidf_nuts,nlp,float64,0,1922
+bullet_points_tfidf_nutty,nlp,float64,0,922
+bullet_points_tfidf_oatmeal,nlp,float64,0,749
+bullet_points_tfidf_oats,nlp,float64,0,726
+bullet_points_tfidf_occasion,nlp,float64,0,1626
+bullet_points_tfidf_offer,nlp,float64,0,1294
+bullet_points_tfidf_offering,nlp,float64,0,1243
+bullet_points_tfidf_offers,nlp,float64,0,1846
+bullet_points_tfidf_office,nlp,float64,0,1322
+bullet_points_tfidf_oil,nlp,float64,0,2615
+bullet_points_tfidf_oils,nlp,float64,0,668
+bullet_points_tfidf_old,nlp,float64,0,880
+bullet_points_tfidf_olive,nlp,float64,0,727
+bullet_points_tfidf_olive oil,nlp,float64,0,631
+bullet_points_tfidf_onion,nlp,float64,0,850
+bullet_points_tfidf_open,nlp,float64,0,796
+bullet_points_tfidf_option,nlp,float64,0,1378
+bullet_points_tfidf_options,nlp,float64,0,992
+bullet_points_tfidf_orange,nlp,float64,0,1696
+bullet_points_tfidf_orange peel,nlp,float64,0,513
+bullet_points_tfidf_order,nlp,float64,0,865
+bullet_points_tfidf_organic,nlp,float64,0,6178
+bullet_points_tfidf_organic non,nlp,float64,0,1073
+bullet_points_tfidf_origin,nlp,float64,0,899
+bullet_points_tfidf_original,nlp,float64,0,2330
+bullet_points_tfidf_ou,nlp,float64,0,891
+bullet_points_tfidf_ounce,nlp,float64,0,5136
+bullet_points_tfidf_ounces,nlp,float64,0,1713
+bullet_points_tfidf_owned,nlp,float64,0,1307
+bullet_points_tfidf_oz,nlp,float64,0,11505
+bullet_points_tfidf_oz loose,nlp,float64,0,916
+bullet_points_tfidf_pack,nlp,float64,0,7993
+bullet_points_tfidf_package,nlp,float64,0,2537
+bullet_points_tfidf_packaged,nlp,float64,0,2948
+bullet_points_tfidf_packaging,nlp,float64,0,2643
+bullet_points_tfidf_packed,nlp,float64,0,5914
+bullet_points_tfidf_packed convenient,nlp,float64,0,2011
+bullet_points_tfidf_packets,nlp,float64,0,755
+bullet_points_tfidf_packs,nlp,float64,0,1632
+bullet_points_tfidf_paleo,nlp,float64,0,993
+bullet_points_tfidf_pantry,nlp,float64,0,1999
+bullet_points_tfidf_parties,nlp,float64,0,1654
+bullet_points_tfidf_party,nlp,float64,0,2207
+bullet_points_tfidf_pasta,nlp,float64,0,1527
+bullet_points_tfidf_peach,nlp,float64,0,561
+bullet_points_tfidf_peanut,nlp,float64,0,1774
+bullet_points_tfidf_peanut butter,nlp,float64,0,904
+bullet_points_tfidf_peanuts,nlp,float64,0,1085
+bullet_points_tfidf_peel,nlp,float64,0,1066
+bullet_points_tfidf_people,nlp,float64,0,1182
+bullet_points_tfidf_pepper,nlp,float64,0,1430
+bullet_points_tfidf_peppermint,nlp,float64,0,596
+bullet_points_tfidf_peppers,nlp,float64,0,907
+bullet_points_tfidf_perfect,nlp,float64,0,14111
+bullet_points_tfidf_perfection,nlp,float64,0,1253
+bullet_points_tfidf_perfectly,nlp,float64,0,2058
+bullet_points_tfidf_pieces,nlp,float64,0,1285
+bullet_points_tfidf_pineapple,nlp,float64,0,645
+bullet_points_tfidf_pink,nlp,float64,0,640
+bullet_points_tfidf_place,nlp,float64,0,1070
+bullet_points_tfidf_planet,nlp,float64,0,803
+bullet_points_tfidf_plant,nlp,float64,0,2274
+bullet_points_tfidf_plant based,nlp,float64,0,1684
+bullet_points_tfidf_plastic,nlp,float64,0,1103
+bullet_points_tfidf_plus,nlp,float64,0,801
+bullet_points_tfidf_pods,nlp,float64,0,1075
+bullet_points_tfidf_pop,nlp,float64,0,762
+bullet_points_tfidf_popcorn,nlp,float64,0,802
+bullet_points_tfidf_popular,nlp,float64,0,765
+bullet_points_tfidf_pork,nlp,float64,0,844
+bullet_points_tfidf_possible,nlp,float64,0,579
+bullet_points_tfidf_potato,nlp,float64,0,758
+bullet_points_tfidf_pouch,nlp,float64,0,3145
+bullet_points_tfidf_pouches,nlp,float64,0,907
+bullet_points_tfidf_pound,nlp,float64,0,865
+bullet_points_tfidf_pour,nlp,float64,0,1201
+bullet_points_tfidf_powder,nlp,float64,0,1866
+bullet_points_tfidf_premium,nlp,float64,0,6203
+bullet_points_tfidf_premium ingredients,nlp,float64,0,769
+bullet_points_tfidf_premium quality,nlp,float64,0,1262
+bullet_points_tfidf_prepare,nlp,float64,0,936
+bullet_points_tfidf_preservatives,nlp,float64,0,4354
+bullet_points_tfidf_process,nlp,float64,0,1089
+bullet_points_tfidf_processed,nlp,float64,0,699
+bullet_points_tfidf_product,nlp,float64,0,4586
+bullet_points_tfidf_products,nlp,float64,0,3415
+bullet_points_tfidf_profile,nlp,float64,0,955
+bullet_points_tfidf_project,nlp,float64,0,1650
+bullet_points_tfidf_project verified,nlp,float64,0,1423
+bullet_points_tfidf_protein,nlp,float64,0,4303
+bullet_points_tfidf_proudly,nlp,float64,0,893
+bullet_points_tfidf_provide,nlp,float64,0,1667
+bullet_points_tfidf_provides,nlp,float64,0,1511
+bullet_points_tfidf_providing,nlp,float64,0,1485
+bullet_points_tfidf_pumpkin,nlp,float64,0,458
+bullet_points_tfidf_punch,nlp,float64,0,636
+bullet_points_tfidf_pure,nlp,float64,0,3089
+bullet_points_tfidf_quality,nlp,float64,0,10758
+bullet_points_tfidf_quality ingredients,nlp,float64,0,1811
+bullet_points_tfidf_quick,nlp,float64,0,2367
+bullet_points_tfidf_range,nlp,float64,0,1142
+bullet_points_tfidf_raspberry,nlp,float64,0,940
+bullet_points_tfidf_raw,nlp,float64,0,1049
+bullet_points_tfidf_ready,nlp,float64,0,3611
+bullet_points_tfidf_ready eat,nlp,float64,0,910
+bullet_points_tfidf_real,nlp,float64,0,4041
+bullet_points_tfidf_recipe,nlp,float64,0,2025
+bullet_points_tfidf_recipes,nlp,float64,0,3248
+bullet_points_tfidf_recyclable,nlp,float64,0,1059
+bullet_points_tfidf_red,nlp,float64,0,2136
+bullet_points_tfidf_refreshing,nlp,float64,0,2485
+bullet_points_tfidf_regular,nlp,float64,0,772
+bullet_points_tfidf_resealable,nlp,float64,0,2285
+bullet_points_tfidf_rice,nlp,float64,0,1956
+bullet_points_tfidf_rich,nlp,float64,0,7085
+bullet_points_tfidf_right,nlp,float64,0,2067
+bullet_points_tfidf_roast,nlp,float64,0,2141
+bullet_points_tfidf_roasted,nlp,float64,0,3066
+bullet_points_tfidf_robust,nlp,float64,0,842
+bullet_points_tfidf_rooibos,nlp,float64,0,403
+bullet_points_tfidf_rooibos tea,nlp,float64,0,279
+bullet_points_tfidf_root,nlp,float64,0,826
+bullet_points_tfidf_rose,nlp,float64,0,418
+bullet_points_tfidf_round,nlp,float64,0,767
+bullet_points_tfidf_safe,nlp,float64,0,1288
+bullet_points_tfidf_salad,nlp,float64,0,1140
+bullet_points_tfidf_salads,nlp,float64,0,1751
+bullet_points_tfidf_salt,nlp,float64,0,2939
+bullet_points_tfidf_salted,nlp,float64,0,533
+bullet_points_tfidf_satisfaction,nlp,float64,0,982
+bullet_points_tfidf_satisfy,nlp,float64,0,1216
+bullet_points_tfidf_satisfying,nlp,float64,0,2013
+bullet_points_tfidf_sauce,nlp,float64,0,2585
+bullet_points_tfidf_sauces,nlp,float64,0,1667
+bullet_points_tfidf_savor,nlp,float64,0,1099
+bullet_points_tfidf_savory,nlp,float64,0,2267
+bullet_points_tfidf_school,nlp,float64,0,1441
+bullet_points_tfidf_sea,nlp,float64,0,1444
+bullet_points_tfidf_sea salt,nlp,float64,0,1136
+bullet_points_tfidf_seafood,nlp,float64,0,839
+bullet_points_tfidf_sealed,nlp,float64,0,1032
+bullet_points_tfidf_seasoned,nlp,float64,0,908
+bullet_points_tfidf_seasoning,nlp,float64,0,2027
+bullet_points_tfidf_seasonings,nlp,float64,0,771
+bullet_points_tfidf_seed,nlp,float64,0,614
+bullet_points_tfidf_seeds,nlp,float64,0,1311
+bullet_points_tfidf_selected,nlp,float64,0,914
+bullet_points_tfidf_serve,nlp,float64,0,2448
+bullet_points_tfidf_serving,nlp,float64,0,4524
+bullet_points_tfidf_servings,nlp,float64,0,1461
+bullet_points_tfidf_sesame,nlp,float64,0,566
+bullet_points_tfidf_set,nlp,float64,0,748
+bullet_points_tfidf_share,nlp,float64,0,1283
+bullet_points_tfidf_sharing,nlp,float64,0,1503
+bullet_points_tfidf_shelf,nlp,float64,0,1262
+bullet_points_tfidf_shelf life,nlp,float64,0,681
+bullet_points_tfidf_signature,nlp,float64,0,844
+bullet_points_tfidf_simple,nlp,float64,0,2818
+bullet_points_tfidf_simply,nlp,float64,0,2334
+bullet_points_tfidf_single,nlp,float64,0,2147
+bullet_points_tfidf_single serve,nlp,float64,0,1071
+bullet_points_tfidf_sip,nlp,float64,0,1199
+bullet_points_tfidf_size,nlp,float64,0,5054
+bullet_points_tfidf_size oz,nlp,float64,0,1160
+bullet_points_tfidf_size tea,nlp,float64,0,1074
+bullet_points_tfidf_sized,nlp,float64,0,819
+bullet_points_tfidf_skin,nlp,float64,0,682
+bullet_points_tfidf_small,nlp,float64,0,2431
+bullet_points_tfidf_smooth,nlp,float64,0,3209
+bullet_points_tfidf_smoothies,nlp,float64,0,992
+bullet_points_tfidf_snack,nlp,float64,0,6453
+bullet_points_tfidf_snacking,nlp,float64,0,2545
+bullet_points_tfidf_snacks,nlp,float64,0,3485
+bullet_points_tfidf_soda,nlp,float64,0,628
+bullet_points_tfidf_sodium,nlp,float64,0,1474
+bullet_points_tfidf_soft,nlp,float64,0,1782
+bullet_points_tfidf_soup,nlp,float64,0,944
+bullet_points_tfidf_soups,nlp,float64,0,1611
+bullet_points_tfidf_sour,nlp,float64,0,833
+bullet_points_tfidf_source,nlp,float64,0,3586
+bullet_points_tfidf_sourced,nlp,float64,0,2596
+bullet_points_tfidf_soy,nlp,float64,0,2124
+bullet_points_tfidf_sparkling,nlp,float64,0,605
+bullet_points_tfidf_special,nlp,float64,0,1816
+bullet_points_tfidf_spice,nlp,float64,0,2235
+bullet_points_tfidf_spices,nlp,float64,0,2990
+bullet_points_tfidf_spicy,nlp,float64,0,1902
+bullet_points_tfidf_spread,nlp,float64,0,740
+bullet_points_tfidf_sprinkle,nlp,float64,0,806
+bullet_points_tfidf_stable,nlp,float64,0,621
+bullet_points_tfidf_standards,nlp,float64,0,1182
+bullet_points_tfidf_staple,nlp,float64,0,938
+bullet_points_tfidf_start,nlp,float64,0,984
+bullet_points_tfidf_states,nlp,float64,0,769
+bullet_points_tfidf_stay,nlp,float64,0,765
+bullet_points_tfidf_stevia,nlp,float64,0,411
+bullet_points_tfidf_stews,nlp,float64,0,817
+bullet_points_tfidf_sticks,nlp,float64,0,611
+bullet_points_tfidf_stir,nlp,float64,0,1205
+bullet_points_tfidf_stock,nlp,float64,0,961
+bullet_points_tfidf_storage,nlp,float64,0,890
+bullet_points_tfidf_store,nlp,float64,0,1259
+bullet_points_tfidf_strawberry,nlp,float64,0,1360
+bullet_points_tfidf_strong,nlp,float64,0,855
+bullet_points_tfidf_style,nlp,float64,0,1408
+bullet_points_tfidf_substitute,nlp,float64,0,1056
+bullet_points_tfidf_sugar,nlp,float64,0,7488
+bullet_points_tfidf_sugar free,nlp,float64,0,1743
+bullet_points_tfidf_suitable,nlp,float64,0,1084
+bullet_points_tfidf_super,nlp,float64,0,865
+bullet_points_tfidf_superior,nlp,float64,0,790
+bullet_points_tfidf_support,nlp,float64,0,1870
+bullet_points_tfidf_sure,nlp,float64,0,1446
+bullet_points_tfidf_sustainable,nlp,float64,0,1140
+bullet_points_tfidf_sustainably,nlp,float64,0,984
+bullet_points_tfidf_sweet,nlp,float64,0,8141
+bullet_points_tfidf_sweetened,nlp,float64,0,949
+bullet_points_tfidf_sweetener,nlp,float64,0,583
+bullet_points_tfidf_sweeteners,nlp,float64,0,1389
+bullet_points_tfidf_sweetness,nlp,float64,0,1731
+bullet_points_tfidf_syrup,nlp,float64,0,2221
+bullet_points_tfidf_table,nlp,float64,0,884
+bullet_points_tfidf_tangy,nlp,float64,0,1101
+bullet_points_tfidf_taste,nlp,float64,0,13591
+bullet_points_tfidf_taste buds,nlp,float64,0,1198
+bullet_points_tfidf_tastes,nlp,float64,0,1135
+bullet_points_tfidf_tasting,nlp,float64,0,1695
+bullet_points_tfidf_tasty,nlp,float64,0,2982
+bullet_points_tfidf_tea,nlp,float64,0,5817
+bullet_points_tfidf_tea bags,nlp,float64,0,2147
+bullet_points_tfidf_tea packed,nlp,float64,0,939
+bullet_points_tfidf_teas,nlp,float64,0,1317
+bullet_points_tfidf_terravita,nlp,float64,0,1963
+bullet_points_tfidf_terravita size,nlp,float64,0,1963
+bullet_points_tfidf_texture,nlp,float64,0,3037
+bullet_points_tfidf_time,nlp,float64,0,3928
+bullet_points_tfidf_today,nlp,float64,0,831
+bullet_points_tfidf_tomato,nlp,float64,0,774
+bullet_points_tfidf_tomatoes,nlp,float64,0,591
+bullet_points_tfidf_topping,nlp,float64,0,843
+bullet_points_tfidf_total,nlp,float64,0,1984
+bullet_points_tfidf_touch,nlp,float64,0,1653
+bullet_points_tfidf_tradition,nlp,float64,0,735
+bullet_points_tfidf_traditional,nlp,float64,0,2328
+bullet_points_tfidf_trans,nlp,float64,0,1375
+bullet_points_tfidf_trans fat,nlp,float64,0,1086
+bullet_points_tfidf_travel,nlp,float64,0,784
+bullet_points_tfidf_treat,nlp,float64,0,3937
+bullet_points_tfidf_treats,nlp,float64,0,2101
+bullet_points_tfidf_tree,nlp,float64,0,921
+bullet_points_tfidf_tropical,nlp,float64,0,713
+bullet_points_tfidf_true,nlp,float64,0,983
+bullet_points_tfidf_trusted,nlp,float64,0,1055
+bullet_points_tfidf_try,nlp,float64,0,2056
+bullet_points_tfidf_tuna,nlp,float64,0,237
+bullet_points_tfidf_twist,nlp,float64,0,1024
+bullet_points_tfidf_unique,nlp,float64,0,3511
+bullet_points_tfidf_united,nlp,float64,0,811
+bullet_points_tfidf_united states,nlp,float64,0,738
+bullet_points_tfidf_upright,nlp,float64,0,1969
+bullet_points_tfidf_upright pouch,nlp,float64,0,1962
+bullet_points_tfidf_usa,nlp,float64,0,3898
+bullet_points_tfidf_usda,nlp,float64,0,2445
+bullet_points_tfidf_usda certified,nlp,float64,0,925
+bullet_points_tfidf_usda organic,nlp,float64,0,1253
+bullet_points_tfidf_use,nlp,float64,0,7776
+bullet_points_tfidf_used,nlp,float64,0,2661
+bullet_points_tfidf_uses,nlp,float64,0,1317
+bullet_points_tfidf_using,nlp,float64,0,2614
+bullet_points_tfidf_value,nlp,float64,0,1456
+bullet_points_tfidf_vanilla,nlp,float64,0,1648
+bullet_points_tfidf_variety,nlp,float64,0,3493
+bullet_points_tfidf_variety pack,nlp,float64,0,742
+bullet_points_tfidf_vary,nlp,float64,0,952
+bullet_points_tfidf_ve,nlp,float64,0,1277
+bullet_points_tfidf_vegan,nlp,float64,0,4841
+bullet_points_tfidf_vegan gluten,nlp,float64,0,857
+bullet_points_tfidf_vegetable,nlp,float64,0,801
+bullet_points_tfidf_vegetables,nlp,float64,0,1840
+bullet_points_tfidf_vegetarian,nlp,float64,0,1013
+bullet_points_tfidf_veggies,nlp,float64,0,824
+bullet_points_tfidf_verified,nlp,float64,0,1880
+bullet_points_tfidf_versatile,nlp,float64,0,3716
+bullet_points_tfidf_vibrant,nlp,float64,0,1196
+bullet_points_tfidf_vinegar,nlp,float64,0,678
+bullet_points_tfidf_vitamin,nlp,float64,0,1541
+bullet_points_tfidf_vitamins,nlp,float64,0,2063
+bullet_points_tfidf_vitamins minerals,nlp,float64,0,921
+bullet_points_tfidf_want,nlp,float64,0,1140
+bullet_points_tfidf_warm,nlp,float64,0,1169
+bullet_points_tfidf_water,nlp,float64,0,4843
+bullet_points_tfidf_way,nlp,float64,0,3023
+bullet_points_tfidf_weight,nlp,float64,0,1241
+bullet_points_tfidf_wellness,nlp,float64,0,758
+bullet_points_tfidf_wheat,nlp,float64,0,1758
+bullet_points_tfidf_white,nlp,float64,0,2238
+bullet_points_tfidf_white tea,nlp,float64,0,330
+bullet_points_tfidf_wholesome,nlp,float64,0,1684
+bullet_points_tfidf_wide,nlp,float64,0,1133
+bullet_points_tfidf_wild,nlp,float64,0,807
+bullet_points_tfidf_won,nlp,float64,0,744
+bullet_points_tfidf_wonderful,nlp,float64,0,860
+bullet_points_tfidf_work,nlp,float64,0,1664
+bullet_points_tfidf_world,nlp,float64,0,2584
+bullet_points_tfidf_wrapped,nlp,float64,0,2699
+bullet_points_tfidf_year,nlp,float64,0,1210
+bullet_points_tfidf_years,nlp,float64,0,1848
+bullet_points_tfidf_yerba,nlp,float64,0,333
+bullet_points_tfidf_yerba mate,nlp,float64,0,329
+bullet_points_tfidf_yogurt,nlp,float64,0,754
+bullet_points_tfidf_zero,nlp,float64,0,1853
+bullet_points_tfidf_zero sugar,nlp,float64,0,693
+description_tfidf_acid,nlp,float64,0,524
+description_tfidf_acidity,nlp,float64,0,501
+description_tfidf_add,nlp,float64,0,4929
+description_tfidf_add ice,nlp,float64,0,1999
+description_tfidf_add ice cold,nlp,float64,0,1958
+description_tfidf_add milk,nlp,float64,0,1990
+description_tfidf_add milk natural,nlp,float64,0,1946
+description_tfidf_added,nlp,float64,0,1418
+description_tfidf_adding,nlp,float64,0,1084
+description_tfidf_addition,nlp,float64,0,1261
+description_tfidf_additives,nlp,float64,0,650
+description_tfidf_adds,nlp,float64,0,719
+description_tfidf_affordability,nlp,float64,0,672
+description_tfidf_affordability look,nlp,float64,0,513
+description_tfidf_affordable,nlp,float64,0,1746
+description_tfidf_affordable reliable,nlp,float64,0,1582
+description_tfidf_affordable reliable constantly,nlp,float64,0,1385
+description_tfidf_almond,nlp,float64,0,380
+description_tfidf_almonds,nlp,float64,0,847
+description_tfidf_alternative,nlp,float64,0,655
+description_tfidf_american,nlp,float64,0,522
+description_tfidf_antioxidants,nlp,float64,0,482
+description_tfidf_anytime,nlp,float64,0,823
+description_tfidf_apple,nlp,float64,0,670
+description_tfidf_apples,nlp,float64,0,359
+description_tfidf_aroma,nlp,float64,0,2002
+description_tfidf_aromatic,nlp,float64,0,654
+description_tfidf_artificial,nlp,float64,0,1609
+description_tfidf_authentic,nlp,float64,0,1159
+description_tfidf_available,nlp,float64,0,815
+description_tfidf_baby,nlp,float64,0,273
+description_tfidf_backed,nlp,float64,0,1983
+description_tfidf_backed personal,nlp,float64,0,1927
+description_tfidf_backed personal guarantee,nlp,float64,0,1927
+description_tfidf_bag,nlp,float64,0,2267
+description_tfidf_bags,nlp,float64,0,3021
+description_tfidf_bags sealed,nlp,float64,0,1928
+description_tfidf_bags sealed freshness,nlp,float64,0,1928
+description_tfidf_baked,nlp,float64,0,1129
+description_tfidf_baked goods,nlp,float64,0,460
+description_tfidf_baking,nlp,float64,0,1083
+description_tfidf_balance,nlp,float64,0,682
+description_tfidf_balanced,nlp,float64,0,703
+description_tfidf_banana,nlp,float64,0,314
+description_tfidf_bar,nlp,float64,0,557
+description_tfidf_bars,nlp,float64,0,535
+description_tfidf_based,nlp,float64,0,833
+description_tfidf_bbq,nlp,float64,0,363
+description_tfidf_bean,nlp,float64,0,564
+description_tfidf_beans,nlp,float64,0,1233
+description_tfidf_beef,nlp,float64,0,575
+description_tfidf_benefits,nlp,float64,0,887
+description_tfidf_berries,nlp,float64,0,276
+description_tfidf_berry,nlp,float64,0,375
+description_tfidf_best,nlp,float64,0,2180
+description_tfidf_better,nlp,float64,0,752
+description_tfidf_beverage,nlp,float64,0,597
+description_tfidf_beverages,nlp,float64,0,495
+description_tfidf_birthday,nlp,float64,0,460
+description_tfidf_bite,nlp,float64,0,1492
+description_tfidf_black,nlp,float64,0,1765
+description_tfidf_black tea,nlp,float64,0,774
+description_tfidf_blend,nlp,float64,0,2894
+description_tfidf_blended,nlp,float64,0,542
+description_tfidf_blends,nlp,float64,0,1011
+description_tfidf_blue,nlp,float64,0,561
+description_tfidf_blueberry,nlp,float64,0,331
+description_tfidf_body,nlp,float64,0,815
+description_tfidf_boil,nlp,float64,0,2219
+description_tfidf_boil place,nlp,float64,0,1984
+description_tfidf_boil place teabag,nlp,float64,0,1114
+description_tfidf_boil place teaspoon,nlp,float64,0,866
+description_tfidf_boiled,nlp,float64,0,2050
+description_tfidf_boiled water,nlp,float64,0,2004
+description_tfidf_boiled water tea,nlp,float64,0,880
+description_tfidf_boiled water teabags,nlp,float64,0,1114
+description_tfidf_boiling,nlp,float64,0,2165
+description_tfidf_boiling water,nlp,float64,0,2126
+description_tfidf_boiling water pot,nlp,float64,0,1960
+description_tfidf_bold,nlp,float64,0,1184
+description_tfidf_boost,nlp,float64,0,572
+description_tfidf_bottle,nlp,float64,0,979
+description_tfidf_bottles,nlp,float64,0,2266
+description_tfidf_bottles bags,nlp,float64,0,1927
+description_tfidf_bottles bags sealed,nlp,float64,0,1927
+description_tfidf_box,nlp,float64,0,1210
+description_tfidf_br,nlp,float64,0,2004
+description_tfidf_br br,nlp,float64,0,1503
+description_tfidf_br ingredients,nlp,float64,0,271
+description_tfidf_brand,nlp,float64,0,685
+description_tfidf_bread,nlp,float64,0,544
+description_tfidf_breakfast,nlp,float64,0,571
+description_tfidf_brew,nlp,float64,0,523
+description_tfidf_brewing,nlp,float64,0,2352
+description_tfidf_brewing method,nlp,float64,0,2001
+description_tfidf_brewing method bring,nlp,float64,0,1984
+description_tfidf_brewing method make,nlp,float64,0,1983
+description_tfidf_bring,nlp,float64,0,3279
+description_tfidf_bring freshly,nlp,float64,0,1983
+description_tfidf_bring freshly drawn,nlp,float64,0,1983
+description_tfidf_brings,nlp,float64,0,714
+description_tfidf_brown,nlp,float64,0,573
+description_tfidf_buds,nlp,float64,0,856
+description_tfidf_bulk,nlp,float64,0,1131
+description_tfidf_burst,nlp,float64,0,588
+description_tfidf_butter,nlp,float64,0,1057
+description_tfidf_caffeine,nlp,float64,0,882
+description_tfidf_cake,nlp,float64,0,587
+description_tfidf_cakes,nlp,float64,0,626
+description_tfidf_california,nlp,float64,0,718
+description_tfidf_calorie,nlp,float64,0,466
+description_tfidf_calories,nlp,float64,0,1096
+description_tfidf_candies,nlp,float64,0,738
+description_tfidf_candy,nlp,float64,0,1937
+description_tfidf_caramel,nlp,float64,0,661
+description_tfidf_caramels,nlp,float64,0,474
+description_tfidf_carb,nlp,float64,0,320
+description_tfidf_care,nlp,float64,0,739
+description_tfidf_carefully,nlp,float64,0,860
+description_tfidf_case,nlp,float64,0,796
+description_tfidf_cereal,nlp,float64,0,311
+description_tfidf_certified,nlp,float64,0,3719
+description_tfidf_certified independent,nlp,float64,0,1928
+description_tfidf_certified independent laboratories,nlp,float64,0,1927
+description_tfidf_certified organic,nlp,float64,0,499
+description_tfidf_chamomile,nlp,float64,0,335
+description_tfidf_chamomile tea,nlp,float64,0,258
+description_tfidf_cheese,nlp,float64,0,771
+description_tfidf_chemicals,nlp,float64,0,2106
+description_tfidf_chemicals health,nlp,float64,0,1897
+description_tfidf_chemicals health products,nlp,float64,0,1875
+description_tfidf_cherry,nlp,float64,0,611
+description_tfidf_chewy,nlp,float64,0,634
+description_tfidf_chicken,nlp,float64,0,986
+description_tfidf_chili,nlp,float64,0,549
+description_tfidf_chips,nlp,float64,0,860
+description_tfidf_chocolate,nlp,float64,0,2226
+description_tfidf_chocolates,nlp,float64,0,606
+description_tfidf_choice,nlp,float64,0,1472
+description_tfidf_choose,nlp,float64,0,597
+description_tfidf_christmas,nlp,float64,0,313
+description_tfidf_cinnamon,nlp,float64,0,945
+description_tfidf_classic,nlp,float64,0,1587
+description_tfidf_clean,nlp,float64,0,693
+description_tfidf_cocoa,nlp,float64,0,517
+description_tfidf_coconut,nlp,float64,0,741
+description_tfidf_coffee,nlp,float64,0,2326
+description_tfidf_coffee beans,nlp,float64,0,341
+description_tfidf_cold,nlp,float64,0,2656
+description_tfidf_cold water,nlp,float64,0,2110
+description_tfidf_cold water garnish,nlp,float64,0,1171
+description_tfidf_cold water pour,nlp,float64,0,1188
+description_tfidf_cold water rolling,nlp,float64,0,1983
+description_tfidf_cold water strain,nlp,float64,0,811
+description_tfidf_cold water sweeten,nlp,float64,0,811
+description_tfidf_color,nlp,float64,0,1268
+description_tfidf_colors,nlp,float64,0,914
+description_tfidf_com,nlp,float64,0,541
+description_tfidf_combination,nlp,float64,0,831
+description_tfidf_come,nlp,float64,0,840
+description_tfidf_comes,nlp,float64,0,1010
+description_tfidf_company,nlp,float64,0,757
+description_tfidf_constantly,nlp,float64,0,1428
+description_tfidf_constantly searching,nlp,float64,0,1267
+description_tfidf_constantly searching market,nlp,float64,0,1124
+description_tfidf_contain,nlp,float64,0,695
+description_tfidf_container,nlp,float64,0,499
+description_tfidf_contains,nlp,float64,0,2093
+description_tfidf_content,nlp,float64,0,460
+description_tfidf_control,nlp,float64,0,2110
+description_tfidf_control raw,nlp,float64,0,1927
+description_tfidf_control raw materials,nlp,float64,0,1927
+description_tfidf_convenience,nlp,float64,0,582
+description_tfidf_convenient,nlp,float64,0,1331
+description_tfidf_cook,nlp,float64,0,459
+description_tfidf_cooked,nlp,float64,0,568
+description_tfidf_cookie,nlp,float64,0,373
+description_tfidf_cookies,nlp,float64,0,1040
+description_tfidf_cooking,nlp,float64,0,1361
+description_tfidf_cool,nlp,float64,0,554
+description_tfidf_corn,nlp,float64,0,925
+description_tfidf_cover,nlp,float64,0,2144
+description_tfidf_cover let,nlp,float64,0,1989
+description_tfidf_cover let steep,nlp,float64,0,1984
+description_tfidf_covered,nlp,float64,0,485
+description_tfidf_crafted,nlp,float64,0,1631
+description_tfidf_cravings,nlp,float64,0,495
+description_tfidf_cream,nlp,float64,0,1223
+description_tfidf_creamy,nlp,float64,0,1251
+description_tfidf_create,nlp,float64,0,1353
+description_tfidf_created,nlp,float64,0,501
+description_tfidf_creating,nlp,float64,0,735
+description_tfidf_creations,nlp,float64,0,678
+description_tfidf_crispy,nlp,float64,0,466
+description_tfidf_crunch,nlp,float64,0,690
+description_tfidf_crunchy,nlp,float64,0,879
+description_tfidf_culinary,nlp,float64,0,971
+description_tfidf_cup,nlp,float64,0,3551
+description_tfidf_cup add,nlp,float64,0,1984
+description_tfidf_cup add milk,nlp,float64,0,1949
+description_tfidf_cup teapot,nlp,float64,0,1986
+description_tfidf_cup teapot pour,nlp,float64,0,1985
+description_tfidf_cups,nlp,float64,0,2448
+description_tfidf_cups freshly,nlp,float64,0,1995
+description_tfidf_cups freshly boiled,nlp,float64,0,1995
+description_tfidf_customers,nlp,float64,0,411
+description_tfidf_cut,nlp,float64,0,410
+description_tfidf_daily,nlp,float64,0,690
+description_tfidf_dairy,nlp,float64,0,781
+description_tfidf_dandelion,nlp,float64,0,201
+description_tfidf_dark,nlp,float64,0,1045
+description_tfidf_dark chocolate,nlp,float64,0,449
+description_tfidf_day,nlp,float64,0,1812
+description_tfidf_decaf,nlp,float64,0,420
+description_tfidf_delicious,nlp,float64,0,5717
+description_tfidf_delicious ingredients,nlp,float64,0,586
+description_tfidf_delight,nlp,float64,0,1307
+description_tfidf_delightful,nlp,float64,0,1505
+description_tfidf_delish,nlp,float64,0,442
+description_tfidf_deliver,nlp,float64,0,668
+description_tfidf_delivers,nlp,float64,0,764
+description_tfidf_description,nlp,float64,0,338
+description_tfidf_description available,nlp,float64,0,2
+description_tfidf_designed,nlp,float64,0,873
+description_tfidf_desired,nlp,float64,0,2135
+description_tfidf_desired cup,nlp,float64,0,1927
+description_tfidf_desired cup teapot,nlp,float64,0,1924
+description_tfidf_dessert,nlp,float64,0,594
+description_tfidf_desserts,nlp,float64,0,774
+description_tfidf_detailed,nlp,float64,0,35
+description_tfidf_detailed description,nlp,float64,0,2
+description_tfidf_detailed description available,nlp,float64,0,2
+description_tfidf_diced,nlp,float64,0,327
+description_tfidf_diet,nlp,float64,0,679
+description_tfidf_dietary,nlp,float64,0,766
+description_tfidf_different,nlp,float64,0,654
+description_tfidf_direct,nlp,float64,0,591
+description_tfidf_discover,nlp,float64,0,516
+description_tfidf_dish,nlp,float64,0,915
+description_tfidf_dishes,nlp,float64,0,1611
+description_tfidf_distributor,nlp,float64,0,447
+description_tfidf_don,nlp,float64,0,731
+description_tfidf_drawn,nlp,float64,0,1995
+description_tfidf_drawn cold,nlp,float64,0,1984
+description_tfidf_drawn cold water,nlp,float64,0,1984
+description_tfidf_dried,nlp,float64,0,1651
+description_tfidf_drink,nlp,float64,0,1065
+description_tfidf_drinks,nlp,float64,0,573
+description_tfidf_dry,nlp,float64,0,932
+description_tfidf_earthy,nlp,float64,0,557
+description_tfidf_easy,nlp,float64,0,2055
+description_tfidf_eat,nlp,float64,0,798
+description_tfidf_edible,nlp,float64,0,315
+description_tfidf_effects,nlp,float64,0,1999
+description_tfidf_effects chemicals,nlp,float64,0,1910
+description_tfidf_effects chemicals health,nlp,float64,0,1897
+description_tfidf_eggs,nlp,float64,0,445
+description_tfidf_elements,nlp,float64,0,2011
+description_tfidf_elements quality,nlp,float64,0,1927
+description_tfidf_elements quality control,nlp,float64,0,1927
+description_tfidf_elevate,nlp,float64,0,898
+description_tfidf_energy,nlp,float64,0,759
+description_tfidf_enhance,nlp,float64,0,677
+description_tfidf_enjoy,nlp,float64,0,5387
+description_tfidf_ensure,nlp,float64,0,2711
+description_tfidf_ensure family,nlp,float64,0,1925
+description_tfidf_ensure family health,nlp,float64,0,1925
+description_tfidf_ensures,nlp,float64,0,520
+description_tfidf_ensuring,nlp,float64,0,747
+description_tfidf_entire,nlp,float64,0,2111
+description_tfidf_entire manufacturing,nlp,float64,0,1927
+description_tfidf_entire manufacturing process,nlp,float64,0,1927
+description_tfidf_essential,nlp,float64,0,912
+description_tfidf_established,nlp,float64,0,573
+description_tfidf_excellent,nlp,float64,0,785
+description_tfidf_exclusive,nlp,float64,0,2098
+description_tfidf_exclusive line,nlp,float64,0,1928
+description_tfidf_exclusive line premium,nlp,float64,0,1926
+description_tfidf_exists,nlp,float64,0,1934
+description_tfidf_exists meet,nlp,float64,0,1925
+description_tfidf_exists meet ensure,nlp,float64,0,1925
+description_tfidf_experience,nlp,float64,0,2448
+description_tfidf_extra,nlp,float64,0,868
+description_tfidf_extract,nlp,float64,0,544
+description_tfidf_facility,nlp,float64,0,647
+description_tfidf_factory,nlp,float64,0,488
+description_tfidf_family,nlp,float64,0,3993
+description_tfidf_family health,nlp,float64,0,1931
+description_tfidf_family health wellness,nlp,float64,0,1927
+description_tfidf_farms,nlp,float64,0,416
+description_tfidf_fat,nlp,float64,0,1087
+description_tfidf_favorite,nlp,float64,0,2530
+description_tfidf_favors,nlp,float64,0,350
+description_tfidf_features,nlp,float64,0,990
+description_tfidf_feel,nlp,float64,0,549
+description_tfidf_fiber,nlp,float64,0,993
+description_tfidf_filled,nlp,float64,0,637
+description_tfidf_fillers,nlp,float64,0,352
+description_tfidf_fine,nlp,float64,0,459
+description_tfidf_finest,nlp,float64,0,2971
+description_tfidf_finest purest,nlp,float64,0,1925
+description_tfidf_finest purest potent,nlp,float64,0,1925
+description_tfidf_fish,nlp,float64,0,556
+description_tfidf_flavor,nlp,float64,0,9537
+description_tfidf_flavor hot,nlp,float64,0,1951
+description_tfidf_flavor hot tea,nlp,float64,0,1932
+description_tfidf_flavored,nlp,float64,0,3342
+description_tfidf_flavorful,nlp,float64,0,1235
+description_tfidf_flavoring,nlp,float64,0,371
+description_tfidf_flavors,nlp,float64,0,4049
+description_tfidf_flour,nlp,float64,0,628
+description_tfidf_flower,nlp,float64,0,436
+description_tfidf_flowers,nlp,float64,0,308
+description_tfidf_food,nlp,float64,0,2704
+description_tfidf_food products,nlp,float64,0,462
+description_tfidf_foods,nlp,float64,0,1096
+description_tfidf_foundation,nlp,float64,0,493
+description_tfidf_free,nlp,float64,0,5323
+description_tfidf_french,nlp,float64,0,398
+description_tfidf_fresh,nlp,float64,0,2638
+description_tfidf_freshly,nlp,float64,0,2366
+description_tfidf_freshly boiled,nlp,float64,0,2001
+description_tfidf_freshly boiled water,nlp,float64,0,2001
+description_tfidf_freshly drawn,nlp,float64,0,1985
+description_tfidf_freshly drawn cold,nlp,float64,0,1984
+description_tfidf_freshness,nlp,float64,0,2993
+description_tfidf_freshness products,nlp,float64,0,1946
+description_tfidf_freshness products prepared,nlp,float64,0,1927
+description_tfidf_freshness shipped,nlp,float64,0,1927
+description_tfidf_freshness shipped highest,nlp,float64,0,1927
+description_tfidf_friendly,nlp,float64,0,908
+description_tfidf_friends,nlp,float64,0,776
+description_tfidf_fruit,nlp,float64,0,1953
+description_tfidf_fruits,nlp,float64,0,854
+description_tfidf_fruity,nlp,float64,0,654
+description_tfidf_fun,nlp,float64,0,1011
+description_tfidf_garlic,nlp,float64,0,957
+description_tfidf_garnish,nlp,float64,0,2133
+description_tfidf_garnish sweeten,nlp,float64,0,1165
+description_tfidf_garnish sweeten taste,nlp,float64,0,1161
+description_tfidf_garnish taste,nlp,float64,0,811
+description_tfidf_garnish taste terravita,nlp,float64,0,811
+description_tfidf_gift,nlp,float64,0,1064
+description_tfidf_ginger,nlp,float64,0,629
+description_tfidf_glass,nlp,float64,0,459
+description_tfidf_gluten,nlp,float64,0,2813
+description_tfidf_gluten free,nlp,float64,0,2487
+description_tfidf_gmo,nlp,float64,0,1601
+description_tfidf_golden,nlp,float64,0,463
+description_tfidf_good,nlp,float64,0,1699
+description_tfidf_goodness,nlp,float64,0,919
+description_tfidf_goods,nlp,float64,0,501
+description_tfidf_gourmet,nlp,float64,0,1622
+description_tfidf_gourmet food,nlp,float64,0,460
+description_tfidf_grade,nlp,float64,0,396
+description_tfidf_grain,nlp,float64,0,643
+description_tfidf_grams,nlp,float64,0,428
+description_tfidf_granola,nlp,float64,0,197
+description_tfidf_great,nlp,float64,0,3405
+description_tfidf_green,nlp,float64,0,1389
+description_tfidf_green tea,nlp,float64,0,370
+description_tfidf_ground,nlp,float64,0,908
+description_tfidf_grown,nlp,float64,0,928
+description_tfidf_guarantee,nlp,float64,0,2131
+description_tfidf_guarantee terravita,nlp,float64,0,1925
+description_tfidf_guarantee terravita exists,nlp,float64,0,1925
+description_tfidf_guilt,nlp,float64,0,584
+description_tfidf_guilt free,nlp,float64,0,435
+description_tfidf_gum,nlp,float64,0,387
+description_tfidf_gummy,nlp,float64,0,236
+description_tfidf_hallmarked,nlp,float64,0,1927
+description_tfidf_hallmarked highest,nlp,float64,0,1927
+description_tfidf_hallmarked highest possible,nlp,float64,0,1927
+description_tfidf_hand,nlp,float64,0,1002
+description_tfidf_hard,nlp,float64,0,660
+description_tfidf_harmful,nlp,float64,0,2028
+description_tfidf_harmful effects,nlp,float64,0,1921
+description_tfidf_harmful effects chemicals,nlp,float64,0,1910
+description_tfidf_health,nlp,float64,0,3390
+description_tfidf_health products,nlp,float64,0,1878
+description_tfidf_health products strive,nlp,float64,0,1855
+description_tfidf_health wellness,nlp,float64,0,1970
+description_tfidf_health wellness harmful,nlp,float64,0,1921
+description_tfidf_healthy,nlp,float64,0,1700
+description_tfidf_heart,nlp,float64,0,474
+description_tfidf_heat,nlp,float64,0,2924
+description_tfidf_heat resistant,nlp,float64,0,2000
+description_tfidf_heat resistant pitcher,nlp,float64,0,1995
+description_tfidf_help,nlp,float64,0,990
+description_tfidf_herbal,nlp,float64,0,657
+description_tfidf_herbal tea,nlp,float64,0,372
+description_tfidf_herbs,nlp,float64,0,754
+description_tfidf_hibiscus,nlp,float64,0,339
+description_tfidf_high,nlp,float64,0,2366
+description_tfidf_high quality,nlp,float64,0,1087
+description_tfidf_highest,nlp,float64,0,2723
+description_tfidf_highest elements,nlp,float64,0,1927
+description_tfidf_highest elements quality,nlp,float64,0,1927
+description_tfidf_highest possible,nlp,float64,0,1933
+description_tfidf_highest possible standards,nlp,float64,0,1927
+description_tfidf_highest quality,nlp,float64,0,562
+description_tfidf_holiday,nlp,float64,0,460
+description_tfidf_hollywood,nlp,float64,0,437
+description_tfidf_hollywood california,nlp,float64,0,435
+description_tfidf_home,nlp,float64,0,1601
+description_tfidf_homemade,nlp,float64,0,477
+description_tfidf_honey,nlp,float64,0,670
+description_tfidf_hot,nlp,float64,0,3587
+description_tfidf_hot tea,nlp,float64,0,2023
+description_tfidf_hot tea brewing,nlp,float64,0,1996
+description_tfidf_ice,nlp,float64,0,2808
+description_tfidf_ice cold,nlp,float64,0,1972
+description_tfidf_ice cold water,nlp,float64,0,1957
+description_tfidf_ice cream,nlp,float64,0,478
+description_tfidf_iced,nlp,float64,0,2340
+description_tfidf_iced tea,nlp,float64,0,2145
+description_tfidf_iced tea brewing,nlp,float64,0,1983
+description_tfidf_ideal,nlp,float64,0,1581
+description_tfidf_includes,nlp,float64,0,1064
+description_tfidf_including,nlp,float64,0,3238
+description_tfidf_including moment,nlp,float64,0,1927
+description_tfidf_including moment bottles,nlp,float64,0,1927
+description_tfidf_independent,nlp,float64,0,1974
+description_tfidf_independent laboratories,nlp,float64,0,1930
+description_tfidf_independent laboratories backed,nlp,float64,0,1927
+description_tfidf_india,nlp,float64,0,378
+description_tfidf_indian,nlp,float64,0,506
+description_tfidf_individually,nlp,float64,0,947
+description_tfidf_individually wrapped,nlp,float64,0,782
+description_tfidf_indulge,nlp,float64,0,975
+description_tfidf_ingredient,nlp,float64,0,1100
+description_tfidf_ingredients,nlp,float64,0,6409
+description_tfidf_ingredients world,nlp,float64,0,1940
+description_tfidf_ingredients world terravita,nlp,float64,0,1925
+description_tfidf_innovation,nlp,float64,0,506
+description_tfidf_instant,nlp,float64,0,404
+description_tfidf_iron,nlp,float64,0,524
+description_tfidf_irresistible,nlp,float64,0,524
+description_tfidf_italian,nlp,float64,0,509
+description_tfidf_jar,nlp,float64,0,632
+description_tfidf_jelly,nlp,float64,0,272
+description_tfidf_jerky,nlp,float64,0,117
+description_tfidf_jordan,nlp,float64,0,427
+description_tfidf_jordan almonds,nlp,float64,0,413
+description_tfidf_juice,nlp,float64,0,682
+description_tfidf_just,nlp,float64,0,3091
+description_tfidf_keto,nlp,float64,0,580
+description_tfidf_kids,nlp,float64,0,612
+description_tfidf_kitchen,nlp,float64,0,986
+description_tfidf_know,nlp,float64,0,613
+description_tfidf_known,nlp,float64,0,967
+description_tfidf_kosher,nlp,float64,0,1814
+description_tfidf_laboratories,nlp,float64,0,1937
+description_tfidf_laboratories backed,nlp,float64,0,1927
+description_tfidf_laboratories backed personal,nlp,float64,0,1927
+description_tfidf_large,nlp,float64,0,503
+description_tfidf_lb,nlp,float64,0,623
+description_tfidf_leaf,nlp,float64,0,768
+description_tfidf_leaves,nlp,float64,0,662
+description_tfidf_lemon,nlp,float64,0,1063
+description_tfidf_lemon peel,nlp,float64,0,276
+description_tfidf_lemongrass,nlp,float64,0,224
+description_tfidf_let,nlp,float64,0,2610
+description_tfidf_let steep,nlp,float64,0,2009
+description_tfidf_let steep minutes,nlp,float64,0,2007
+description_tfidf_level,nlp,float64,0,663
+description_tfidf_li,nlp,float64,0,433
+description_tfidf_li li,nlp,float64,0,288
+description_tfidf_licorice,nlp,float64,0,635
+description_tfidf_life,nlp,float64,0,1196
+description_tfidf_light,nlp,float64,0,919
+description_tfidf_like,nlp,float64,0,2539
+description_tfidf_lime,nlp,float64,0,471
+description_tfidf_line,nlp,float64,0,2290
+description_tfidf_line premium,nlp,float64,0,1934
+description_tfidf_line premium quality,nlp,float64,0,1926
+description_tfidf_liquid,nlp,float64,0,397
+description_tfidf_liter,nlp,float64,0,2044
+description_tfidf_liter quart,nlp,float64,0,1983
+description_tfidf_liter quart place,nlp,float64,0,1983
+description_tfidf_little,nlp,float64,0,853
+description_tfidf_live,nlp,float64,0,360
+description_tfidf_ll,nlp,float64,0,1130
+description_tfidf_located,nlp,float64,0,564
+description_tfidf_long,nlp,float64,0,942
+description_tfidf_look,nlp,float64,0,972
+description_tfidf_looking,nlp,float64,0,919
+description_tfidf_loose,nlp,float64,0,355
+description_tfidf_loose leaf,nlp,float64,0,305
+description_tfidf_love,nlp,float64,0,1922
+description_tfidf_loved,nlp,float64,0,527
+description_tfidf_lovers,nlp,float64,0,528
+description_tfidf_low,nlp,float64,0,1292
+description_tfidf_maintain,nlp,float64,0,1339
+description_tfidf_maintain affordability,nlp,float64,0,667
+description_tfidf_maintain affordability look,nlp,float64,0,513
+description_tfidf_make,nlp,float64,0,5108
+description_tfidf_make liter,nlp,float64,0,1983
+description_tfidf_make liter quart,nlp,float64,0,1983
+description_tfidf_make products,nlp,float64,0,1737
+description_tfidf_make products affordable,nlp,float64,0,1673
+description_tfidf_makes,nlp,float64,0,1681
+description_tfidf_making,nlp,float64,0,2328
+description_tfidf_mango,nlp,float64,0,459
+description_tfidf_manufacturer,nlp,float64,0,662
+description_tfidf_manufacturing,nlp,float64,0,2169
+description_tfidf_manufacturing process,nlp,float64,0,1946
+description_tfidf_manufacturing process including,nlp,float64,0,1927
+description_tfidf_market,nlp,float64,0,1421
+description_tfidf_market maintain,nlp,float64,0,940
+description_tfidf_market maintain affordability,nlp,float64,0,667
+description_tfidf_mate,nlp,float64,0,350
+description_tfidf_materials,nlp,float64,0,2042
+description_tfidf_materials entire,nlp,float64,0,1927
+description_tfidf_materials entire manufacturing,nlp,float64,0,1927
+description_tfidf_meal,nlp,float64,0,964
+description_tfidf_meals,nlp,float64,0,778
+description_tfidf_meat,nlp,float64,0,851
+description_tfidf_meats,nlp,float64,0,524
+description_tfidf_medium,nlp,float64,0,666
+description_tfidf_meet,nlp,float64,0,2163
+description_tfidf_meet ensure,nlp,float64,0,1925
+description_tfidf_meet ensure family,nlp,float64,0,1925
+description_tfidf_method,nlp,float64,0,2151
+description_tfidf_method bring,nlp,float64,0,1984
+description_tfidf_method bring freshly,nlp,float64,0,1983
+description_tfidf_method make,nlp,float64,0,1983
+description_tfidf_method make liter,nlp,float64,0,1983
+description_tfidf_mg,nlp,float64,0,323
+description_tfidf_mild,nlp,float64,0,483
+description_tfidf_milk,nlp,float64,0,3420
+description_tfidf_milk chocolate,nlp,float64,0,416
+description_tfidf_milk natural,nlp,float64,0,1951
+description_tfidf_milk natural sweeteners,nlp,float64,0,1924
+description_tfidf_minerals,nlp,float64,0,597
+description_tfidf_mini,nlp,float64,0,428
+description_tfidf_mint,nlp,float64,0,316
+description_tfidf_minutes,nlp,float64,0,2758
+description_tfidf_minutes pour,nlp,float64,0,1141
+description_tfidf_minutes pour cup,nlp,float64,0,1138
+description_tfidf_minutes quarter,nlp,float64,0,1173
+description_tfidf_minutes quarter serving,nlp,float64,0,1173
+description_tfidf_minutes serving,nlp,float64,0,815
+description_tfidf_minutes serving pitcher,nlp,float64,0,811
+description_tfidf_minutes strain,nlp,float64,0,835
+description_tfidf_minutes strain pour,nlp,float64,0,811
+description_tfidf_mix,nlp,float64,0,2233
+description_tfidf_mixed,nlp,float64,0,469
+description_tfidf_mixes,nlp,float64,0,790
+description_tfidf_moment,nlp,float64,0,2272
+description_tfidf_moment bottles,nlp,float64,0,1927
+description_tfidf_moment bottles bags,nlp,float64,0,1927
+description_tfidf_morning,nlp,float64,0,469
+description_tfidf_mouth,nlp,float64,0,820
+description_tfidf_natural,nlp,float64,0,6113
+description_tfidf_natural source,nlp,float64,0,1966
+description_tfidf_natural source products,nlp,float64,0,1925
+description_tfidf_natural sweeteners,nlp,float64,0,1938
+description_tfidf_natural sweeteners taste,nlp,float64,0,1924
+description_tfidf_naturally,nlp,float64,0,1260
+description_tfidf_nature,nlp,float64,0,499
+description_tfidf_nbsp,nlp,float64,0,258
+description_tfidf_need,nlp,float64,0,1081
+description_tfidf_needs,nlp,float64,0,568
+description_tfidf_new,nlp,float64,0,1879
+description_tfidf_non,nlp,float64,0,1887
+description_tfidf_non gmo,nlp,float64,0,1409
+description_tfidf_north,nlp,float64,0,579
+description_tfidf_north hollywood,nlp,float64,0,435
+description_tfidf_north hollywood california,nlp,float64,0,435
+description_tfidf_note,nlp,float64,0,624
+description_tfidf_notes,nlp,float64,0,707
+description_tfidf_nut,nlp,float64,0,740
+description_tfidf_nutrients,nlp,float64,0,617
+description_tfidf_nutrition,nlp,float64,0,648
+description_tfidf_nutritional,nlp,float64,0,470
+description_tfidf_nutritious,nlp,float64,0,604
+description_tfidf_nuts,nlp,float64,0,1367
+description_tfidf_nutty,nlp,float64,0,491
+description_tfidf_occasion,nlp,float64,0,751
+description_tfidf_offer,nlp,float64,0,903
+description_tfidf_offering,nlp,float64,0,650
+description_tfidf_offers,nlp,float64,0,1087
+description_tfidf_oil,nlp,float64,0,1439
+description_tfidf_old,nlp,float64,0,584
+description_tfidf_olive,nlp,float64,0,376
+description_tfidf_ones,nlp,float64,0,611
+description_tfidf_onion,nlp,float64,0,512
+description_tfidf_option,nlp,float64,0,577
+description_tfidf_orange,nlp,float64,0,1049
+description_tfidf_orange peel,nlp,float64,0,414
+description_tfidf_order,nlp,float64,0,959
+description_tfidf_organic,nlp,float64,0,2451
+description_tfidf_organics,nlp,float64,0,467
+description_tfidf_original,nlp,float64,0,1089
+description_tfidf_ounce,nlp,float64,0,1325
+description_tfidf_oz,nlp,float64,0,4152
+description_tfidf_pack,nlp,float64,0,2953
+description_tfidf_package,nlp,float64,0,745
+description_tfidf_packaged,nlp,float64,0,1050
+description_tfidf_packaging,nlp,float64,0,680
+description_tfidf_packed,nlp,float64,0,1672
+description_tfidf_packs,nlp,float64,0,580
+description_tfidf_pantry,nlp,float64,0,539
+description_tfidf_parties,nlp,float64,0,493
+description_tfidf_party,nlp,float64,0,983
+description_tfidf_pasta,nlp,float64,0,673
+description_tfidf_peach,nlp,float64,0,308
+description_tfidf_peanut,nlp,float64,0,628
+description_tfidf_peanut butter,nlp,float64,0,315
+description_tfidf_peanuts,nlp,float64,0,518
+description_tfidf_peel,nlp,float64,0,810
+description_tfidf_people,nlp,float64,0,680
+description_tfidf_pepper,nlp,float64,0,918
+description_tfidf_peppermint,nlp,float64,0,334
+description_tfidf_peppers,nlp,float64,0,535
+description_tfidf_perfect,nlp,float64,0,5810
+description_tfidf_perfection,nlp,float64,0,525
+description_tfidf_perfectly,nlp,float64,0,829
+description_tfidf_personal,nlp,float64,0,2099
+description_tfidf_personal guarantee,nlp,float64,0,1927
+description_tfidf_personal guarantee terravita,nlp,float64,0,1925
+description_tfidf_pieces,nlp,float64,0,684
+description_tfidf_pineapple,nlp,float64,0,392
+description_tfidf_pink,nlp,float64,0,386
+description_tfidf_pitcher,nlp,float64,0,2016
+description_tfidf_pitcher add,nlp,float64,0,1926
+description_tfidf_pitcher add ice,nlp,float64,0,1924
+description_tfidf_pitcher cold,nlp,float64,0,1995
+description_tfidf_pitcher cold water,nlp,float64,0,1995
+description_tfidf_pitcher pour,nlp,float64,0,1996
+description_tfidf_pitcher pour cups,nlp,float64,0,1996
+description_tfidf_place,nlp,float64,0,2708
+description_tfidf_place teabag,nlp,float64,0,1114
+description_tfidf_place teabag desired,nlp,float64,0,1114
+description_tfidf_place teabags,nlp,float64,0,1114
+description_tfidf_place teabags teapot,nlp,float64,0,1114
+description_tfidf_place teaspoon,nlp,float64,0,866
+description_tfidf_place teaspoon tea,nlp,float64,0,861
+description_tfidf_place teaspoons,nlp,float64,0,879
+description_tfidf_place teaspoons tea,nlp,float64,0,862
+description_tfidf_plant,nlp,float64,0,815
+description_tfidf_plant based,nlp,float64,0,423
+description_tfidf_plus,nlp,float64,0,466
+description_tfidf_pods,nlp,float64,0,317
+description_tfidf_popcorn,nlp,float64,0,383
+description_tfidf_popular,nlp,float64,0,715
+description_tfidf_pork,nlp,float64,0,470
+description_tfidf_possible,nlp,float64,0,2200
+description_tfidf_possible standards,nlp,float64,0,1927
+description_tfidf_possible standards certified,nlp,float64,0,1927
+description_tfidf_possible standards purity,nlp,float64,0,1927
+description_tfidf_pot,nlp,float64,0,2116
+description_tfidf_pot cover,nlp,float64,0,1950
+description_tfidf_pot cover let,nlp,float64,0,1948
+description_tfidf_potato,nlp,float64,0,370
+description_tfidf_potency,nlp,float64,0,2012
+description_tfidf_potency stability,nlp,float64,0,1925
+description_tfidf_potency stability freshness,nlp,float64,0,1925
+description_tfidf_potent,nlp,float64,0,2058
+description_tfidf_potent ingredients,nlp,float64,0,1926
+description_tfidf_potent ingredients world,nlp,float64,0,1925
+description_tfidf_pouch,nlp,float64,0,479
+description_tfidf_pound,nlp,float64,0,700
+description_tfidf_pour,nlp,float64,0,2488
+description_tfidf_pour boiling,nlp,float64,0,2012
+description_tfidf_pour boiling water,nlp,float64,0,2012
+description_tfidf_pour cup,nlp,float64,0,1986
+description_tfidf_pour cup add,nlp,float64,0,1960
+description_tfidf_pour cups,nlp,float64,0,2005
+description_tfidf_pour cups freshly,nlp,float64,0,1995
+description_tfidf_pour tea,nlp,float64,0,1995
+description_tfidf_pour tea serving,nlp,float64,0,1974
+description_tfidf_powder,nlp,float64,0,1198
+description_tfidf_premium,nlp,float64,0,4092
+description_tfidf_premium quality,nlp,float64,0,2293
+description_tfidf_premium quality natural,nlp,float64,0,1933
+description_tfidf_prepared,nlp,float64,0,2250
+description_tfidf_prepared highest,nlp,float64,0,1927
+description_tfidf_prepared highest elements,nlp,float64,0,1927
+description_tfidf_preservatives,nlp,float64,0,1053
+description_tfidf_prides,nlp,float64,0,449
+description_tfidf_process,nlp,float64,0,2649
+description_tfidf_process including,nlp,float64,0,1927
+description_tfidf_process including moment,nlp,float64,0,1927
+description_tfidf_produces,nlp,float64,0,543
+description_tfidf_product,nlp,float64,0,2555
+description_tfidf_products,nlp,float64,0,3941
+description_tfidf_products affordable,nlp,float64,0,1679
+description_tfidf_products affordable reliable,nlp,float64,0,1582
+description_tfidf_products prepared,nlp,float64,0,1927
+description_tfidf_products prepared highest,nlp,float64,0,1927
+description_tfidf_products strive,nlp,float64,0,1855
+description_tfidf_products strive make,nlp,float64,0,1817
+description_tfidf_products use,nlp,float64,0,1938
+description_tfidf_products use finest,nlp,float64,0,1925
+description_tfidf_profile,nlp,float64,0,610
+description_tfidf_protein,nlp,float64,0,1536
+description_tfidf_provide,nlp,float64,0,857
+description_tfidf_provides,nlp,float64,0,652
+description_tfidf_providing,nlp,float64,0,602
+description_tfidf_pumpkin,nlp,float64,0,238
+description_tfidf_pure,nlp,float64,0,1317
+description_tfidf_purest,nlp,float64,0,2025
+description_tfidf_purest potent,nlp,float64,0,1926
+description_tfidf_purest potent ingredients,nlp,float64,0,1925
+description_tfidf_purity,nlp,float64,0,2121
+description_tfidf_purity potency,nlp,float64,0,1935
+description_tfidf_purity potency stability,nlp,float64,0,1925
+description_tfidf_quality,nlp,float64,0,6088
+description_tfidf_quality control,nlp,float64,0,1957
+description_tfidf_quality control raw,nlp,float64,0,1927
+description_tfidf_quality ingredients,nlp,float64,0,550
+description_tfidf_quality natural,nlp,float64,0,1991
+description_tfidf_quality natural source,nlp,float64,0,1925
+description_tfidf_quality value,nlp,float64,0,450
+description_tfidf_quart,nlp,float64,0,2049
+description_tfidf_quart place,nlp,float64,0,1983
+description_tfidf_quart place teabags,nlp,float64,0,1114
+description_tfidf_quart place teaspoons,nlp,float64,0,867
+description_tfidf_quarter,nlp,float64,0,1197
+description_tfidf_quarter serving,nlp,float64,0,1185
+description_tfidf_quarter serving pitcher,nlp,float64,0,1185
+description_tfidf_quick,nlp,float64,0,659
+description_tfidf_range,nlp,float64,0,525
+description_tfidf_raspberry,nlp,float64,0,551
+description_tfidf_raw,nlp,float64,0,2499
+description_tfidf_raw materials,nlp,float64,0,1952
+description_tfidf_raw materials entire,nlp,float64,0,1927
+description_tfidf_ready,nlp,float64,0,1310
+description_tfidf_real,nlp,float64,0,1301
+description_tfidf_really,nlp,float64,0,551
+description_tfidf_recipe,nlp,float64,0,1074
+description_tfidf_recipes,nlp,float64,0,1390
+description_tfidf_red,nlp,float64,0,1421
+description_tfidf_refreshing,nlp,float64,0,1190
+description_tfidf_reliable,nlp,float64,0,1659
+description_tfidf_reliable constantly,nlp,float64,0,1385
+description_tfidf_reliable constantly searching,nlp,float64,0,1267
+description_tfidf_resealable,nlp,float64,0,596
+description_tfidf_resistant,nlp,float64,0,2039
+description_tfidf_resistant pitcher,nlp,float64,0,1995
+description_tfidf_resistant pitcher pour,nlp,float64,0,1995
+description_tfidf_rice,nlp,float64,0,946
+description_tfidf_rich,nlp,float64,0,3220
+description_tfidf_right,nlp,float64,0,1003
+description_tfidf_roast,nlp,float64,0,746
+description_tfidf_roasted,nlp,float64,0,1287
+description_tfidf_rolling,nlp,float64,0,2031
+description_tfidf_rolling boil,nlp,float64,0,2003
+description_tfidf_rolling boil place,nlp,float64,0,1983
+description_tfidf_rooibos,nlp,float64,0,329
+description_tfidf_rooibos tea,nlp,float64,0,265
+description_tfidf_root,nlp,float64,0,680
+description_tfidf_rose,nlp,float64,0,355
+description_tfidf_round,nlp,float64,0,526
+description_tfidf_salad,nlp,float64,0,529
+description_tfidf_salads,nlp,float64,0,815
+description_tfidf_salt,nlp,float64,0,1638
+description_tfidf_satisfy,nlp,float64,0,642
+description_tfidf_satisfying,nlp,float64,0,913
+description_tfidf_sauce,nlp,float64,0,1327
+description_tfidf_sauces,nlp,float64,0,860
+description_tfidf_savor,nlp,float64,0,574
+description_tfidf_savory,nlp,float64,0,1125
+description_tfidf_sea,nlp,float64,0,620
+description_tfidf_sea salt,nlp,float64,0,444
+description_tfidf_seafood,nlp,float64,0,406
+description_tfidf_sealed,nlp,float64,0,2268
+description_tfidf_sealed freshness,nlp,float64,0,1952
+description_tfidf_sealed freshness shipped,nlp,float64,0,1927
+description_tfidf_searching,nlp,float64,0,1317
+description_tfidf_searching market,nlp,float64,0,1124
+description_tfidf_searching market maintain,nlp,float64,0,938
+description_tfidf_seasoning,nlp,float64,0,1176
+description_tfidf_seed,nlp,float64,0,445
+description_tfidf_seeds,nlp,float64,0,862
+description_tfidf_serve,nlp,float64,0,1264
+description_tfidf_service,nlp,float64,0,565
+description_tfidf_serving,nlp,float64,0,3260
+description_tfidf_serving pitcher,nlp,float64,0,1996
+description_tfidf_serving pitcher add,nlp,float64,0,1924
+description_tfidf_serving pitcher cold,nlp,float64,0,1995
+description_tfidf_set,nlp,float64,0,562
+description_tfidf_share,nlp,float64,0,526
+description_tfidf_shelf,nlp,float64,0,486
+description_tfidf_shipped,nlp,float64,0,2029
+description_tfidf_shipped highest,nlp,float64,0,1927
+description_tfidf_shipped highest possible,nlp,float64,0,1927
+description_tfidf_simple,nlp,float64,0,1058
+description_tfidf_simply,nlp,float64,0,1233
+description_tfidf_single,nlp,float64,0,717
+description_tfidf_sip,nlp,float64,0,513
+description_tfidf_size,nlp,float64,0,1193
+description_tfidf_slices,nlp,float64,0,281
+description_tfidf_small,nlp,float64,0,1209
+description_tfidf_smooth,nlp,float64,0,1340
+description_tfidf_snack,nlp,float64,0,2251
+description_tfidf_snacking,nlp,float64,0,896
+description_tfidf_snacks,nlp,float64,0,1048
+description_tfidf_soda,nlp,float64,0,386
+description_tfidf_sodium,nlp,float64,0,638
+description_tfidf_soft,nlp,float64,0,859
+description_tfidf_soup,nlp,float64,0,452
+description_tfidf_soups,nlp,float64,0,745
+description_tfidf_sour,nlp,float64,0,884
+description_tfidf_source,nlp,float64,0,2900
+description_tfidf_source products,nlp,float64,0,1926
+description_tfidf_source products use,nlp,float64,0,1925
+description_tfidf_sourced,nlp,float64,0,726
+description_tfidf_soy,nlp,float64,0,733
+description_tfidf_special,nlp,float64,0,1171
+description_tfidf_spice,nlp,float64,0,1607
+description_tfidf_spice blends,nlp,float64,0,526
+description_tfidf_spices,nlp,float64,0,1846
+description_tfidf_spicy,nlp,float64,0,977
+description_tfidf_sprinkle,nlp,float64,0,431
+description_tfidf_sprinkles,nlp,float64,0,234
+description_tfidf_stability,nlp,float64,0,1953
+description_tfidf_stability freshness,nlp,float64,0,1927
+description_tfidf_stability freshness products,nlp,float64,0,1927
+description_tfidf_standards,nlp,float64,0,2249
+description_tfidf_standards certified,nlp,float64,0,1928
+description_tfidf_standards certified independent,nlp,float64,0,1927
+description_tfidf_standards purity,nlp,float64,0,1930
+description_tfidf_standards purity potency,nlp,float64,0,1925
+description_tfidf_start,nlp,float64,0,588
+description_tfidf_states,nlp,float64,0,441
+description_tfidf_steep,nlp,float64,0,2209
+description_tfidf_steep minutes,nlp,float64,0,2127
+description_tfidf_steep minutes pour,nlp,float64,0,1138
+description_tfidf_steep minutes quarter,nlp,float64,0,1173
+description_tfidf_steep minutes serving,nlp,float64,0,811
+description_tfidf_steep minutes strain,nlp,float64,0,828
+description_tfidf_sticks,nlp,float64,0,317
+description_tfidf_stir,nlp,float64,0,552
+description_tfidf_stock,nlp,float64,0,422
+description_tfidf_store,nlp,float64,0,660
+description_tfidf_strain,nlp,float64,0,900
+description_tfidf_strain pour,nlp,float64,0,811
+description_tfidf_strain pour cup,nlp,float64,0,811
+description_tfidf_strain pour tea,nlp,float64,0,811
+description_tfidf_strawberry,nlp,float64,0,670
+description_tfidf_strive,nlp,float64,0,1929
+description_tfidf_strive make,nlp,float64,0,1823
+description_tfidf_strive make products,nlp,float64,0,1732
+description_tfidf_strong,nlp,float64,0,734
+description_tfidf_style,nlp,float64,0,671
+description_tfidf_substitute,nlp,float64,0,706
+description_tfidf_sugar,nlp,float64,0,3146
+description_tfidf_sugar free,nlp,float64,0,643
+description_tfidf_support,nlp,float64,0,562
+description_tfidf_sure,nlp,float64,0,1093
+description_tfidf_sweet,nlp,float64,0,4045
+description_tfidf_sweeten,nlp,float64,0,2107
+description_tfidf_sweeten garnish,nlp,float64,0,811
+description_tfidf_sweeten garnish taste,nlp,float64,0,811
+description_tfidf_sweeten taste,nlp,float64,0,1169
+description_tfidf_sweeten taste terravita,nlp,float64,0,1116
+description_tfidf_sweeteners,nlp,float64,0,2259
+description_tfidf_sweeteners taste,nlp,float64,0,1924
+description_tfidf_sweeteners taste iced,nlp,float64,0,1924
+description_tfidf_sweetness,nlp,float64,0,1100
+description_tfidf_syrup,nlp,float64,0,812
+description_tfidf_table,nlp,float64,0,571
+description_tfidf_taffy,nlp,float64,0,102
+description_tfidf_tangy,nlp,float64,0,633
+description_tfidf_taste,nlp,float64,0,7580
+description_tfidf_taste buds,nlp,float64,0,816
+description_tfidf_taste delicious,nlp,float64,0,611
+description_tfidf_taste delicious ingredients,nlp,float64,0,566
+description_tfidf_taste iced,nlp,float64,0,1950
+description_tfidf_taste iced tea,nlp,float64,0,1950
+description_tfidf_taste terravita,nlp,float64,0,1926
+description_tfidf_taste terravita exclusive,nlp,float64,0,1926
+description_tfidf_tastes,nlp,float64,0,575
+description_tfidf_tasting,nlp,float64,0,616
+description_tfidf_tasty,nlp,float64,0,1230
+description_tfidf_tea,nlp,float64,0,4019
+description_tfidf_tea brewing,nlp,float64,0,2004
+description_tfidf_tea brewing method,nlp,float64,0,1996
+description_tfidf_tea desired,nlp,float64,0,812
+description_tfidf_tea desired cup,nlp,float64,0,811
+description_tfidf_tea serving,nlp,float64,0,1975
+description_tfidf_tea serving pitcher,nlp,float64,0,1974
+description_tfidf_tea steep,nlp,float64,0,910
+description_tfidf_tea steep minutes,nlp,float64,0,902
+description_tfidf_tea teapot,nlp,float64,0,863
+description_tfidf_tea teapot heat,nlp,float64,0,862
+description_tfidf_teabag,nlp,float64,0,1136
+description_tfidf_teabag desired,nlp,float64,0,1114
+description_tfidf_teabag desired cup,nlp,float64,0,1114
+description_tfidf_teabags,nlp,float64,0,1147
+description_tfidf_teabags steep,nlp,float64,0,1114
+description_tfidf_teabags steep minutes,nlp,float64,0,1114
+description_tfidf_teabags teapot,nlp,float64,0,1114
+description_tfidf_teabags teapot heat,nlp,float64,0,1114
+description_tfidf_teapot,nlp,float64,0,2006
+description_tfidf_teapot heat,nlp,float64,0,1983
+description_tfidf_teapot heat resistant,nlp,float64,0,1983
+description_tfidf_teapot pour,nlp,float64,0,1997
+description_tfidf_teapot pour boiling,nlp,float64,0,1997
+description_tfidf_teas,nlp,float64,0,501
+description_tfidf_teaspoon,nlp,float64,0,1048
+description_tfidf_teaspoon tea,nlp,float64,0,880
+description_tfidf_teaspoon tea desired,nlp,float64,0,811
+description_tfidf_teaspoons,nlp,float64,0,930
+description_tfidf_teaspoons tea,nlp,float64,0,869
+description_tfidf_teaspoons tea teapot,nlp,float64,0,862
+description_tfidf_terravita,nlp,float64,0,2096
+description_tfidf_terravita exclusive,nlp,float64,0,1926
+description_tfidf_terravita exclusive line,nlp,float64,0,1926
+description_tfidf_terravita exists,nlp,float64,0,1925
+description_tfidf_terravita exists meet,nlp,float64,0,1925
+description_tfidf_terravita hallmarked,nlp,float64,0,1925
+description_tfidf_terravita hallmarked highest,nlp,float64,0,1925
+description_tfidf_texture,nlp,float64,0,1488
+description_tfidf_time,nlp,float64,0,2020
+description_tfidf_today,nlp,float64,0,1101
+description_tfidf_topping,nlp,float64,0,436
+description_tfidf_touch,nlp,float64,0,1116
+description_tfidf_tradition,nlp,float64,0,431
+description_tfidf_traditional,nlp,float64,0,1286
+description_tfidf_trail,nlp,float64,0,564
+description_tfidf_trail mixes,nlp,float64,0,446
+description_tfidf_treat,nlp,float64,0,2134
+description_tfidf_treats,nlp,float64,0,1034
+description_tfidf_tree,nlp,float64,0,512
+description_tfidf_tropical,nlp,float64,0,469
+description_tfidf_true,nlp,float64,0,580
+description_tfidf_try,nlp,float64,0,1125
+description_tfidf_twist,nlp,float64,0,606
+description_tfidf_ul,nlp,float64,0,298
+description_tfidf_ultimate,nlp,float64,0,580
+description_tfidf_unique,nlp,float64,0,2278
+description_tfidf_united,nlp,float64,0,472
+description_tfidf_united states,nlp,float64,0,423
+description_tfidf_usa,nlp,float64,0,960
+description_tfidf_use,nlp,float64,0,5219
+description_tfidf_use finest,nlp,float64,0,1949
+description_tfidf_use finest purest,nlp,float64,0,1925
+description_tfidf_used,nlp,float64,0,1930
+description_tfidf_uses,nlp,float64,0,539
+description_tfidf_using,nlp,float64,0,1307
+description_tfidf_value,nlp,float64,0,1015
+description_tfidf_vanilla,nlp,float64,0,824
+description_tfidf_variety,nlp,float64,0,1725
+description_tfidf_variety pack,nlp,float64,0,369
+description_tfidf_ve,nlp,float64,0,624
+description_tfidf_vegan,nlp,float64,0,1299
+description_tfidf_vegetable,nlp,float64,0,494
+description_tfidf_vegetables,nlp,float64,0,833
+description_tfidf_versatile,nlp,float64,0,1312
+description_tfidf_vibrant,nlp,float64,0,713
+description_tfidf_vinegar,nlp,float64,0,450
+description_tfidf_vitamin,nlp,float64,0,576
+description_tfidf_vitamins,nlp,float64,0,766
+description_tfidf_want,nlp,float64,0,826
+description_tfidf_warm,nlp,float64,0,595
+description_tfidf_water,nlp,float64,0,4205
+description_tfidf_water garnish,nlp,float64,0,1172
+description_tfidf_water garnish sweeten,nlp,float64,0,1165
+description_tfidf_water pot,nlp,float64,0,1963
+description_tfidf_water pot cover,nlp,float64,0,1949
+description_tfidf_water pour,nlp,float64,0,1194
+description_tfidf_water pour tea,nlp,float64,0,1179
+description_tfidf_water rolling,nlp,float64,0,2001
+description_tfidf_water rolling boil,nlp,float64,0,2001
+description_tfidf_water strain,nlp,float64,0,813
+description_tfidf_water strain pour,nlp,float64,0,811
+description_tfidf_water sweeten,nlp,float64,0,811
+description_tfidf_water sweeten garnish,nlp,float64,0,811
+description_tfidf_water tea,nlp,float64,0,937
+description_tfidf_water tea steep,nlp,float64,0,896
+description_tfidf_water teabags,nlp,float64,0,1115
+description_tfidf_water teabags steep,nlp,float64,0,1114
+description_tfidf_way,nlp,float64,0,1731
+description_tfidf_ways,nlp,float64,0,621
+description_tfidf_weight,nlp,float64,0,627
+description_tfidf_wellness,nlp,float64,0,2269
+description_tfidf_wellness harmful,nlp,float64,0,1921
+description_tfidf_wellness harmful effects,nlp,float64,0,1917
+description_tfidf_wheat,nlp,float64,0,831
+description_tfidf_white,nlp,float64,0,1424
+description_tfidf_white tea,nlp,float64,0,302
+description_tfidf_wholesome,nlp,float64,0,618
+description_tfidf_wide,nlp,float64,0,506
+description_tfidf_wild,nlp,float64,0,396
+description_tfidf_wonderful,nlp,float64,0,683
+description_tfidf_work,nlp,float64,0,589
+description_tfidf_world,nlp,float64,0,3503
+description_tfidf_world terravita,nlp,float64,0,1925
+description_tfidf_world terravita hallmarked,nlp,float64,0,1925
+description_tfidf_wrapped,nlp,float64,0,956
+description_tfidf_year,nlp,float64,0,754
+description_tfidf_years,nlp,float64,0,1016
+description_tfidf_yellow,nlp,float64,0,387
+description_tfidf_yerba,nlp,float64,0,320
+description_tfidf_yerba mate,nlp,float64,0,317
+description_tfidf_zero,nlp,float64,0,531
+unit_1 PK,nlp,float64,0,2
+unit_2,nlp,float64,0,2
+unit_20 oz,nlp,float64,0,2
+unit_24,nlp,float64,0,2
+unit_7,nlp,float64,0,2
+unit_8,nlp,float64,0,2
+unit_BOX,nlp,float64,0,2
+unit_Bag,nlp,float64,0,2
+unit_Bottle,nlp,float64,0,2
+unit_Box,nlp,float64,0,2
+unit_Bucket,nlp,float64,0,2
+unit_CASEBullet Point 2,nlp,float64,0,2
+unit_COUNT,nlp,float64,0,2
+unit_CT,nlp,float64,0,2
+unit_Can,nlp,float64,0,2
+unit_Carton,nlp,float64,0,2
+unit_Comes as a single 0,nlp,float64,0,2
+unit_Count,nlp,float64,0,2
+unit_Each,nlp,float64,0,2
+unit_FL OZ,nlp,float64,0,2
+unit_FL Oz,nlp,float64,0,2
+unit_Fl,nlp,float64,0,2
+unit_Fl Ounce,nlp,float64,0,2
+unit_Fl Oz,nlp,float64,0,2
+unit_Fl oz,nlp,float64,0,2
+unit_Fluid Ounce,nlp,float64,0,2
+unit_Fluid Ounces,nlp,float64,0,2
+unit_Fluid ounce,nlp,float64,0,2
+unit_Foot,nlp,float64,0,2
+unit_Gram,nlp,float64,0,2
+unit_Grams,nlp,float64,0,2
+unit_Jar,nlp,float64,0,2
+unit_K,nlp,float64,0,2
+unit_LB,nlp,float64,0,2
+unit_Liters,nlp,float64,0,2
+unit_OZ,nlp,float64,0,2
+unit_Ounce,nlp,float64,0,2
+unit_Ounces,nlp,float64,0,2
+unit_Oz,nlp,float64,0,2
+unit_PACK,nlp,float64,0,2
+unit_Pack,nlp,float64,0,2
+unit_Packs,nlp,float64,0,2
+unit_Paper Cupcake Liners,nlp,float64,0,2
+unit_Per Package,nlp,float64,0,2
+unit_Piece,nlp,float64,0,2
+unit_Pouch,nlp,float64,0,2
+unit_Pound,nlp,float64,0,2
+unit_Pounds,nlp,float64,0,2
+unit_Sq Ft,nlp,float64,0,2
+unit_Tea Bags,nlp,float64,0,2
+unit_Tea bags,nlp,float64,0,2
+unit_Ziplock bags,nlp,float64,0,2
+unit_bag,nlp,float64,0,2
+unit_bottle,nlp,float64,0,2
+unit_bottles,nlp,float64,0,2
+unit_box,nlp,float64,0,2
+unit_can,nlp,float64,0,2
+unit_capsule,nlp,float64,0,2
+unit_cm,nlp,float64,0,2
+unit_count,nlp,float64,0,2
+unit_ct,nlp,float64,0,2
+unit_each,nlp,float64,0,2
+unit_fl,nlp,float64,0,2
+unit_fl oz,nlp,float64,0,2
+unit_fluid ounce,nlp,float64,0,2
+unit_fluid ounces,nlp,float64,0,2
+unit_gallon,nlp,float64,0,2
+unit_gr,nlp,float64,0,2
+unit_gram,nlp,float64,0,2
+unit_gramm,nlp,float64,0,2
+unit_grams,nlp,float64,0,2
+unit_in,nlp,float64,0,2
+unit_kg,nlp,float64,0,2
+unit_lb,nlp,float64,0,2
+unit_ltr,nlp,float64,0,2
+unit_mililitro,nlp,float64,0,2
+unit_milliliter,nlp,float64,0,2
+unit_millilitre,nlp,float64,0,2
+unit_ml,nlp,float64,0,2
+unit_ounce,nlp,float64,0,2
+unit_ounces,nlp,float64,0,2
+unit_oz,nlp,float64,0,2
+unit_pack,nlp,float64,0,2
+unit_packs,nlp,float64,0,2
+unit_per Box,nlp,float64,0,2
+unit_per Carton,nlp,float64,0,2
+unit_pound,nlp,float64,0,2
+unit_pounds,nlp,float64,0,2
+unit_product_weight,nlp,float64,0,2
+unit_sq ft,nlp,float64,0,2
+unit_units,nlp,float64,0,2
+unit_unità,nlp,float64,0,2
+value_original,nlp,float64,0,3086
+value_standard,nlp,float64,0,3064
+value_robust,nlp,float64,0,3078
+value_minmax,nlp,float64,0,3060
+value_log_standard,nlp,float64,0,3071
